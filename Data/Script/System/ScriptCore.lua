@@ -1,6 +1,6 @@
 ---------------------------------------------------------------------------
 -- MSPro - MuServerPro Team - Desarrollos de MUOnline
--- Web: wwww.muserverpro.com 
+-- Web: www.muserverpro.com 
 -- FB: @mspromu
 ---------------------------------------------------------------------------
 -- Core - Version: 1.0
