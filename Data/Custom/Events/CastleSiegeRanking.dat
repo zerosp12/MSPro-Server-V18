@@ -1,0 +1,26 @@
+//-----------------------------------------------------------------------------------------------------------------
+//->>  MSPro - Castle Siege Ranking (GameServer_CS)
+//->>  Puntos en vivo durante la batalla: por jugador y por alianza (guild registrada que lidera el bando).
+//->>  Sin este archivo el ranking queda apagado. Se recarga con "reload event".
+//-----------------------------------------------------------------------------------------------------------------
+
+0
+//-----------------------------------------------------------------------------------------------------------------
+//	Kill: jugador de otro bando.  Gate/Statue: solo atacantes.  Crown: al sellar (jugador / alianza).
+//	FarmLimit: kills sobre la misma victima que suman dentro de FarmWindow minutos (0 = sin limite).
+//	TopCount: alianzas que muestra el HUD en vivo [1~10].
+//-----------------------------------------------------------------------------------------------------------------
+//	Enabled		Kill	Gate	Statue	CrownPlayer	CrownAlliance	FarmLimit	FarmWindow	TopCount
+	1			10		30		40		100			200				3			5			5
+end
+
+1
+//------------------------------------------------------------
+//	Bonus por kill segun el rango de guild de la victima
+//	Rank: 1 = Guild Master, 2 = Asistente, 3 = Battle Master
+//------------------------------------------------------------
+//	Rank	Bonus
+	1		15
+	2		8
+	3		5
+end

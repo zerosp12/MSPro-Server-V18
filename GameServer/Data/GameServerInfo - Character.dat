@@ -32,6 +32,7 @@ MGReflectDamageRatePvP = 50
 DLReflectDamageRatePvP = 50
 SUReflectDamageRatePvP = 50
 RFReflectDamageRatePvP = 50
+GLReflectDamageRatePvP = 50
 
 DWReflectDamageRatePvM = 50
 DKReflectDamageRatePvM = 50
@@ -40,6 +41,7 @@ MGReflectDamageRatePvM = 50
 DLReflectDamageRatePvM = 50
 SUReflectDamageRatePvM = 50
 RFReflectDamageRatePvM = 50
+GLReflectDamageRatePvM = 50
 
 ;==================================================
 ; Character Class Damage Rate Settings
@@ -51,6 +53,7 @@ MGDamageRatePvP = 100
 DLDamageRatePvP = 100
 SUDamageRatePvP = 100
 RFDamageRatePvP = 100
+GLDamageRatePvP = 100
 DWDamageRatePvM = 100
 DKDamageRatePvM = 100
 FEDamageRatePvM = 100
@@ -58,18 +61,19 @@ MGDamageRatePvM = 100
 DLDamageRatePvM = 100
 SUDamageRatePvM = 100
 RFDamageRatePvM = 100
+GLDamageRatePvM = 100
 
 ;==================================================
 ; Character Class x Class Damage Rate Settings
 ;==================================================
-DWDamageRateToDW = 100
-DWDamageRateToDK = 100
+DWDamageRateToDW = 250
+DWDamageRateToDK = 290
 DWDamageRateToFE = 100
 DWDamageRateToMG = 100
 DWDamageRateToDL = 100
 DWDamageRateToSU = 100
 DWDamageRateToRF = 100
-DKDamageRateToDW = 100
+DKDamageRateToDW = 70
 DKDamageRateToDK = 100
 DKDamageRateToFE = 100
 DKDamageRateToMG = 100
@@ -111,6 +115,7 @@ RFDamageRateToMG = 100
 RFDamageRateToDL = 100
 RFDamageRateToSU = 100
 RFDamageRateToRF = 100
+GLDamageRateToGL = 100
 
 ;==================================================
 ; Character TwoWeapons Damage
@@ -122,17 +127,19 @@ MGTwoWeaponsDamageRate = 100
 DLTwoWeaponsDamageRate = 100
 SUTwoWeaponsDamageRate = 100
 RFTwoWeaponsDamageRate = 100
+GLTwoWeaponsDamageRate = 100
 
 ;==================================================
 ; Character Stuck Rate Settings
 ;==================================================
-DWDamageStuckRate = 0
-DKDamageStuckRate = 0
-FEDamageStuckRate = 0
-MGDamageStuckRate = 0
-DLDamageStuckRate = 0
-SUDamageStuckRate = 0
-RFDamageStuckRate = 0
+DWDamageStuckRate = 1
+DKDamageStuckRate = 100
+FEDamageStuckRate = 1
+MGDamageStuckRate = 1
+DLDamageStuckRate = 1
+SUDamageStuckRate = 1
+RFDamageStuckRate = 1
+GLDamageStuckRate = 1
 
 ;==================================================
 ; Character Mount Stuck Rate Settings
@@ -247,7 +254,9 @@ DLComboDamageConstB = 1
 SUComboDamageConstA = 2
 SUComboDamageConstB = 1
 RFComboDamageConstA = 2
+GLComboDamageConstA = 2
 RFComboDamageConstB = 1
+GLComboDamageConstB = 1
 
 ;==================================================
 ; Character Earthquake Skill Damage Settings
@@ -285,6 +294,7 @@ MGHPRecoveryRate = 0
 DLHPRecoveryRate = 0
 SUHPRecoveryRate = 0
 RFHPRecoveryRate = 0
+GLHPRecoveryRate = 0
 
 ;==================================================
 ; Character MP Recovery Settings
@@ -296,6 +306,7 @@ MGMPRecoveryRate = 4
 DLMPRecoveryRate = 4
 SUMPRecoveryRate = 4
 RFMPRecoveryRate = 4
+GLMPRecoveryRate = 4
 
 ;==================================================
 ; Character BP Recovery Settings
@@ -307,6 +318,7 @@ MGBPRecoveryRate = 3
 DLBPRecoveryRate = 3
 SUBPRecoveryRate = 3
 RFBPRecoveryRate = 3
+GLBPRecoveryRate = 3
 
 ;==================================================
 ; Character SD Recovery Settings
@@ -318,6 +330,7 @@ MGSDRecoveryRate = 4
 DLSDRecoveryRate = 4
 SUSDRecoveryRate = 4
 RFSDRecoveryRate = 4
+GLSDRecoveryRate = 4
 
 ;==================================================
 ; Character Plasma Storm Skill Damage Settings
@@ -351,6 +364,10 @@ RFPlasmaStormDamageConstA = 5
 RFPlasmaStormDamageConstB = 5
 RFPlasmaStormDamageConstC = 3
 RFPlasmaStormDamageConstD = 7
+GLPlasmaStormDamageConstA = 5
+GLPlasmaStormDamageConstB = 5
+GLPlasmaStormDamageConstC = 3
+GLPlasmaStormDamageConstD = 7
 
 ;==================================================
 ; Character Damage Settings
@@ -395,6 +412,10 @@ RFPhysiDamageMaxConstA = 5
 RFPhysiDamageMaxConstB = 12
 RFMagicDamageMinConstA = 9
 RFMagicDamageMaxConstA = 4
+GLPhysiDamageMinConstA = 8
+GLPhysiDamageMinConstB = 10
+GLPhysiDamageMaxConstA = 4
+GLPhysiDamageMaxConstB = 6
 
 ;==================================================
 ; Character Attack Success Rate Settings
@@ -428,6 +449,10 @@ RFAttackSuccessRateConstA = 3
 RFAttackSuccessRateConstB = 5
 RFAttackSuccessRateConstC = 4
 RFAttackSuccessRateConstD = 6
+GLAttackSuccessRateConstA = 5
+GLAttackSuccessRateConstB = 5
+GLAttackSuccessRateConstC = 4
+GLAttackSuccessRateConstD = 4
 
 ;==================================================
 ; Character Attack Success Rate PvP Settings
@@ -460,6 +485,10 @@ RFAttackSuccessRatePvPConstA = 26
 RFAttackSuccessRatePvPConstB = 10
 RFAttackSuccessRatePvPConstC = 36
 RFAttackSuccessRatePvPConstD = 10
+GLAttackSuccessRatePvPConstA = 3
+GLAttackSuccessRatePvPConstB = 1
+GLAttackSuccessRatePvPConstC = 2
+GLAttackSuccessRatePvPConstD = 1
 
 ;==================================================
 ; Character Speed Settings
@@ -479,6 +508,8 @@ SUPhysiSpeedConstA = 20
 SUMagicSpeedConstA = 20
 RFPhysiSpeedConstA = 9
 RFMagicSpeedConstA = 9
+GLPhysiSpeedConstA = 20
+GLMagicSpeedConstA = 20
 
 DWMaxPhysiSpeed = 99999
 DWMaxMagicSpeed = 99999
@@ -493,7 +524,9 @@ DLMaxMagicSpeed = 99999
 SUMaxPhysiSpeed = 99999
 SUMaxMagicSpeed = 99999
 RFMaxPhysiSpeed = 99999
+GLMaxPhysiSpeed = 99999
 RFMaxMagicSpeed = 99999
+GLMaxMagicSpeed = 99999
 
 ;==================================================
 ; Character Defense Success Rate Settings
@@ -505,6 +538,7 @@ MGDefenseSuccessRateConstA = 3
 DLDefenseSuccessRateConstA = 7
 SUDefenseSuccessRateConstA = 4
 RFDefenseSuccessRateConstA = 10
+GLDefenseSuccessRateConstA = 4
 
 ;==================================================
 ; Character Defense Success Rate PvP Settings
@@ -530,6 +564,9 @@ SUDefenseSuccessRatePvPConstC = 2
 RFDefenseSuccessRatePvPConstA = 15
 RFDefenseSuccessRatePvPConstB = 10
 RFDefenseSuccessRatePvPConstC = 5
+GLDefenseSuccessRatePvPConstA = 2
+GLDefenseSuccessRatePvPConstB = 1
+GLDefenseSuccessRatePvPConstC = 5
 
 ;==================================================
 ; Character Defense Settings
@@ -541,6 +578,7 @@ MGDefenseConstA = 4
 DLDefenseConstA = 7
 SUDefenseConstA = 3
 RFDefenseConstA = 8
+GLDefenseConstA = 7
 
 ;==================================================
 ; Other Rates

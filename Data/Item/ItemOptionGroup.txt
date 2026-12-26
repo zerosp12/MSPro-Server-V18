@@ -452,5 +452,5 @@ end
 //  [0~999999]    [0~15]      [0~511]      [0~15]    [0~511]    [Number]    [Number]    [Number]         [Number]         [Number]     [Number]    [Number]    [Number]
 //  Group         FromType    FromIndex    ToType    ToIndex    Skill       Luck        MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //---------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    400           13          400          13        400        *           *           *                *                *            *           *           *           //Phantasmal Steed
+    400           17          0            17        0          *           *           *                *                *            *           *           *           //Phantasmal Steed
 end

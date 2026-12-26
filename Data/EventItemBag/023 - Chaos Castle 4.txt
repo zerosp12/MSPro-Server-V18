@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com

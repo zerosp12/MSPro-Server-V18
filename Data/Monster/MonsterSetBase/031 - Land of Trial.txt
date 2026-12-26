@@ -64,4 +64,9 @@ end
 //  MonsterIndex    SpawnRadius    LocationX    LocationY    Direction
 //--------------------------------------------------------------------
     295             30             220          211          -1           //Erohim
+	295 		  03			208 		220 		-1		// Erohim (Quest Progresiva)
+	295 		  03			232 		206 		-1		// Erohim (Quest Progresiva)
+	295 		  03			214 		207 		-1		// Erohim (Quest Progresiva)
+	295 		  03			214 		201 		-1		// Erohim (Quest Progresiva)
+	295 		  03			207 		214 		-1		// Erohim (Quest Progresiva)
 end

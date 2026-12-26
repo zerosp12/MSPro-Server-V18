@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -44,20 +45,23 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         0             0           0000        2559        1          *          *                *                *            *           *           *          //General Weapon
-    0         0             0           2580        2589        *          *          *                *                *            *           *           *          //General Book
-    0         0             0           2624        2625        *          *          *                *                *            *           *           *          //General Book
-    0         0             0           3072        3583        1          *          *                *                *            *           *           *          //General Shield
-    0         49            0           6659        6659        *          *          *                *                *            *           *           *          //Dinorant
-    0         62            0           6660        6660        *          *          *                *                *            *           *           *          //Dark Horse7056
-    0         62            0           7056        7057        *          *          *                *                *            *           *           *          //Dark Horse7056
-    0         62            0           7063        7067        *          *          *                *                *            *           *           *          //Dark Horse7056
-    0         76            0           6693        6693        *          *          *                *                *            *           *           *          //Fenrir
-    0         76            0           7058        7062        *          *          *                *                *            *           *           *          //Fenrir7068
-    0         76            0           7068        7094        *          *          *                *                *            *           *           *          //Fenrir7068
+  0   0    0    0   0    4   1023  1  *  *  *  *   *  *  *  //General Weapon
+  0   0    0    5   20   5   29    *  *  *  *  *   *  *  *  //General Book
+  0   0    0    5   64   5   65    *  *  *  *  *   *  *  *  //General Book
+  0   0    0    6   0    6   1023  1  *  *  *  *   *  *  *  //General Shield
+  0   0    0    6   512  6   513   1  *  *  *  *   *  *  *  //General Shield
+  0   49   0    13  3    13  3     *  *  *  *  *   *  *  *  //Dinorant
+  0   62   0    13  4    13  4     *  *  *  *  *   *  *  *  //Dark Horse7056
+  0   62   0    13  400  13  401   *  *  *  *  *   *  *  *  //Dark Horse7056
+  0   62   0    17  0    17  0     *  *  *  *  *   *  *  *  //Dark Horse7056
+  0   62   0    13  407  13  411   *  *  *  *  *   *  *  *  //Dark Horse7056
+  0   76   0    13  37   13  37    *  *  *  *  *   *  *  *  //Fenrir
+  0   76   0    13  402  13  406   *  *  *  *  *   *  *  *  //Fenrir7068
+  0   76   0    13  412  13  438   *  *  *  *  *   *  *  *  //Fenrir7068
+  0   76   0    17  1    17  2     *  *  *  *  *   *  *  *  //Fenrir7068
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -69,33 +73,35 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    1         84            5           0000        2559        *          1          *                *                *            *           *           *          //General Weapon
-    1         84            5           2560        2579        *          1          *                *                *            *           *           *          //General Staff
-    1         84            5           2580        2589        *          1          *                *                *            *           *           *          //General Book
-    1         84            5           2590        3071        *          1          *                *                *            *           *           *          //General Staff
-    1         84            5           3072        3583        *          1          *                *                *            *           *           *          //General Shield
-    1         84            5           3584        6143        *          1          *                *                *            *           *           *          //General Armor
-    1         84            5           6144        6144        *          1          *                *                *            *           *           *          //Wings of Fairy
-    1         84            5           6145        6145        *          1          *                *                *            *           *           *          //Wings of Angel
-    1         84            5           6146        6146        *          1          *                *                *            *           *           *          //Wings of Satan
-    1         84            5           6147        6147        *          1          *                *                *            *           *           *          //Wings of Spirit
-    1         84            5           6148        6148        *          1          *                *                *            *           *           *          //Wings of Soul
-    1         84            5           6149        6149        *          1          *                *                *            *           *           *          //Wings of Devil
-    1         84            5           6150        6150        *          1          *                *                *            *           *           *          //Wings of Darkness
-    1         84            5           6180        6180        *          1          *                *                *            *           *           *          //Wings of Storm
-    1         84            5           6181        6181        *          1          *                *                *            *           *           *          //Wings of Space Time
-    1         84            5           6182        6182        *          1          *                *                *            *           *           *          //Wings of Illusion
-    1         84            5           6183        6183        *          1          *                *                *            *           *           *          //Wings of Hurricane
-    1         84            5           6184        6184        *          1          *                *                *            *           *           *          //Mantle of Monarch
-    1         84            5           6185        6185        *          1          *                *                *            *           *           *          //Wings of Misery
-    1         84            5           6186        6186        *          1          *                *                *            *           *           *          //Wings of Despair
-    1         84            5           6187        6187        *          1          *                *                *            *           *           *          //Wings of Violent Wind
-    1         84            5           6193        6193        *          1          *                *                *            *           *           *          //Cloak of Fighter
-    1         84            5           6194        6194        *          1          *                *                *            *           *           *          //Mantle of Warrior
-    1         84            5           6686        6686        *          1          *                *                *            *           *           *          //Cape of Lord
+  1   84   5    0   0    4   1023  *  1  *  *  *   *  *  *  //General Weapon
+  1   84   5    5   0    5   19    *  1  *  *  *   *  *  *  //General Staff
+  1   84   5    5   20   5   29    *  1  *  *  *   *  *  *  //General Book
+  1   84   5    5   30   5   511   *  1  *  *  *   *  *  *  //General Staff
+  1   84   5    6   0    6   1023  *  1  *  *  *   *  *  *  //General Shield
+  1   84   5    6   512  6   513   *  1  *  *  *   *  *  *  //General Shield
+  1   84   5    7   0    11  1023  *  1  *  *  *   *  *  *  //General Armor
+  1   84   5    11  512  11  514   *  1  *  *  *   *  *  *  //General Armor
+  1   84   5    12  0    12  0     *  1  *  *  *   *  *  *  //Wings of Fairy
+  1   84   5    12  1    12  1     *  1  *  *  *   *  *  *  //Wings of Angel
+  1   84   5    12  2    12  2     *  1  *  *  *   *  *  *  //Wings of Satan
+  1   84   5    12  3    12  3     *  1  *  *  *   *  *  *  //Wings of Spirit
+  1   84   5    12  4    12  4     *  1  *  *  *   *  *  *  //Wings of Soul
+  1   84   5    12  5    12  5     *  1  *  *  *   *  *  *  //Wings of Devil
+  1   84   5    12  6    12  6     *  1  *  *  *   *  *  *  //Wings of Darkness
+  1   84   5    12  36   12  36    *  1  *  *  *   *  *  *  //Wings of Storm
+  1   84   5    12  37   12  37    *  1  *  *  *   *  *  *  //Wings of Space Time
+  1   84   5    12  38   12  38    *  1  *  *  *   *  *  *  //Wings of Illusion
+  1   84   5    12  39   12  39    *  1  *  *  *   *  *  *  //Wings of Hurricane
+  1   84   5    12  40   12  40    *  1  *  *  *   *  *  *  //Mantle of Monarch
+  1   84   5    12  41   12  41    *  1  *  *  *   *  *  *  //Wings of Misery
+  1   84   5    12  42   12  42    *  1  *  *  *   *  *  *  //Wings of Despair
+  1   84   5    12  43   12  43    *  1  *  *  *   *  *  *  //Wings of Violent Wind
+  1   84   5    12  49   12  49    *  1  *  *  *   *  *  *  //Cloak of Fighter
+  1   84   5    12  50   12  50    *  1  *  *  *   *  *  *  //Mantle of Warrior
+  1   84   5    13  30   13  30    *  1  *  *  *   *  *  *  //Cape of Lord
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -107,69 +113,80 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    2         80            4           0000        2559        *          *          1                *                *            *           *           *          //General Weapon
-    2         81            4           2560        2579        *          *          1                *                *            *           *           *          //General Staff
-    2         113           4           2580        2589        *          *          1                *                *            *           *           *          //General Book
-    2         81            4           2590        3071        *          *          1                *                *            *           *           *          //General Staff
-    2         82            5           3072        3583        *          *          1                *                *            *           *           *          //General Shield
-    2         83            4           3584        6143        *          *          1                *                *            *           *           *          //General Armor
-    2         85            1           6144        6144        *          *          1                *                *            *           *           *          //Wings of Fairy
-    2         81            4           6145        6145        *          *          1                *                *            *           *           *          //Wings of Angel
-    2         80            4           6146        6146        *          *          1                *                *            *           *           *          //Wings of Satan
-    2         80            4           6147        6147        *          *          1                *                *            *           *           *          //Wings of Spirit
-    2         85            1           6147        6147        *          *          1                *                32           *           *           *          //Wings of Spirit
-    2         85            1           6148        6148        *          *          1                *                *            *           *           *          //Wings of Soul
-    2         81            4           6148        6148        *          *          1                *                32           *           *           *          //Wings of Soul
-    2         85            1           6149        6149        *          *          1                *                *            *           *           *          //Wings of Devil
-    2         80            4           6149        6149        *          *          1                *                32           *           *           *          //Wings of Devil
-    2         81            4           6150        6150        *          *          1                *                *            *           *           *          //Wings of Darkness
-    2         80            4           6150        6150        *          *          1                *                32           *           *           *          //Wings of Darkness
-    2         85            1           6180        6180        *          *          1                *                *            *           *           *          //Wings of Storm
-    2         80            4           6180        6180        *          *          1                *                16           *           *           *          //Wings of Storm
-    2         83            4           6180        6180        *          *          1                *                32           *           *           *          //Wings of Storm
-    2         85            1           6181        6181        *          *          1                *                *            *           *           *          //Wings of Space Time
-    2         81            4           6181        6181        *          *          1                *                16           *           *           *          //Wings of Space Time
-    2         83            4           6181        6181        *          *          1                *                32           *           *           *          //Wings of Space Time
-    2         85            1           6182        6182        *          *          1                *                *            *           *           *          //Wings of Illusion
-    2         80            4           6182        6182        *          *          1                *                16           *           *           *          //Wings of Illusion
-    2         83            4           6182        6182        *          *          1                *                32           *           *           *          //Wings of Illusion
-    2         85            1           6183        6183        *          *          1                *                *            *           *           *          //Wings of Hurricane
-    2         80            4           6183        6183        *          *          1                *                16           *           *           *          //Wings of Hurricane
-    2         81            4           6183        6183        *          *          1                *                32           *           *           *          //Wings of Hurricane
-    2         85            1           6184        6184        *          *          1                *                *            *           *           *          //Mantle of Monarch
-    2         80            4           6184        6184        *          *          1                *                16           *           *           *          //Mantle of Monarch
-    2         83            4           6184        6184        *          *          1                *                32           *           *           *          //Mantle of Monarch
-    2         81            4           6185        6185        *          *          1                *                *            *           *           *          //Wings of Misery
-    2         81            4           6186        6186        *          *          1                *                *            *           *           *          //Wings of Despair
-    2         113           4           6186        6186        *          *          1                *                32           *           *           *          //Wings of Despair
-    2         85            1           6187        6187        *          *          1                *                *            *           *           *          //Wings of Violent Wind
-    2         81            4           6187        6187        *          *          1                *                16           *           *           *          //Wings of Violent Wind
-    2         113           4           6187        6187        *          *          1                *                32           *           *           *          //Wings of Violent Wind
-    2         80            4           6193        6193        *          *          1                *                *            *           *           *          //Cloak of Fighter
-    2         85            1           6194        6194        *          *          1                *                *            *           *           *          //Mantle of Warrior
-    2         80            4           6194        6194        *          *          1                *                16           *           *           *          //Mantle of Warrior
-    2         83            4           6194        6194        *          *          1                *                32           *           *           *          //Mantle of Warrior
-    2         85            1           6294        6444        *          *          1                *                *            *           *           *          //Mantle of Warrior
-    2         80            4           6294        6444        *          *          1                *                16           *           *           *          //Mantle of Warrior
-    2         83            4           6294        6444        *          *          1                *                32           *           *           *          //Mantle of Warrior
-    2         85            1           6664        6664        *          *          1                *                *            *           *           *          //Ring of Ice
-    2         85            1           6665        6665        *          *          1                *                *            *           *           *          //Ring of Poison
-    2         85            1           6677        6677        *          *          1                *                *            *           *           *          //Ring of Fire
-    2         85            1           6678        6678        *          *          1                *                *            *           *           *          //Ring of Earth
-    2         85            1           6679        6679        *          *          1                *                *            *           *           *          //Ring of Wind
-    2         90            1           6680        6680        *          *          1                *                *            *           *           *          //Ring of Magic
-    2         85            1           6668        6668        *          *          1                *                *            *           *           *          //Pendant of Lighting
-    2         85            1           6669        6669        *          *          1                *                *            *           *           *          //Pendant of Fire
-    2         85            1           6681        6681        *          *          1                *                *            *           *           *          //Pendant of Ice
-    2         85            1           6682        6682        *          *          1                *                *            *           *           *          //Pendant of Wind
-    2         85            1           6683        6683        *          *          1                *                *            *           *           *          //Pendant of Water
-    2         104           1           6684        6684        *          *          1                *                *            *           *           *          //Pendant of Ability
-    2         80            4           6686        6686        *          *          1                *                *            *           *           *          //Cape of Lord
-    2         85            1           6765        6771        *          *          1                *                *            *           *           *          //Cash Shop Jewelry
-    2         85            1           6779        6779        *          *          1                *                *            *           *           *          //DEMON
+  2   80   4    0   0    4   1023  *  *  1  *  *   *  *  *  //General Weapon
+  2   81   4    5   0    5   19    *  *  1  *  *   *  *  *  //General Staff
+  2   113  4    5   20   5   29    *  *  1  *  *   *  *  *  //General Book
+  2   81   4    5   30   5   511   *  *  1  *  *   *  *  *  //General Staff
+  2   82   5    6   0    6   1023  *  *  1  *  *   *  *  *  //General Shield
+  2   82   5    6   512  6   513   *  *  1  *  *   *  *  *  //General Shield
+  2   83   4    7   0    11  1023  *  *  1  *  *   *  *  *  //General Armor
+  2   83   4    11  512  11  514   *  *  1  *  *   *  *  *  //General Armor
+  2   85   1    12  0    12  0     *  *  1  *  *   *  *  *  //Wings of Fairy
+  2   81   4    12  1    12  1     *  *  1  *  *   *  *  *  //Wings of Angel
+  2   80   4    12  2    12  2     *  *  1  *  *   *  *  *  //Wings of Satan
+  2   80   4    12  3    12  3     *  *  1  *  *   *  *  *  //Wings of Spirit
+  2   85   1    12  3    12  3     *  *  1  *  32  *  *  *  //Wings of Spirit
+  2   85   1    12  4    12  4     *  *  1  *  *   *  *  *  //Wings of Soul
+  2   81   4    12  4    12  4     *  *  1  *  32  *  *  *  //Wings of Soul
+  2   85   1    12  5    12  5     *  *  1  *  *   *  *  *  //Wings of Devil
+  2   80   4    12  5    12  5     *  *  1  *  32  *  *  *  //Wings of Devil
+  2   81   4    12  6    12  6     *  *  1  *  *   *  *  *  //Wings of Darkness
+  2   80   4    12  6    12  6     *  *  1  *  32  *  *  *  //Wings of Darkness
+  2   85   1    12  36   12  36    *  *  1  *  *   *  *  *  //Wings of Storm
+  2   80   4    12  36   12  36    *  *  1  *  16  *  *  *  //Wings of Storm
+  2   83   4    12  36   12  36    *  *  1  *  32  *  *  *  //Wings of Storm
+  2   85   1    12  37   12  37    *  *  1  *  *   *  *  *  //Wings of Space Time
+  2   81   4    12  37   12  37    *  *  1  *  16  *  *  *  //Wings of Space Time
+  2   83   4    12  37   12  37    *  *  1  *  32  *  *  *  //Wings of Space Time
+  2   85   1    12  38   12  38    *  *  1  *  *   *  *  *  //Wings of Illusion
+  2   80   4    12  38   12  38    *  *  1  *  16  *  *  *  //Wings of Illusion
+  2   83   4    12  38   12  38    *  *  1  *  32  *  *  *  //Wings of Illusion
+  2   85   1    12  39   12  39    *  *  1  *  *   *  *  *  //Wings of Hurricane
+  2   80   4    12  39   12  39    *  *  1  *  16  *  *  *  //Wings of Hurricane
+  2   81   4    12  39   12  39    *  *  1  *  32  *  *  *  //Wings of Hurricane
+  2   85   1    12  40   12  40    *  *  1  *  *   *  *  *  //Mantle of Monarch
+  2   80   4    12  40   12  40    *  *  1  *  16  *  *  *  //Mantle of Monarch
+  2   83   4    12  40   12  40    *  *  1  *  32  *  *  *  //Mantle of Monarch
+  2   81   4    12  41   12  41    *  *  1  *  *   *  *  *  //Wings of Misery
+  2   81   4    12  42   12  42    *  *  1  *  *   *  *  *  //Wings of Despair
+  2   113  4    12  42   12  42    *  *  1  *  32  *  *  *  //Wings of Despair
+  2   85   1    12  43   12  43    *  *  1  *  *   *  *  *  //Wings of Violent Wind
+  2   81   4    12  43   12  43    *  *  1  *  16  *  *  *  //Wings of Violent Wind
+  2   113  4    12  43   12  43    *  *  1  *  32  *  *  *  //Wings of Violent Wind
+  2   80   4    12  49   12  49    *  *  1  *  *   *  *  *  //Cloak of Fighter
+  2   85   1    12  50   12  50    *  *  1  *  *   *  *  *  //Mantle of Warrior
+  2   80   4    12  50   12  50    *  *  1  *  16  *  *  *  //Mantle of Warrior
+  2   83   4    12  50   12  50    *  *  1  *  32  *  *  *  //Mantle of Warrior
+  2   85   1    12  150  12  300   *  *  1  *  *   *  *  *  //Mantle of Warrior
+  2   85   1    18  0    18  2     *  *  1  *  *   *  *  *  //Mantle of Warrior
+  2   85   1    12  512  12  520   *  *  1  *  *   *  *  *  //Mantle of Warrior
+  2   80   4    12  150  12  300   *  *  1  *  16  *  *  *  //Mantle of Warrior
+  2   80   4    18  0    18  2     *  *  1  *  16  *  *  *  //Mantle of Warrior
+  2   80   4    12  512  12  520   *  *  1  *  16  *  *  *  //Mantle of Warrior
+  2   83   4    12  150  12  300   *  *  1  *  32  *  *  *  //Mantle of Warrior
+  2   83   4    18  0    18  2     *  *  1  *  32  *  *  *  //Mantle of Warrior
+  2   83   4    12  512  12  520   *  *  1  *  32  *  *  *  //Mantle of Warrior
+  2   85   1    13  8    13  8     *  *  1  *  *   *  *  *  //Ring of Ice
+  2   85   1    13  9    13  9     *  *  1  *  *   *  *  *  //Ring of Poison
+  2   85   1    13  21   13  21    *  *  1  *  *   *  *  *  //Ring of Fire
+  2   85   1    13  22   13  22    *  *  1  *  *   *  *  *  //Ring of Earth
+  2   85   1    13  23   13  23    *  *  1  *  *   *  *  *  //Ring of Wind
+  2   90   1    13  24   13  24    *  *  1  *  *   *  *  *  //Ring of Magic
+  2   85   1    13  12   13  12    *  *  1  *  *   *  *  *  //Pendant of Lighting
+  2   85   1    13  13   13  13    *  *  1  *  *   *  *  *  //Pendant of Fire
+  2   85   1    13  25   13  25    *  *  1  *  *   *  *  *  //Pendant of Ice
+  2   85   1    13  26   13  26    *  *  1  *  *   *  *  *  //Pendant of Wind
+  2   85   1    13  27   13  27    *  *  1  *  *   *  *  *  //Pendant of Water
+  2   104  1    13  28   13  28    *  *  1  *  *   *  *  *  //Pendant of Ability
+  2   80   4    13  30   13  30    *  *  1  *  *   *  *  *  //Cape of Lord
+  2   85   1    13  109  13  115   *  *  1  *  *   *  *  *  //Cash Shop Jewelry
+  2   85   1    13  123  13  123   *  *  1  *  *   *  *  *  //DEMON
+  2 85 1 12 527 12 527 * * 1 * * * * * //Wings of Angel and Devil
+2 80 4 12 527 12 527 * * 1 * 16 * * * //Wings of Angel and Devil
+2 83 4 12 527 12 527 * * 1 * 32 * * * //Wings of Angel and Devil
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -181,52 +198,54 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    3         99            12          0000        2559        *          *          *                *                1            *           *           *          //General Weapon
-    3         99            12          2560        2579        *          *          *                *                1            *           *           *          //General Staff
-    3         99            12          2580        2589        *          *          *                *                1            *           *           *          //General Book
-    3         99            12          2590        3071        *          *          *                *                1            *           *           *          //General Staff
-    3         86            30          3072        3583        *          *          *                *                1            *           *           *          //General Shield
-    3         86            30          3584        6143        *          *          *                *                1            *           *           *          //General Armor
-    3         86            30          6664        6664        *          *          *                *                1            *           *           *          //Ring of Ice
-    3         86            30          6665        6665        *          *          *                *                1            *           *           *          //Ring of Poison
-    3         86            30          6677        6677        *          *          *                *                1            *           *           *          //Ring of Fire
-    3         86            30          6678        6678        *          *          *                *                1            *           *           *          //Ring of Earth
-    3         86            30          6679        6679        *          *          *                *                1            *           *           *          //Ring of Wind
-    3         86            30          6680        6680        *          *          *                *                1            *           *           *          //Ring of Magic
-    3         99            12          6668        6668        *          *          *                *                1            *           *           *          //Pendant of Lighting
-    3         99            12          6669        6669        *          *          *                *                1            *           *           *          //Pendant of Fire
-    3         99            12          6681        6681        *          *          *                *                1            *           *           *          //Pendant of Ice
-    3         99            12          6682        6682        *          *          *                *                1            *           *           *          //Pendant of Wind
-    3         99            12          6683        6683        *          *          *                *                1            *           *           *          //Pendant of Water
-    3         99            12          6684        6684        *          *          *                *                1            *           *           *          //Pendant of Ability
-    3         99            12          6827        6827        *          *          *                *                1            *           *           *          //Necklace of Agony
-    3         99            12          6828        6828        *          *          *                *                1            *           *           *          //Solid Symbol
-    3         100           5           6147        6147        *          *          *                *                1            *           *           *          //Wings of Spirit
-    3         100           5           6148        6148        *          *          *                *                1            *           *           *          //Wings of Soul
-    3         100           5           6149        6149        *          *          *                *                1            *           *           *          //Wings of Devil
-    3         100           5           6150        6150        *          *          *                *                1            *           *           *          //Wings of Darkness
-    3         100           5           6186        6186        *          *          *                *                1            *           *           *          //Wings of Despair
-    3         100           5           6193        6193        *          *          *                *                1            *           *           *          //Cloak of Fighter
-    3         100           5           6686        6686        *          *          *                *                1            *           *           *          //Cape of Lord
-    3         102           5           6180        6180        *          *          *                *                1            *           *           *          //Wings of Storm
-    3         102           5           6181        6181        *          *          *                *                1            *           *           *          //Wings of Space Time
-    3         102           5           6182        6182        *          *          *                *                1            *           *           *          //Wings of Illusion
-    3         102           5           6183        6183        *          *          *                *                1            *           *           *          //Wings of Hurricane
-    3         102           5           6184        6184        *          *          *                *                1            *           *           *          //Mantle of Monarch
-    3         102           5           6187        6187        *          *          *                *                1            *           *           *          //Wings of Violent Wind
-    3         102           5           6194        6194        *          *          *                *                1            *           *           *          //Mantle of Warrior
-    3         112           0           6659        6659        *          *          *                *                1            *           *           *          //Dinorant
-    3         106           0           6693        6693        *          *          *                *                1            *           *           *          //Fenrir
-    3         90            4           6765        6765        *          *          *                *                *            *           *           *          //Ring of Sapphire
-    3         91            4           6766        6766        *          *          *                *                *            *           *           *          //Ring of Ruby
-    3         86            30          6767        6767        *          *          *                *                *            *           *           *          //Ring of Topaz
-    3         89            4           6768        6768        *          *          *                *                *            *           *           *          //Ring of Amethyst
-    3         92            10          6769        6769        *          *          *                *                *            *           *           *          //Pendant of Ruby
-    3         97            7           6770        6770        *          *          *                *                *            *           *           *          //Pendant of Emerald
-    3         99            12          6771        6771        *          *          *                *                *            *           *           *          //Pendant of Sapphire
+  3   99   12   0   0    4   1023  *  *  *  *  1   *  *  *  //General Weapon
+  3   99   12   5   0    5   19    *  *  *  *  1   *  *  *  //General Staff
+  3   99   12   5   20   5   29    *  *  *  *  1   *  *  *  //General Book
+  3   99   12   5   30   5   511   *  *  *  *  1   *  *  *  //General Staff
+  3   86   30   6   0    6   1023  *  *  *  *  1   *  *  *  //General Shield
+  3   86   30   6   512  6   513   *  *  *  *  1   *  *  *  //General Shield
+  3   86   30   7   0    11  1023  *  *  *  *  1   *  *  *  //General Armor
+  3   86   30   11  512  11  514   *  *  *  *  1   *  *  *  //General Armor
+  3   86   30   13  8    13  8     *  *  *  *  1   *  *  *  //Ring of Ice
+  3   86   30   13  9    13  9     *  *  *  *  1   *  *  *  //Ring of Poison
+  3   86   30   13  21   13  21    *  *  *  *  1   *  *  *  //Ring of Fire
+  3   86   30   13  22   13  22    *  *  *  *  1   *  *  *  //Ring of Earth
+  3   86   30   13  23   13  23    *  *  *  *  1   *  *  *  //Ring of Wind
+  3   86   30   13  24   13  24    *  *  *  *  1   *  *  *  //Ring of Magic
+  3   99   12   13  12   13  12    *  *  *  *  1   *  *  *  //Pendant of Lighting
+  3   99   12   13  13   13  13    *  *  *  *  1   *  *  *  //Pendant of Fire
+  3   99   12   13  25   13  25    *  *  *  *  1   *  *  *  //Pendant of Ice
+  3   99   12   13  26   13  26    *  *  *  *  1   *  *  *  //Pendant of Wind
+  3   99   12   13  27   13  27    *  *  *  *  1   *  *  *  //Pendant of Water
+  3   99   12   13  28   13  28    *  *  *  *  1   *  *  *  //Pendant of Ability
+  3   99   12   13  171  13  171   *  *  *  *  1   *  *  *  //Necklace of Agony
+  3   99   12   13  172  13  172   *  *  *  *  1   *  *  *  //Solid Symbol
+  3   100  5    12  3    12  3     *  *  *  *  1   *  *  *  //Wings of Spirit
+  3   100  5    12  4    12  4     *  *  *  *  1   *  *  *  //Wings of Soul
+  3   100  5    12  5    12  5     *  *  *  *  1   *  *  *  //Wings of Devil
+  3   100  5    12  6    12  6     *  *  *  *  1   *  *  *  //Wings of Darkness
+  3   100  5    12  42   12  42    *  *  *  *  1   *  *  *  //Wings of Despair
+  3   100  5    12  49   12  49    *  *  *  *  1   *  *  *  //Cloak of Fighter
+  3   100  5    13  30   13  30    *  *  *  *  1   *  *  *  //Cape of Lord
+  3   102  5    12  36   12  36    *  *  *  *  1   *  *  *  //Wings of Storm
+  3   102  5    12  37   12  37    *  *  *  *  1   *  *  *  //Wings of Space Time
+  3   102  5    12  38   12  38    *  *  *  *  1   *  *  *  //Wings of Illusion
+  3   102  5    12  39   12  39    *  *  *  *  1   *  *  *  //Wings of Hurricane
+  3   102  5    12  40   12  40    *  *  *  *  1   *  *  *  //Mantle of Monarch
+  3   102  5    12  43   12  43    *  *  *  *  1   *  *  *  //Wings of Violent Wind
+  3   102  5    12  50   12  50    *  *  *  *  1   *  *  *  //Mantle of Warrior
+  3   112  0    13  3    13  3     *  *  *  *  1   *  *  *  //Dinorant
+  3   106  0    13  37   13  37    *  *  *  *  1   *  *  *  //Fenrir
+  3   90   4    13  109  13  109   *  *  *  *  *   *  *  *  //Ring of Sapphire
+  3   91   4    13  110  13  110   *  *  *  *  *   *  *  *  //Ring of Ruby
+  3   86   30   13  111  13  111   *  *  *  *  *   *  *  *  //Ring of Topaz
+  3   89   4    13  112  13  112   *  *  *  *  *   *  *  *  //Ring of Amethyst
+  3   92   10   13  113  13  113   *  *  *  *  *   *  *  *  //Pendant of Ruby
+  3   97   7    13  114  13  114   *  *  *  *  *   *  *  *  //Pendant of Emerald
+  3   99   12   13  115  13  115   *  *  *  *  *   *  *  *  //Pendant of Sapphire
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -238,44 +257,46 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    4         99            12          0000        2559        *          *          *                *                2            *           *           *          //General Weapon
-    4         98            12          2560        2579        *          *          *                *                2            *           *           *          //General Staff
-    4         98            12          2580        2589        *          *          *                *                2            *           *           *          //General Book
-    4         98            12          2590        3071        *          *          *                *                2            *           *           *          //General Staff
-    4         87            10          3072        3583        *          *          *                *                2            *           *           *          //General Shield
-    4         87            10          3584        6143        *          *          *                *                2            *           *           *          //General Armor
-    4         87            10          6664        6664        *          *          *                *                2            *           *           *          //Ring of Ice
-    4         87            10          6665        6665        *          *          *                *                2            *           *           *          //Ring of Poison
-    4         87            10          6677        6677        *          *          *                *                2            *           *           *          //Ring of Fire
-    4         87            10          6678        6678        *          *          *                *                2            *           *           *          //Ring of Earth
-    4         87            10          6679        6679        *          *          *                *                2            *           *           *          //Ring of Wind
-    4         87            10          6680        6680        *          *          *                *                2            *           *           *          //Ring of Magic
-    4         98            12          6668        6668        *          *          *                *                2            *           *           *          //Pendant of Lighting
-    4         98            12          6669        6669        *          *          *                *                2            *           *           *          //Pendant of Fire
-    4         98            12          6681        6681        *          *          *                *                2            *           *           *          //Pendant of Ice
-    4         98            12          6682        6682        *          *          *                *                2            *           *           *          //Pendant of Wind
-    4         98            12          6683        6683        *          *          *                *                2            *           *           *          //Pendant of Water
-    4         98            12          6684        6684        *          *          *                *                2            *           *           *          //Pendant of Ability
-    4         98            12          6827        6827        *          *          *                *                2            *           *           *          //Necklace of Agony
-    4         98            12          6828        6828        *          *          *                *                2            *           *           *          //Solid Symbol
-    4         101           5           6147        6147        *          *          *                *                2            *           *           *          //Wings of Spirit
-    4         101           5           6148        6148        *          *          *                *                2            *           *           *          //Wings of Soul
-    4         101           5           6149        6149        *          *          *                *                2            *           *           *          //Wings of Devil
-    4         101           5           6150        6150        *          *          *                *                2            *           *           *          //Wings of Darkness
-    4         101           5           6186        6186        *          *          *                *                2            *           *           *          //Wings of Despair
-    4         101           5           6193        6193        *          *          *                *                2            *           *           *          //Cloak of Fighter
-    4         101           5           6686        6686        *          *          *                *                2            *           *           *          //Cape of Lord
-    4         109           5           6180        6180        *          *          *                *                2            *           *           *          //Wings of Storm
-    4         109           5           6181        6181        *          *          *                *                2            *           *           *          //Wings of Space Time
-    4         109           5           6182        6182        *          *          *                *                2            *           *           *          //Wings of Illusion
-    4         109           5           6183        6183        *          *          *                *                2            *           *           *          //Wings of Hurricane
-    4         109           5           6184        6184        *          *          *                *                2            *           *           *          //Mantle of Monarch
-    4         109           5           6187        6187        *          *          *                *                2            *           *           *          //Wings of Violent Wind
-    4         109           5           6194        6194        *          *          *                *                2            *           *           *          //Mantle of Warrior
-    4         103           50          6659        6659        *          *          *                *                2            *           *           *          //Dinorant
+  4   99   12   0   0    4   1023  *  *  *  *  2   *  *  *  //General Weapon
+  4   98   12   5   0    5   19    *  *  *  *  2   *  *  *  //General Staff
+  4   98   12   5   20   5   29    *  *  *  *  2   *  *  *  //General Book
+  4   98   12   5   30   5   511   *  *  *  *  2   *  *  *  //General Staff
+  4   87   10   6   0    6   1023  *  *  *  *  2   *  *  *  //General Shield
+  4   87   10   6   512  6   513   *  *  *  *  2   *  *  *  //General Shield
+  4   87   10   7   0    11  1023  *  *  *  *  2   *  *  *  //General Armor
+  4   87   10   11  512  11  514   *  *  *  *  2   *  *  *  //General Armor
+  4   87   10   13  8    13  8     *  *  *  *  2   *  *  *  //Ring of Ice
+  4   87   10   13  9    13  9     *  *  *  *  2   *  *  *  //Ring of Poison
+  4   87   10   13  21   13  21    *  *  *  *  2   *  *  *  //Ring of Fire
+  4   87   10   13  22   13  22    *  *  *  *  2   *  *  *  //Ring of Earth
+  4   87   10   13  23   13  23    *  *  *  *  2   *  *  *  //Ring of Wind
+  4   87   10   13  24   13  24    *  *  *  *  2   *  *  *  //Ring of Magic
+  4   98   12   13  12   13  12    *  *  *  *  2   *  *  *  //Pendant of Lighting
+  4   98   12   13  13   13  13    *  *  *  *  2   *  *  *  //Pendant of Fire
+  4   98   12   13  25   13  25    *  *  *  *  2   *  *  *  //Pendant of Ice
+  4   98   12   13  26   13  26    *  *  *  *  2   *  *  *  //Pendant of Wind
+  4   98   12   13  27   13  27    *  *  *  *  2   *  *  *  //Pendant of Water
+  4   98   12   13  28   13  28    *  *  *  *  2   *  *  *  //Pendant of Ability
+  4   98   12   13  171  13  171   *  *  *  *  2   *  *  *  //Necklace of Agony
+  4   98   12   13  172  13  172   *  *  *  *  2   *  *  *  //Solid Symbol
+  4   101  5    12  3    12  3     *  *  *  *  2   *  *  *  //Wings of Spirit
+  4   101  5    12  4    12  4     *  *  *  *  2   *  *  *  //Wings of Soul
+  4   101  5    12  5    12  5     *  *  *  *  2   *  *  *  //Wings of Devil
+  4   101  5    12  6    12  6     *  *  *  *  2   *  *  *  //Wings of Darkness
+  4   101  5    12  42   12  42    *  *  *  *  2   *  *  *  //Wings of Despair
+  4   101  5    12  49   12  49    *  *  *  *  2   *  *  *  //Cloak of Fighter
+  4   101  5    13  30   13  30    *  *  *  *  2   *  *  *  //Cape of Lord
+  4   109  5    12  36   12  36    *  *  *  *  2   *  *  *  //Wings of Storm
+  4   109  5    12  37   12  37    *  *  *  *  2   *  *  *  //Wings of Space Time
+  4   109  5    12  38   12  38    *  *  *  *  2   *  *  *  //Wings of Illusion
+  4   109  5    12  39   12  39    *  *  *  *  2   *  *  *  //Wings of Hurricane
+  4   109  5    12  40   12  40    *  *  *  *  2   *  *  *  //Mantle of Monarch
+  4   109  5    12  43   12  43    *  *  *  *  2   *  *  *  //Wings of Violent Wind
+  4   109  5    12  50   12  50    *  *  *  *  2   *  *  *  //Mantle of Warrior
+  4   103  50   13  3    13  3     *  *  *  *  2   *  *  *  //Dinorant
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -287,45 +308,47 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    5         97            7           0000        2559        *          *          *                *                4            *           *           *          //General Weapon
-    5         97            7           2560        2579        *          *          *                *                4            *           *           *          //General Staff
-    5         97            7           2580        2589        *          *          *                *                4            *           *           *          //General Book
-    5         97            7           2590        3071        *          *          *                *                4            *           *           *          //General Staff
-    5         88            5           3072        3583        *          *          *                *                4            *           *           *          //General Shield
-    5         88            5           3584        6143        *          *          *                *                4            *           *           *          //General Armor
-    5         88            5           6664        6664        *          *          *                *                4            *           *           *          //Ring of Ice
-    5         88            5           6665        6665        *          *          *                *                4            *           *           *          //Ring of Poison
-    5         88            5           6677        6677        *          *          *                *                4            *           *           *          //Ring of Fire
-    5         88            5           6678        6678        *          *          *                *                4            *           *           *          //Ring of Earth
-    5         88            5           6679        6679        *          *          *                *                4            *           *           *          //Ring of Wind
-    5         88            5           6680        6680        *          *          *                *                4            *           *           *          //Ring of Magic
-    5         97            7           6668        6668        *          *          *                *                4            *           *           *          //Pendant of Lighting
-    5         97            7           6669        6669        *          *          *                *                4            *           *           *          //Pendant of Fire
-    5         97            7           6681        6681        *          *          *                *                4            *           *           *          //Pendant of Ice
-    5         97            7           6682        6682        *          *          *                *                4            *           *           *          //Pendant of Wind
-    5         97            7           6683        6683        *          *          *                *                4            *           *           *          //Pendant of Water
-    5         97            7           6684        6684        *          *          *                *                4            *           *           *          //Pendant of Ability
-    5         97            7           6827        6827        *          *          *                *                4            *           *           *          //Necklace of Agony
-    5         97            7           6828        6828        *          *          *                *                4            *           *           *          //Solid Symbol
-    5         102           3           6147        6147        *          *          *                *                4            *           *           *          //Wings of Spirit
-    5         102           3           6148        6148        *          *          *                *                4            *           *           *          //Wings of Soul
-    5         102           3           6149        6149        *          *          *                *                4            *           *           *          //Wings of Devil
-    5         102           3           6150        6150        *          *          *                *                4            *           *           *          //Wings of Darkness
-    5         102           3           6186        6186        *          *          *                *                4            *           *           *          //Wings of Despair
-    5         102           3           6193        6193        *          *          *                *                4            *           *           *          //Cloak of Fighter
-    5         102           3           6686        6686        *          *          *                *                4            *           *           *          //Cape of Lord
-    5         110           5           6180        6180        *          *          *                *                4            *           *           *          //Wings of Storm
-    5         110           5           6181        6181        *          *          *                *                4            *           *           *          //Wings of Space Time
-    5         110           5           6182        6182        *          *          *                *                4            *           *           *          //Wings of Illusion
-    5         110           5           6183        6183        *          *          *                *                4            *           *           *          //Wings of Hurricane
-    5         110           5           6184        6184        *          *          *                *                4            *           *           *          //Mantle of Monarch
-    5         110           5           6187        6187        *          *          *                *                4            *           *           *          //Wings of Violent Wind
-    5         110           5           6194        6194        *          *          *                *                4            *           *           *          //Mantle of Warrior
-    5         97            5           6659        6659        *          *          *                *                4            *           *           *          //Dinorant
-    5         108           0           6693        6693        *          *          *                *                4            *           *           *          //Fenrir
+  5   97   7    0   0    4   1023  *  *  *  *  4   *  *  *  //General Weapon
+  5   97   7    5   0    5   19    *  *  *  *  4   *  *  *  //General Staff
+  5   97   7    5   20   5   29    *  *  *  *  4   *  *  *  //General Book
+  5   97   7    5   30   5   511   *  *  *  *  4   *  *  *  //General Staff
+  5   88   5    6   0    6   1023  *  *  *  *  4   *  *  *  //General Shield
+  5   88   5    6   512  6   513   *  *  *  *  4   *  *  *  //General Shield
+  5   88   5    7   0    11  1023  *  *  *  *  4   *  *  *  //General Armor
+  5   88   5    11  512  11  514   *  *  *  *  4   *  *  *  //General Armor
+  5   88   5    13  8    13  8     *  *  *  *  4   *  *  *  //Ring of Ice
+  5   88   5    13  9    13  9     *  *  *  *  4   *  *  *  //Ring of Poison
+  5   88   5    13  21   13  21    *  *  *  *  4   *  *  *  //Ring of Fire
+  5   88   5    13  22   13  22    *  *  *  *  4   *  *  *  //Ring of Earth
+  5   88   5    13  23   13  23    *  *  *  *  4   *  *  *  //Ring of Wind
+  5   88   5    13  24   13  24    *  *  *  *  4   *  *  *  //Ring of Magic
+  5   97   7    13  12   13  12    *  *  *  *  4   *  *  *  //Pendant of Lighting
+  5   97   7    13  13   13  13    *  *  *  *  4   *  *  *  //Pendant of Fire
+  5   97   7    13  25   13  25    *  *  *  *  4   *  *  *  //Pendant of Ice
+  5   97   7    13  26   13  26    *  *  *  *  4   *  *  *  //Pendant of Wind
+  5   97   7    13  27   13  27    *  *  *  *  4   *  *  *  //Pendant of Water
+  5   97   7    13  28   13  28    *  *  *  *  4   *  *  *  //Pendant of Ability
+  5   97   7    13  171  13  171   *  *  *  *  4   *  *  *  //Necklace of Agony
+  5   97   7    13  172  13  172   *  *  *  *  4   *  *  *  //Solid Symbol
+  5   102  3    12  3    12  3     *  *  *  *  4   *  *  *  //Wings of Spirit
+  5   102  3    12  4    12  4     *  *  *  *  4   *  *  *  //Wings of Soul
+  5   102  3    12  5    12  5     *  *  *  *  4   *  *  *  //Wings of Devil
+  5   102  3    12  6    12  6     *  *  *  *  4   *  *  *  //Wings of Darkness
+  5   102  3    12  42   12  42    *  *  *  *  4   *  *  *  //Wings of Despair
+  5   102  3    12  49   12  49    *  *  *  *  4   *  *  *  //Cloak of Fighter
+  5   102  3    13  30   13  30    *  *  *  *  4   *  *  *  //Cape of Lord
+  5   110  5    12  36   12  36    *  *  *  *  4   *  *  *  //Wings of Storm
+  5   110  5    12  37   12  37    *  *  *  *  4   *  *  *  //Wings of Space Time
+  5   110  5    12  38   12  38    *  *  *  *  4   *  *  *  //Wings of Illusion
+  5   110  5    12  39   12  39    *  *  *  *  4   *  *  *  //Wings of Hurricane
+  5   110  5    12  40   12  40    *  *  *  *  4   *  *  *  //Mantle of Monarch
+  5   110  5    12  43   12  43    *  *  *  *  4   *  *  *  //Wings of Violent Wind
+  5   110  5    12  50   12  50    *  *  *  *  4   *  *  *  //Mantle of Warrior
+  5   97   5    13  3    13  3     *  *  *  *  4   *  *  *  //Dinorant
+  5   108  0    13  37   13  37    *  *  *  *  4   *  *  *  //Fenrir
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -337,43 +360,45 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    6         94            2           0000        2559        *          *          *                *                8            *           *           *          //General Weapon
-    6         96            2           2560        2579        *          *          *                *                8            *           *           *          //General Staff
-    6         115           2           2580        2589        *          *          *                *                8            *           *           *          //General Book
-    6         96            2           2590        3071        *          *          *                *                8            *           *           *          //General Staff
-    6         89            4           3072        3583        *          *          *                *                8            *           *           *          //General Shield
-    6         89            4           3584        6143        *          *          *                *                8            *           *           *          //General Armor
-    6         89            4           6664        6664        *          *          *                *                8            *           *           *          //Ring of Ice
-    6         89            4           6665        6665        *          *          *                *                8            *           *           *          //Ring of Poison
-    6         89            4           6677        6677        *          *          *                *                8            *           *           *          //Ring of Fire
-    6         89            4           6678        6678        *          *          *                *                8            *           *           *          //Ring of Earth
-    6         89            4           6679        6679        *          *          *                *                8            *           *           *          //Ring of Wind
-    6         89            4           6680        6680        *          *          *                *                8            *           *           *          //Ring of Magic
-    6         96            2           6668        6668        *          *          *                *                8            *           *           *          //Pendant of Lighting
-    6         94            2           6669        6669        *          *          *                *                8            *           *           *          //Pendant of Fire
-    6         96            2           6681        6681        *          *          *                *                8            *           *           *          //Pendant of Ice
-    6         94            2           6682        6682        *          *          *                *                8            *           *           *          //Pendant of Wind
-    6         96            2           6683        6683        *          *          *                *                8            *           *           *          //Pendant of Water
-    6         94            2           6684        6684        *          *          *                *                8            *           *           *          //Pendant of Ability
-    6         94            2           6827        6827        *          *          *                *                8            *           *           *          //Necklace of Agony
-    6         94            2           6828        6828        *          *          *                *                8            *           *           *          //Solid Symbol
-    6         103           50          6147        6147        *          *          *                *                8            *           *           *          //Wings of Spirit
-    6         103           50          6148        6148        *          *          *                *                8            *           *           *          //Wings of Soul
-    6         103           50          6149        6149        *          *          *                *                8            *           *           *          //Wings of Devil
-    6         103           50          6150        6150        *          *          *                *                8            *           *           *          //Wings of Darkness
-    6         103           50          6186        6186        *          *          *                *                8            *           *           *          //Wings of Despair
-    6         103           50          6193        6193        *          *          *                *                8            *           *           *          //Cloak of Fighter
-    6         105           5           6686        6686        *          *          *                *                8            *           *           *          //Cape of Lord
-    6         111           5           6180        6180        *          *          *                *                8            *           *           *          //Wings of Storm
-    6         111           5           6181        6181        *          *          *                *                8            *           *           *          //Wings of Space Time
-    6         111           5           6182        6182        *          *          *                *                8            *           *           *          //Wings of Illusion
-    6         111           5           6183        6183        *          *          *                *                8            *           *           *          //Wings of Hurricane
-    6         111           5           6184        6184        *          *          *                *                8            *           *           *          //Mantle of Monarch
-    6         111           5           6187        6187        *          *          *                *                8            *           *           *          //Wings of Violent Wind
-    6         111           5           6194        6194        *          *          *                *                8            *           *           *          //Mantle of Warrior
+  6   94   2    0   0    4   1023  *  *  *  *  8   *  *  *  //General Weapon
+  6   96   2    5   0    5   19    *  *  *  *  8   *  *  *  //General Staff
+  6   115  2    5   20   5   29    *  *  *  *  8   *  *  *  //General Book
+  6   96   2    5   30   5   511   *  *  *  *  8   *  *  *  //General Staff
+  6   89   4    6   0    6   1023  *  *  *  *  8   *  *  *  //General Shield
+  6   89   4    6   512  6   513   *  *  *  *  8   *  *  *  //General Shield
+  6   89   4    7   0    11  1023  *  *  *  *  8   *  *  *  //General Armor
+  6   89   4    11  512  11  514   *  *  *  *  8   *  *  *  //General Armor
+  6   89   4    13  8    13  8     *  *  *  *  8   *  *  *  //Ring of Ice
+  6   89   4    13  9    13  9     *  *  *  *  8   *  *  *  //Ring of Poison
+  6   89   4    13  21   13  21    *  *  *  *  8   *  *  *  //Ring of Fire
+  6   89   4    13  22   13  22    *  *  *  *  8   *  *  *  //Ring of Earth
+  6   89   4    13  23   13  23    *  *  *  *  8   *  *  *  //Ring of Wind
+  6   89   4    13  24   13  24    *  *  *  *  8   *  *  *  //Ring of Magic
+  6   96   2    13  12   13  12    *  *  *  *  8   *  *  *  //Pendant of Lighting
+  6   94   2    13  13   13  13    *  *  *  *  8   *  *  *  //Pendant of Fire
+  6   96   2    13  25   13  25    *  *  *  *  8   *  *  *  //Pendant of Ice
+  6   94   2    13  26   13  26    *  *  *  *  8   *  *  *  //Pendant of Wind
+  6   96   2    13  27   13  27    *  *  *  *  8   *  *  *  //Pendant of Water
+  6   94   2    13  28   13  28    *  *  *  *  8   *  *  *  //Pendant of Ability
+  6   94   2    13  171  13  171   *  *  *  *  8   *  *  *  //Necklace of Agony
+  6   94   2    13  172  13  172   *  *  *  *  8   *  *  *  //Solid Symbol
+  6   103  50   12  3    12  3     *  *  *  *  8   *  *  *  //Wings of Spirit
+  6   103  50   12  4    12  4     *  *  *  *  8   *  *  *  //Wings of Soul
+  6   103  50   12  5    12  5     *  *  *  *  8   *  *  *  //Wings of Devil
+  6   103  50   12  6    12  6     *  *  *  *  8   *  *  *  //Wings of Darkness
+  6   103  50   12  42   12  42    *  *  *  *  8   *  *  *  //Wings of Despair
+  6   103  50   12  49   12  49    *  *  *  *  8   *  *  *  //Cloak of Fighter
+  6   105  5    13  30   13  30    *  *  *  *  8   *  *  *  //Cape of Lord
+  6   111  5    12  36   12  36    *  *  *  *  8   *  *  *  //Wings of Storm
+  6   111  5    12  37   12  37    *  *  *  *  8   *  *  *  //Wings of Space Time
+  6   111  5    12  38   12  38    *  *  *  *  8   *  *  *  //Wings of Illusion
+  6   111  5    12  39   12  39    *  *  *  *  8   *  *  *  //Wings of Hurricane
+  6   111  5    12  40   12  40    *  *  *  *  8   *  *  *  //Mantle of Monarch
+  6   111  5    12  43   12  43    *  *  *  *  8   *  *  *  //Wings of Violent Wind
+  6   111  5    12  50   12  50    *  *  *  *  8   *  *  *  //Mantle of Warrior
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -385,34 +410,36 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    7         93            20          0000        2559        *          *          *                *                16           *           *           *          //General Weapon
-    7         95            20          2560        2579        *          *          *                *                16           *           *           *          //General Staff
-    7         114           20          2580        2589        *          *          *                *                16           *           *           *          //General Book
-    7         95            20          2590        3071        *          *          *                *                16           *           *           *          //General Staff
-    7         90            4           3072        3583        *          *          *                *                16           *           *           *          //General Shield
-    7         90            4           3584        6143        *          *          *                *                16           *           *           *          //General Armor
-    7         90            4           6664        6664        *          *          *                *                16           *           *           *          //Ring of Ice
-    7         90            4           6665        6665        *          *          *                *                16           *           *           *          //Ring of Poison
-    7         90            4           6677        6677        *          *          *                *                16           *           *           *          //Ring of Fire
-    7         90            4           6678        6678        *          *          *                *                16           *           *           *          //Ring of Earth
-    7         90            4           6679        6679        *          *          *                *                16           *           *           *          //Ring of Wind
-    7         90            4           6680        6680        *          *          *                *                16           *           *           *          //Ring of Magic
-    7         90            4           6832        6832        *          *          *                *                16           *           *           *          //Protection Ring
-    7         95            20          6668        6668        *          *          *                *                16           *           *           *          //Pendant of Lighting
-    7         93            20          6669        6669        *          *          *                *                16           *           *           *          //Pendant of Fire
-    7         95            20          6681        6681        *          *          *                *                16           *           *           *          //Pendant of Ice
-    7         93            20          6682        6682        *          *          *                *                16           *           *           *          //Pendant of Wind
-    7         95            20          6683        6683        *          *          *                *                16           *           *           *          //Pendant of Water
-    7         93            20          6684        6684        *          *          *                *                16           *           *           *          //Pendant of Ability
-    7         97            5           6147        6147        *          *          *                *                16           *           *           *          //Wings of Spirit
-    7         97            5           6148        6148        *          *          *                *                16           *           *           *          //Wings of Soul
-    7         97            5           6149        6149        *          *          *                *                16           *           *           *          //Wings of Devil
-    7         97            5           6150        6150        *          *          *                *                16           *           *           *          //Wings of Darkness
-    7         97            5           6186        6186        *          *          *                *                16           *           *           *          //Wings of Despair
-    7         97            5           6193        6193        *          *          *                *                16           *           *           *          //Cloak of Fighter
+  7   93   20   0   0    4   1023  *  *  *  *  16  *  *  *  //General Weapon
+  7   95   20   5   0    5   19    *  *  *  *  16  *  *  *  //General Staff
+  7   114  20   5   20   5   29    *  *  *  *  16  *  *  *  //General Book
+  7   95   20   5   30   5   511   *  *  *  *  16  *  *  *  //General Staff
+  7   90   4    6   0    6   1023  *  *  *  *  16  *  *  *  //General Shield
+  7   90   4    6   512  6   513   *  *  *  *  16  *  *  *  //General Shield
+  7   90   4    7   0    11  1023  *  *  *  *  16  *  *  *  //General Armor
+  7   90   4    11  512  11  514   *  *  *  *  16  *  *  *  //General Armor
+  7   90   4    13  8    13  8     *  *  *  *  16  *  *  *  //Ring of Ice
+  7   90   4    13  9    13  9     *  *  *  *  16  *  *  *  //Ring of Poison
+  7   90   4    13  21   13  21    *  *  *  *  16  *  *  *  //Ring of Fire
+  7   90   4    13  22   13  22    *  *  *  *  16  *  *  *  //Ring of Earth
+  7   90   4    13  23   13  23    *  *  *  *  16  *  *  *  //Ring of Wind
+  7   90   4    13  24   13  24    *  *  *  *  16  *  *  *  //Ring of Magic
+  7   90   4    13  176  13  176   *  *  *  *  16  *  *  *  //Protection Ring
+  7   95   20   13  12   13  12    *  *  *  *  16  *  *  *  //Pendant of Lighting
+  7   93   20   13  13   13  13    *  *  *  *  16  *  *  *  //Pendant of Fire
+  7   95   20   13  25   13  25    *  *  *  *  16  *  *  *  //Pendant of Ice
+  7   93   20   13  26   13  26    *  *  *  *  16  *  *  *  //Pendant of Wind
+  7   95   20   13  27   13  27    *  *  *  *  16  *  *  *  //Pendant of Water
+  7   93   20   13  28   13  28    *  *  *  *  16  *  *  *  //Pendant of Ability
+  7   97   5    12  3    12  3     *  *  *  *  16  *  *  *  //Wings of Spirit
+  7   97   5    12  4    12  4     *  *  *  *  16  *  *  *  //Wings of Soul
+  7   97   5    12  5    12  5     *  *  *  *  16  *  *  *  //Wings of Devil
+  7   97   5    12  6    12  6     *  *  *  *  16  *  *  *  //Wings of Darkness
+  7   97   5    12  42   12  42    *  *  *  *  16  *  *  *  //Wings of Despair
+  7   97   5    12  49   12  49    *  *  *  *  16  *  *  *  //Cloak of Fighter
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -424,28 +451,30 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    8         92            10          0000        2559        *          *          *                *                32           *           *           *          //General Weapon
-    8         92            10          2560        2579        *          *          *                *                32           *           *           *          //General Staff
-    8         92            10          2580        2589        *          *          *                *                32           *           *           *          //General Book
-    8         92            10          2590        3071        *          *          *                *                32           *           *           *          //General Staff
-    8         91            4           3072        3583        *          *          *                *                32           *           *           *          //General Shield
-    8         91            4           3584        6143        *          *          *                *                32           *           *           *          //General Armor
-    8         91            4           6664        6664        *          *          *                *                32           *           *           *          //Ring of Ice
-    8         91            4           6665        6665        *          *          *                *                32           *           *           *          //Ring of Poison
-    8         91            4           6677        6677        *          *          *                *                32           *           *           *          //Ring of Fire
-    8         91            4           6678        6678        *          *          *                *                32           *           *           *          //Ring of Earth
-    8         91            4           6679        6679        *          *          *                *                32           *           *           *          //Ring of Wind
-    8         91            4           6680        6680        *          *          *                *                32           *           *           *          //Ring of Magic
-    8         92            10          6668        6668        *          *          *                *                32           *           *           *          //Pendant of Lighting
-    8         92            10          6669        6669        *          *          *                *                32           *           *           *          //Pendant of Fire
-    8         92            10          6681        6681        *          *          *                *                32           *           *           *          //Pendant of Ice
-    8         92            10          6682        6682        *          *          *                *                32           *           *           *          //Pendant of Wind
-    8         92            10          6683        6683        *          *          *                *                32           *           *           *          //Pendant of Water
-    8         92            10          6684        6684        *          *          *                *                32           *           *           *          //Pendant of Ability
-    8         91            4           6779        6779        *          *          *                *                32           *           *           *          //skeleton
+  8   92   10   0   0    4   1023  *  *  *  *  32  *  *  *  //General Weapon
+  8   92   10   5   0    5   19    *  *  *  *  32  *  *  *  //General Staff
+  8   92   10   5   20   5   29    *  *  *  *  32  *  *  *  //General Book
+  8   92   10   5   30   5   511   *  *  *  *  32  *  *  *  //General Staff
+  8   91   4    6   0    6   1023  *  *  *  *  32  *  *  *  //General Shield
+  8   91   4    6   512  6   513   *  *  *  *  32  *  *  *  //General Shield
+  8   91   4    7   0    11  1023  *  *  *  *  32  *  *  *  //General Armor
+  8   91   4    11  512  11  514   *  *  *  *  32  *  *  *  //General Armor
+  8   91   4    13  8    13  8     *  *  *  *  32  *  *  *  //Ring of Ice
+  8   91   4    13  9    13  9     *  *  *  *  32  *  *  *  //Ring of Poison
+  8   91   4    13  21   13  21    *  *  *  *  32  *  *  *  //Ring of Fire
+  8   91   4    13  22   13  22    *  *  *  *  32  *  *  *  //Ring of Earth
+  8   91   4    13  23   13  23    *  *  *  *  32  *  *  *  //Ring of Wind
+  8   91   4    13  24   13  24    *  *  *  *  32  *  *  *  //Ring of Magic
+  8   92   10   13  12   13  12    *  *  *  *  32  *  *  *  //Pendant of Lighting
+  8   92   10   13  13   13  13    *  *  *  *  32  *  *  *  //Pendant of Fire
+  8   92   10   13  25   13  25    *  *  *  *  32  *  *  *  //Pendant of Ice
+  8   92   10   13  26   13  26    *  *  *  *  32  *  *  *  //Pendant of Wind
+  8   92   10   13  27   13  27    *  *  *  *  32  *  *  *  //Pendant of Water
+  8   92   10   13  28   13  28    *  *  *  *  32  *  *  *  //Pendant of Ability
+  8   91   4    13  123  13  123   *  *  *  *  32  *  *  *  //skeleton
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -457,22 +486,22 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    9         119           50          6656        6656        *          *          *                *                *            *           *           *          //Angel
-    9         125           10          6676        6676        *          *          *                *                *            *           *           *          //Wizard Ring
-    9         93            12          6693        6693        *          *          *                *                4            *           *           *          //Fenrir
-    9         127           10          6695        6695        *          *          *                *                *            *           *           *          //Elite Transformation Ring
-    9         123           20          6697        6697        *          *          *                *                *            *           *           *          //Christmas Ring
-    9         97            10          6720        6720        *          *          *                *                *            *           *           *          //Demon
-    9         119           50          6721        6721        *          *          *                *                *            *           *           *          //Spirit of Guardian
-    9         123           30          6732        6732        *          *          *                *                *            *           *           *          //Panda Ring
-    9         83            50          6736        6736        *          *          *                *                *            *           *           *          //Panda
-    9         83            50          6762        6762        *          *          *                *                *            *           *           *          //Unicorn
-    9         125           15          6763        6763        *          *          *                *                *            *           *           *          //Lethal Wizard Ring
-    9         123           40          6778        6778        *          *          *                *                *            *           *           *          //Skeleton Ring
-    9         97            10          6779        6779        *          *          *                *                *            *           *           *          //Skeleton
+  9   119  50   13  0    13  0     *  *  *  *  *   *  *  *  //Angel
+  9   125  10   13  20   13  20    *  *  *  *  *   *  *  *  //Wizard Ring
+  9   93   12   13  37   13  37    *  *  *  *  4   *  *  *  //Fenrir
+  9   127  10   13  39   13  39    *  *  *  *  *   *  *  *  //Elite Transformation Ring
+  9   123  20   13  41   13  41    *  *  *  *  *   *  *  *  //Christmas Ring
+  9   97   10   13  64   13  64    *  *  *  *  *   *  *  *  //Demon
+  9   119  50   13  65   13  65    *  *  *  *  *   *  *  *  //Spirit of Guardian
+  9   123  30   13  76   13  76    *  *  *  *  *   *  *  *  //Panda Ring
+  9   83   50   13  80   13  80    *  *  *  *  *   *  *  *  //Panda
+  9   83   50   13  106  13  106   *  *  *  *  *   *  *  *  //Unicorn
+  9   125  15   13  107  13  107   *  *  *  *  *   *  *  *  //Lethal Wizard Ring
+  9   123  40   13  122  13  122   *  *  *  *  *   *  *  *  //Skeleton Ring
+  9   97   10   13  123  13  123   *  *  *  *  *   *  *  *  //Skeleton
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -484,18 +513,18 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    10        97            10          6676        6676        *          *          *                *                *            *           *           *          //Wizard Ring
-    10        95            25          6693        6693        *          *          *                *                4            *           *           *          //Fenrir
-    10        121           1           6695        6695        *          *          *                *                *            *           *           *          //Elite Transformation Ring
-    10        86            50          6732        6732        *          *          *                *                *            *           *           *          //Panda Ring
-    10        117           50          6736        6736        *          *          *                *                *            *           *           *          //Panda
-    10        86            50          6762        6762        *          *          *                *                *            *           *           *          //Unicorn
-    10        97            10          6763        6763        *          *          *                *                *            *           *           *          //Lethal Wizard Ring
-    10        118           30          6778        6778        *          *          *                *                *            *           *           *          //Skeleton Ring
-    10        117           30          6779        6779        *          *          *                *                *            *           *           *          //Skeleton
+  10  97   10   13  20   13  20    *  *  *  *  *   *  *  *  //Wizard Ring
+  10  95   25   13  37   13  37    *  *  *  *  4   *  *  *  //Fenrir
+  10  121  1    13  39   13  39    *  *  *  *  *   *  *  *  //Elite Transformation Ring
+  10  86   50   13  76   13  76    *  *  *  *  *   *  *  *  //Panda Ring
+  10  117  50   13  80   13  80    *  *  *  *  *   *  *  *  //Panda
+  10  86   50   13  106  13  106   *  *  *  *  *   *  *  *  //Unicorn
+  10  97   10   13  107  13  107   *  *  *  *  *   *  *  *  //Lethal Wizard Ring
+  10  118  30   13  122  13  122   *  *  *  *  *   *  *  *  //Skeleton Ring
+  10  117  30   13  123  13  123   *  *  *  *  *   *  *  *  //Skeleton
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -507,11 +536,11 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    11        114           25          6693        6693        *          *          *                *                4            *           *           *          //Fenrir
-    11        118           30          6732        6732        *          *          *                *                *            *           *           *          //Panda Ring
+  11  114  25   13  37   13  37    *  *  *  *  4   *  *  *  //Fenrir
+  11  118  30   13  76   13  76    *  *  *  *  *   *  *  *  //Panda Ring
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -523,10 +552,10 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    12        121           2           6693        6693        *          *          *                *                4            *           *           *          //Fenrir
+  12  121  2    13  37   13  37    *  *  *  *  4   *  *  *  //Fenrir
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -538,10 +567,10 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    13        122           2           6693        6693        *          *          *                *                4            *           *           *          //Fenrir
+  13  122  2    13  37   13  37    *  *  *  *  4   *  *  *  //Fenrir
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Item Option
 // The options an item gets by itself: skill, luck, additional and excellent, by item range. Each row gives one effect to the items of a range that meet the conditions.
@@ -553,8 +582,8 @@
 //   Excellent options: A mask of excellent options (1, 2, 4, 8, 16, 32). The item needs at least one of them. Any does not check.
 //   Ancient: -1 Any | 0 No ancient | 1 First ancient type | 2 Second ancient type | 3 Any ancient type
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~15]    [0~100000]    [0~1000]    [0~8191]    [0~8191]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
+//  [0~15]    [0~100000]    [0~1000]    [Section] [Index]    [Section] [Index]    [*/0~1]    [*/0~1]    [*/0~7]          [*/0~7]          [*/0~63]     [*/0~15]    [*/0~15]    [*/0~3]
 //  Slot      Effect        Value       FromItem    ToItem      Skill      Luck       MinAdditional    MaxAdditional    Excellent    MinLevel    MaxLevel    Ancient
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    13        115           195         2560        2560        *          *          *                *                *            0           0           *          // CURSE-TRACE TEST: Skull Staff (5,0) +0, +195% Curse Damage
+  13  115  195  5   0    5   0     *  *  *  *  *   0  0  *  // CURSE-TRACE TEST: Skull Staff (5,0) +0, +195% Curse Damage
 end

@@ -48,7 +48,8 @@ local OBJECT_USER = 1
 local OBJECT_ONLINE = 3
 
 local EventNames = { [0] = "bc", "ds", "cc", "it", "doppelganger", "imperial", "crywolf", "kanturu" }
-local JewelItems = { bless = 7181, soul = 7182, life = 7184 }
+local MAX_ITEM_TYPE = 1024 -- Keep in sync with GameServer ItemManager.h
+local JewelItems = { bless = 14349, soul = 14350, life = 14352 }
 
 local Types = {
 	monster_kill = true, boss_kill = true, player_kill = true, duel_win = true,
@@ -295,8 +296,8 @@ Events.On("ItemPick", function(aIndex, mapItem)
 		return
 	end
 
-	local section = math.floor(item.Index / 512)
-	local index = item.Index % 512
+	local section = math.floor(item.Index / MAX_ITEM_TYPE)
+	local index = item.Index % MAX_ITEM_TYPE
 
 	Progress("item_pick", aIndex, 1, function(f)
 		return (f.section == nil or f.section == section)

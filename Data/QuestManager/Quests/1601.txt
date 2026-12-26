@@ -41,24 +41,26 @@
 //  [*/0~1]       [*/1~9999]    [*/1~9999]    [*/0~65535]    [*/0~65535]    [*/0~65535]    [*/0~65535]    [*/0~65535]       [*/0~65535]       [*/0~255]    [*/0~255]    [0~1]    [0~1]    [0~1]    [0~1]    [0~1]    [0~1]    [0~1]    [0~1]
 //  FinishType    CycleCount    CycleReset    MinLevel       MaxLevel       MinReset       MaxReset       MinMasterReset    MaxMasterReset    MinVip       MaxVip       DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    1             *             *             300            400            *              *              *                 *                 *            *            0        1        0        0        0        0        0        0
+	1				*				*				300		400				*		*			*		*			*		*				0		1		0		0		0		0		0		0
 end
 
-//------------------------------------------------------------------------------------------------------------------------
-// SECTION 1 - Quest Requirements (Monster: 1 [Monster] [Count] / Item: 3 ... / Zen: 0 [Amount] / Event: 4 [Index] [Level] [Wins])
-//------------------------------------------------------------------------------------------------------------------------
+//----------------------------------------------------------
+// Requirements
+// What the player has to do or hand in, at most 6 rows in total (requirements and rewards each). Rows have different columns: the first number is the kind and the rest depend on it. 0 Zen: Amount. 1 Kill Monsters: Monster, Count. 2 Coins: WCoinC, WCoinP, Goblin Points. 3 Hand In An Item: Item Type (0 to 15), Item Index (0 to 511), Class (* any class, or the number of the only class that needs it: 0 DW, 1 DK, 2 FE, 3 MG, 4 DL, 5 SU, 6 RF, 7 GL), Count, Level (* any), Durability (* any), Skill (* any, 0, 1), Luck (* any, 0, 1), Additional Option (* any, 0 to 7), Excellent (* any, 0 to 63 as a sum of its option bits). 4 Win An Event: Event (0 Blood Castle, 1 Devil Square, 2 Chaos Castle, 3 Illusion Temple, 4 Doppelganger, 5 Imperial Fortress, 6 Crywolf, 7 Kanturu), Event Level (1 to 8 Blood Castle, 1 to 7 Devil Square and Chaos Castle, 1 to 6 Illusion Temple, 0 for the others), Wins. 5 Talk To An NPC: NPC (monster number).
+//----------------------------------------------------------
+//  Value1    Value2    Value3
+//----------------------------------------------------------
 1
-	1    561    1     //Matar 1 Medusa
-	3    14     16    *    3    *    *    *    *    *    *    //Entregar 3 Jewel of Life
+	1				561				1			//Matar 1 Medusa
+	3				14				16				*				3			*				*				*				*				*				*				//Entregar 3 Jewel of Life
 end
 
-//--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  SECTION    2           -     Quest    Rewards    (Zen:    0    /    LevelPoints:    1    [Type]    [Points]    /    Item:    3    [19    cols]    /    Experience:    4)
-//--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//------------------------------------------------------------------------------------------------------------------------
+// SECTION 2 - Quest Rewards (Zen: 0 / LevelPoints: 1 [Type] [Points] / Item: 3 [19 cols] / Experience: 4)
 //	Item	[Type]	[Index]	[Class]	[Count]	[Level]	[Durability]	[Skill]	[Luck]	[Option]	[Excellent]	[Ancient]	[Harmony]	[380]	[Socket x5]	[Time]
-//--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//------------------------------------------------------------------------------------------------------------------------
 2
-    0          23240000
-    4          18000000
-    3          0           17    1        1          11       *    1    1               3    3         0           0    0        *    *      *        *    *              0     //Dark Breaker +11
+	0				23240000
+	4				18000000
+	3				0				17				1				1				11				*				1				1				3				3				0				0				0				*				*				*				*				*				0			//Dark Breaker +11
 end

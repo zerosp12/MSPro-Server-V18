@@ -36,6 +36,7 @@
     0379            00            032          031          03           //Natasha Firecracker Merchant
     0522            00            229          221          01           //Jerint the Assistant
     0582            00            207          040          03           //Gillard (Quests)
+    229             1             183          29           2	// Marlon
 end
 
 //---------------------------------------------------------------------------------------------------------------
@@ -54,6 +55,7 @@ end
     25              4             41             202            51           212          -1           5             //Ice Queen
     20              4             142            157            152          167          -1           4             // Elite Yeti
     24              4             221            81             231          91           -1           5             // Worm
+    22              3             35             14             35           14           *            10	// Ice Monster
 end
 
 //------
@@ -63,6 +65,31 @@ end
 // MonsterIndex   SpawnRange    LocationX   LocationY   Direction
 //-----------------------------------------------------------------------------------------------------------
 2
+	24  		  03			166 		65  		-1		// Worm (Quest Progresiva)
+	24  		  03			165 		23  		-1		// Worm (Quest Progresiva)
+	24  		  03			162 		22  		-1		// Worm (Quest Progresiva)
+	24  		  03			242 		81  		-1		// Worm (Quest Progresiva)
+	24  		  03			226 		86  		-1		// Worm (Quest Progresiva)
+	24  		  03			158 		9   		-1		// Worm (Quest Progresiva)
+	24  		  03			154 		23  		-1		// Worm (Quest Progresiva)
+	24  		  03			171 		15  		-1		// Worm (Quest Progresiva)
+	24  		  03			156 		10  		-1		// Worm (Quest Progresiva)
+	24  		  03			172 		12  		-1		// Worm (Quest Progresiva)
+	24  		  03			164 		63  		-1		// Worm (Quest Progresiva)
+	24  		  03			226 		84  		-1		// Worm (Quest Progresiva)
+	24  		  03			160 		8   		-1		// Worm (Quest Progresiva)
+	24  		  03			240 		86  		-1		// Worm (Quest Progresiva)
+	24  		  03			242 		94  		-1		// Worm (Quest Progresiva)
+	24  		  03			171 		9   		-1		// Worm (Quest Progresiva)
+	24  		  03			221 		82  		-1		// Worm (Quest Progresiva)
+	24  		  03			153 		18  		-1		// Worm (Quest Progresiva)
+	24  		  03			173 		68  		-1		// Worm (Quest Progresiva)
+	24  		  03			162 		50  		-1		// Worm (Quest Progresiva)
+	24  		  03			243 		78  		-1		// Worm (Quest Progresiva)
+	24  		  03			219 		83  		-1		// Worm (Quest Progresiva)
+	24  		  03			240 		82  		-1		// Worm (Quest Progresiva)
+	25  		  03			64  		209 		-1		// IceQueen (Quest Progresiva)
+	25  		  03			91  		190 		-1		// IceQueen (Quest Progresiva)
 end
 
 //------

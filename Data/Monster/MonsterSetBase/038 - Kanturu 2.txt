@@ -73,6 +73,28 @@ end
 // MonsterIndex   SpawnRange    LocationX   LocationY   Direction
 //-----------------------------------------------------------------------------------------------------------
 2
+	358 		  03			175 		121 		-1		// Persona (Quest Progresiva)
+	358 		  03			108 		140 		-1		// Persona (Quest Progresiva)
+	358 		  03			168 		95  		-1		// Persona (Quest Progresiva)
+	359 		  03			155 		103 		-1		// TwinTale (Quest Progresiva)
+	360 		  03			174 		116 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			173 		113 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			152 		100 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			176 		140 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			153 		150 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			140 		148 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			107 		146 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			146 		145 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			155 		120 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			119 		135 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			153 		137 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			154 		103 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			148 		156 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			174 		130 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			153 		105 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			153 		107 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			128 		136 		-1		// Dreadfear (Quest Progresiva)
+	360 		  03			113 		135 		-1		// Dreadfear (Quest Progresiva)
 end
 
 //------

@@ -15,9 +15,13 @@
 //  Index       MapNumber    MaxLife       DamageMin     DamageMax     Defense       AttackRate    DefenseRate    ExperienceRate
 //------------------------------------------------------------------------------------------------------------------------------
 0
-    0           -1           100000        100           100           100000000     100           10000          100               //
+    0           -1           100000        100           100           64534         100           100            100               //
 end
 
+//--------------------------------------------------------------------------
+// Respawn
+//--------------------------------------------------------------------------
+// Respawn
 //--------------------------------------------------------------------------
 // Respawn
 // How long the monster takes to come back.
@@ -104,6 +108,10 @@ end
 
 //-------------------------------------------------------------------------
 // Life Refill
+//-------------------------------------------------------------------------
+// Life Refill
+//-------------------------------------------------------------------------
+// Life Refill
 // The monster recovers life while it is fighting.
 //   Variant: Number of the variant of part 1 (Variants) this row belongs to. A row whose number is not there is ignored.
 //   From life (%): The monster only recovers while its life is between From and To (percent).
@@ -129,7 +137,7 @@ end
 //  Index       AccountLevel    MinLevel    MaxLevel    MinResets    MaxResets    MinMasterResets    MaxMasterResets    DmgRate
 //------------------------------------------------------------------------------------------------------------------------------
 8
-    0           -1              0           200         -1           -1           -1                 -1                 100
+//    0           -1              0           200         -1           -1           -1                 -1                 100
 end
 
 //==============

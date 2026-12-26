@@ -87,6 +87,33 @@ end
 // MonsterIndex   SpawnRange    LocationX   LocationY   Direction
 //-----------------------------------------------------------------------------------------------------------
 2
+	45  		  03			22  		122 		-1		// Bahamut (Quest Progresiva)
+	49  		  03			31  		231 		-1		// Hydra (Quest Progresiva)
+	49  		  03			28  		227 		-1		// Hydra (Quest Progresiva)
+	49  		  03			227 		207 		-1		// Hydra (Quest Progresiva)
+	49  		  03			213 		183 		-1		// Hydra (Quest Progresiva)
+	49  		  03			221 		201 		-1		// Hydra (Quest Progresiva)
+	49  		  03			221 		199 		-1		// Hydra (Quest Progresiva)
+	49  		  03			217 		192 		-1		// Hydra (Quest Progresiva)
+	49  		  03			207 		185 		-1		// Hydra (Quest Progresiva)
+	49  		  03			221 		196 		-1		// Hydra (Quest Progresiva)
+	49  		  03			220 		194 		-1		// Hydra (Quest Progresiva)
+	49  		  03			29  		232 		-1		// Hydra (Quest Progresiva)
+	49  		  03			220 		191 		-1		// Hydra (Quest Progresiva)
+	49  		  03			17  		226 		-1		// Hydra (Quest Progresiva)
+	49  		  03			211 		188 		-1		// Hydra (Quest Progresiva)
+	49  		  03			217 		196 		-1		// Hydra (Quest Progresiva)
+	49  		  03			24  		230 		-1		// Hydra (Quest Progresiva)
+	49  		  03			210 		196 		-1		// Hydra (Quest Progresiva)
+	49  		  03			213 		194 		-1		// Hydra (Quest Progresiva)
+	49  		  03			230 		193 		-1		// Hydra (Quest Progresiva)
+	49  		  03			222 		190 		-1		// Hydra (Quest Progresiva)
+	49  		  03			210 		194 		-1		// Hydra (Quest Progresiva)
+	49  		  03			212 		185 		-1		// Hydra (Quest Progresiva)
+	49  		  03			209 		184 		-1		// Hydra (Quest Progresiva)
+	49  		  03			30  		227 		-1		// Hydra (Quest Progresiva)
+	49  		  03			217 		198 		-1		// Hydra (Quest Progresiva)
+	49  		  03			231 		204 		-1		// Hydra (Quest Progresiva)
 end
 
 //------

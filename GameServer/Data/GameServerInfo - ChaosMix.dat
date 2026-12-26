@@ -33,7 +33,7 @@
     3         -1           50         50         50         50         //Mix Item Level +10
     4         -1           65         65         65         65         //Mix Item Level +11
     5         -1           100        100        100        100        //Dinorant
-    6         -1           106        100        100        100        //Fruit
+    6         -1           100        100        100        100        //Fruit
     7         -1           60         70         80         90         //Wing Level 2
     8         1            99         99         99         99         //Blood Castle 1
     8         2            80         80         80         80         //Blood Castle 2
@@ -76,8 +76,8 @@
     39        -1           66         66         66         66         //Wings Level 3
     42        -1           100        100        100        100        //create Seed
     43        -1           100        100        100        100        //create Seed Sphere
-    46        -1           100        100        100        100        //Imperial Guardin Key(Rafe Fijo 100%)
-    47        -1           100        100        100        100        //Silver & Golden Chest(Rafe Fijo 100%
+    46        -1           100        100        100        100        //Imperial Guardin Key
+    47        -1           100        100        100        100        //Silver & Golden Chest
     49        -1           50         55         60         80         //Mix Item Level +14
     50        -1           50         55         60         80         //Mix Item Level +15
     51        -1           100        100        100        100        //Lucky Item Create

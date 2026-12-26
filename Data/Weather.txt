@@ -1,0 +1,85 @@
+//-----------------------------------------------------------------------------------------------------------------
+//->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
+//->>  Web: www.muserverpro.com
+//->>  FB: @mspromu
+//->>  2020 - 2026 MuServerPro Team
+//-----------------------------------------------------------------------------------------------------------------
+
+// MSPro weather per map. Maps without a section keep the classic random weather (every 10-20 s).
+// Type: 0 = always clear, 1 = rain, 2 = snow (the client draws rain on Lorencia/Noria/Elbeland/Karutan, snow on Devias/Raklion)
+// Chance: % of periods with weather (the rest are clear)
+// MinSec/MaxSec: length of each period in seconds
+// MinIntensity/MaxIntensity: 0-9
+// Reloads with the common data reload.
+
+[0]
+; Lorencia
+Type=1
+Chance=35
+MinSec=60
+MaxSec=300
+MinIntensity=3
+MaxIntensity=9
+
+[3]
+; Noria
+Type=1
+Chance=35
+MinSec=60
+MaxSec=300
+MinIntensity=3
+MaxIntensity=9
+
+[51]
+; Elbeland
+Type=1
+Chance=30
+MinSec=60
+MaxSec=300
+MinIntensity=3
+MaxIntensity=9
+
+[80]
+; Karutan 1
+Type=1
+Chance=40
+MinSec=60
+MaxSec=300
+MinIntensity=4
+MaxIntensity=9
+
+[81]
+; Karutan 2
+Type=1
+Chance=40
+MinSec=60
+MaxSec=300
+MinIntensity=4
+MaxIntensity=9
+
+[2]
+; Devias
+Type=2
+Chance=60
+MinSec=120
+MaxSec=600
+MinIntensity=2
+MaxIntensity=9
+
+[57]
+; Raklion
+Type=2
+Chance=70
+MinSec=120
+MaxSec=600
+MinIntensity=3
+MaxIntensity=9
+
+[58]
+; Raklion boss
+Type=2
+Chance=70
+MinSec=120
+MaxSec=600
+MinIntensity=3
+MaxIntensity=9

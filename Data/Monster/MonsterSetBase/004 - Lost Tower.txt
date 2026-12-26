@@ -21,6 +21,12 @@
 //  MonsterIndex    SpawnRadius    LocationX    LocationY    Direction
 //--------------------------------------------------------------------
     0582            00             206          82           1            //Gillard (Quests)
+    2101            00             202          75           -1           //Mining Area (Small)
+    2101            00             206          80           -1           //Mining Area (Small)
+    2101            00             211          80           -1           //Mining Area (Small)
+    2102            00             212          76           -1           //Mining Area (Medium)
+    2102            00             208          72           -1           //Mining Area (Medium)
+    2103            00             207          76           -1           //Mining Area (Large)
 end
 
 1

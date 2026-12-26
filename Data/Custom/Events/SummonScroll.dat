@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -12,10 +13,10 @@
 //   Scroll: Number of the scroll. The next parts use it.
 //   Item: Item that is the scroll.
 //----------------------------------------------------------
-//  [0~999]    [0~8191]
+//  [0~999]    [Section] [Index]
 //  Scroll     Item
 //----------------------------------------------------------
-    0          7681
+  0  15  1
 end
 
 1

@@ -27,9 +27,9 @@
 //-----------------------------------------------------------
 0
     1           582             0          130        125
-    2           582             3          174        110
-    3           582             51         52         223
-    4           582             2          207        40
+    2	582	3	168	110
+    3	582	51	39	223
+    4	582	2	223	52
     5           582             1          108        245
     6           582             4          206        82
     7           582             7          21         15
@@ -62,190 +62,6 @@ end
 //  [0~65535]     [Text]
 //  QuestIndex    Name
 //----------------------------------------------------------
-    1             "01 - Primeros Pasos"
-    1020          "02 - Alas de Aprendiz (DW)"
-    1021          "02 - Alas de Aprendiz (DK)"
-    1022          "02 - Alas de Aprendiz (ELF)"
-    1023          "02 - Alas de Aprendiz (MG)"
-    1024          "02 - Alas de Aprendiz (DL)"
-    1025          "02 - Alas de Aprendiz (SUM)"
-    1026          "02 - Alas de Aprendiz (RF)"
-    1027          "02 - Alas de Aprendiz (GL)"
-    3             "03 - Escorpiones de Noria"
-    4             "04 - Bosque de Noria"
-    5             "05 - Elite de Lorencia"
-    6             "06 - Golems y Gigantes"
-    7             "07 - Lobos de Elbeland"
-    1080          "08 - Arma del Guerrero (DW)"
-    1081          "08 - Arma del Guerrero (DK)"
-    1082          "08 - Arma del Guerrero (ELF)"
-    1083          "08 - Arma del Guerrero (MG)"
-    1084          "08 - Arma del Guerrero (DL)"
-    1085          "08 - Arma del Guerrero (SUM)"
-    1086          "08 - Arma del Guerrero (RF)"
-    1087          "08 - Arma del Guerrero (GL)"
-    9             "09 - Primeras Joyas"
-    10            "10 - Osos de Elbeland"
-    11            "11 - Ofrenda del Caos"
-    12            "12 - Dungeon I"
-    13            "13 - Dungeon II"
-    14            "14 - Yetis de Elite"
-    1150          "15 - Armadura del Heroe (DW)"
-    1151          "15 - Armadura del Heroe (DK)"
-    1152          "15 - Armadura del Heroe (ELF)"
-    1153          "15 - Armadura del Heroe (MG)"
-    1154          "15 - Armadura del Heroe (DL)"
-    1155          "15 - Armadura del Heroe (SUM)"
-    1156          "15 - Armadura del Heroe (RF)"
-    1157          "15 - Armadura del Heroe (GL)"
-    16            "16 - Reina de Hielo"
-    17            "17 - Profundidades del Dungeon"
-    18            "18 - Plaza del Diablo I"
-    19            "19 - Cazador de Gorgonas"
-    1200          "20 - Alas de Primer Nivel (DW)"
-    1201          "20 - Alas de Primer Nivel (DK)"
-    1202          "20 - Alas de Primer Nivel (ELF)"
-    1203          "20 - Alas de Primer Nivel (MG)"
-    1204          "20 - Alas de Primer Nivel (DL)"
-    1205          "20 - Alas de Primer Nivel (SUM)"
-    1206          "20 - Alas de Primer Nivel (RF)"
-    1207          "20 - Alas de Primer Nivel (GL)"
-    21            "21 - Atlans I"
-    22            "22 - Torre Perdida I"
-    23            "23 - Torre Perdida II"
-    24            "24 - Caballeros de la Muerte"
-    25            "25 - Senor Balrog"
-    26            "26 - Atlans II"
-    27            "27 - Rey Lagarto"
-    28            "28 - Castillo de Sangre I"
-    29            "29 - Tarkan I"
-    1300          "30 - Arma Legendaria (DW)"
-    1301          "30 - Arma Legendaria (DK)"
-    1302          "30 - Arma Legendaria (ELF)"
-    1303          "30 - Arma Legendaria (MG)"
-    1304          "30 - Arma Legendaria (DL)"
-    1305          "30 - Arma Legendaria (SUM)"
-    1306          "30 - Arma Legendaria (RF)"
-    1307          "30 - Arma Legendaria (GL)"
-    31            "31 - Tarkan II"
-    32            "32 - Caballero del Rayo"
-    33            "33 - Aida I"
-    34            "34 - Aida II"
-    35            "35 - Bruja de Aida"
-    36            "36 - Icarus I"
-    37            "37 - Icarus II"
-    38            "38 - Plaza del Diablo II"
-    39            "39 - Icarus III"
-    1400          "40 - Armadura Ancestral (DW)"
-    1401          "40 - Armadura Ancestral (DK)"
-    1402          "40 - Armadura Ancestral (ELF)"
-    1403          "40 - Armadura Ancestral (MG)"
-    1404          "40 - Armadura Ancestral (DL)"
-    1405          "40 - Armadura Ancestral (SUM)"
-    1406          "40 - Armadura Ancestral (RF)"
-    1407          "40 - Armadura Ancestral (GL)"
-    41            "41 - Tierra de Prueba I"
-    42            "42 - Tierra de Prueba II"
-    43            "43 - Tierra de Prueba"
-    44            "44 - Kalima Oscura"
-    45            "45 - Kanturu I"
-    46            "46 - Kanturu II"
-    47            "47 - Kanturu III"
-    48            "48 - Castillo de Sangre II"
-    49            "49 - Ruinas de Kanturu"
-    1500          "50 - Alas de Segundo Nivel (DW)"
-    1501          "50 - Alas de Segundo Nivel (DK)"
-    1502          "50 - Alas de Segundo Nivel (ELF)"
-    1503          "50 - Alas de Segundo Nivel (MG)"
-    1504          "50 - Alas de Segundo Nivel (DL)"
-    1505          "50 - Alas de Segundo Nivel (SUM)"
-    1506          "50 - Alas de Segundo Nivel (RF)"
-    1507          "50 - Alas de Segundo Nivel (GL)"
-    51            "51 - Torre de Refinamiento"
-    52            "52 - Tributo de Kanturu"
-    53            "53 - Barracas de Balgass I"
-    54            "54 - Fortaleza de Crywolf"
-    55            "55 - Refugio de Balgass"
-    56            "56 - Pantano de la Calma I"
-    57            "57 - Pantano de la Calma II"
-    58            "58 - Pantano de la Calma III"
-    59            "59 - Cazador de Napins"
-    1600          "60 - Arma Divina (DW)"
-    1601          "60 - Arma Divina (DK)"
-    1602          "60 - Arma Divina (ELF)"
-    1603          "60 - Arma Divina (MG)"
-    1604          "60 - Arma Divina (DL)"
-    1605          "60 - Arma Divina (SUM)"
-    1606          "60 - Arma Divina (RF)"
-    1607          "60 - Arma Divina (GL)"
-    61            "61 - Raklion I"
-    62            "62 - Raklion II"
-    63            "63 - Caballeros de Hierro"
-    64            "64 - Selupan"
-    65            "65 - Vulcanus I"
-    66            "66 - Vulcanus II"
-    67            "67 - Vulcanus III"
-    68            "68 - Templo de la Ilusion"
-    69            "69 - Karutan I"
-    1700          "70 - Armadura Real (DW)"
-    1701          "70 - Armadura Real (DK)"
-    1702          "70 - Armadura Real (ELF)"
-    1703          "70 - Armadura Real (MG)"
-    1704          "70 - Armadura Real (DL)"
-    1705          "70 - Armadura Real (SUM)"
-    1706          "70 - Armadura Real (RF)"
-    1707          "70 - Armadura Real (GL)"
-    71            "71 - Karutan II"
-    72            "72 - Karutan III"
-    73            "73 - Aida Sangrienta I"
-    74            "74 - Aida Sangrienta II"
-    75            "75 - Guerreros de Kanturu"
-    76            "76 - Castillo de Sangre III"
-    77            "77 - Genocidas"
-    78            "78 - Pantano Oscuro"
-    79            "79 - Raklion Oscuro"
-    80            "80 - Montura Legendaria"
-    81            "81 - Veterano de Kalima"
-    82            "82 - Castillo del Caos"
-    83            "83 - Doppelganger"
-    84            "84 - Cazador de Jefes I"
-    85            "85 - Kundun"
-    86            "86 - Guardian Imperial"
-    87            "87 - Coleccionista de Joyas"
-    88            "88 - Maestro Joyero"
-    89            "89 - Cazador de Jefes II"
-    1900          "90 - Alas de Tercer Nivel (DW)"
-    1901          "90 - Alas de Tercer Nivel (DK)"
-    1902          "90 - Alas de Tercer Nivel (ELF)"
-    1903          "90 - Alas de Tercer Nivel (MG)"
-    1904          "90 - Alas de Tercer Nivel (DL)"
-    1905          "90 - Alas de Tercer Nivel (SUM)"
-    1906          "90 - Alas de Tercer Nivel (RF)"
-    1907          "90 - Alas de Tercer Nivel (GL)"
-    91            "91 - Fin de la Pesadilla"
-    92            "92 - Senor de Raklion"
-    93            "93 - Furia de Medusa"
-    94            "94 - Arena de Campeones"
-    1950          "95 - Arma Suprema (DW)"
-    1951          "95 - Arma Suprema (DK)"
-    1952          "95 - Arma Suprema (ELF)"
-    1953          "95 - Arma Suprema (MG)"
-    1954          "95 - Arma Suprema (DL)"
-    1955          "95 - Arma Suprema (SUM)"
-    1956          "95 - Arma Suprema (RF)"
-    1957          "95 - Arma Suprema (GL)"
-    96            "96 - Plaza del Diablo Final"
-    97            "97 - Templo Final"
-    98            "98 - Masacre Final"
-    99            "99 - Ofrenda Final"
-    2000          "100 - Leyenda de MU (DW)"
-    2001          "100 - Leyenda de MU (DK)"
-    2002          "100 - Leyenda de MU (ELF)"
-    2003          "100 - Leyenda de MU (MG)"
-    2004          "100 - Leyenda de MU (DL)"
-    2005          "100 - Leyenda de MU (SUM)"
-    2006          "100 - Leyenda de MU (RF)"
-    2007          "100 - Leyenda de MU (GL)"
 
 //----------------------------------------------------------
 // Quest List
@@ -322,6 +138,305 @@ end
     6142          "Caceria Doble - Raklion"
     6143          "Mision Semanal - Raklion"
     6144          "Encargo de Joyas - Raklion"
+// Progressive Quests V2
+	1				"01 - Lorencia (Spider)"
+	1020				"02 - Alas de Aprendiz (DW)"
+	1021				"02 - Alas de Aprendiz (DK)"
+	1022				"02 - Alas de Aprendiz (ELF)"
+	1023				"02 - Alas de Aprendiz (MG)"
+	1024				"02 - Alas de Aprendiz (DL)"
+	1025				"02 - Alas de Aprendiz (SUM)"
+	1026				"02 - Alas de Aprendiz (RF)"
+	1027				"02 - Alas de Aprendiz (GL)"
+	1030				"03 - Lorencia (Budge Dragon)"
+	1031				"03 - Noria (Chain Scorpion)"
+	1032				"03 - Elbeland (Strange Rabbit)"
+	1040				"04 - Lorencia (Giant)"
+	1041				"04 - Noria (Hunter)"
+	1042				"04 - Elbeland (Polluted Butterfly)"
+	1050				"05 - Noria (Hunter)"
+	1051				"05 - Lorencia (Elite Bull Fighter)"
+	1052				"05 - Elbeland (Polluted Butterfly)"
+	1060				"06 - Noria (Stone Golem)"
+	1061				"06 - Lorencia (Skeleton)"
+	1062				"06 - Elbeland (Werewolf)"
+	1070				"07 - Elbeland (Hideous Rabbit)"
+	1071				"07 - Lorencia (Giant)"
+	1072				"07 - Dungeon (Skeleton)"
+	1080				"08 - Arma del Guerrero (DW)"
+	1081				"08 - Arma del Guerrero (DK)"
+	1082				"08 - Arma del Guerrero (ELF)"
+	1083				"08 - Arma del Guerrero (MG)"
+	1084				"08 - Arma del Guerrero (DL)"
+	1085				"08 - Arma del Guerrero (SUM)"
+	1086				"08 - Arma del Guerrero (RF)"
+	1087				"08 - Arma del Guerrero (GL)"
+	1090				"09 - Elbeland (Hideous Rabbit)"
+	1091				"09 - Dungeon (Larva)"
+	1092				"09 - Noria (Agon)"
+	1100				"10 - Elbeland (Grizzly)"
+	1101				"10 - Dungeon (Hell Spider)"
+	1102				"10 - Devias (Elite Yeti)"
+	1110				"11 - Elbeland (Cursed Lich)"
+	1111				"11 - Dungeon (Ghost)"
+	1112				"11 - Devias (Elite Yeti)"
+	1120				"12 - Dungeon (Skeleton Archer)"
+	1121				"12 - Elbeland (Cursed Lich)"
+	1122				"12 - Devias (Worm)"
+	1130				"13 - Dungeon (Hell Spider)"
+	1131				"13 - Elbeland (Grizzly)"
+	1132				"13 - Torre Perdida (Shadow)"
+	1140				"14 - Dungeon (Thunder Lich)"
+	1141				"14 - Elbeland (Totem Golem)"
+	1142				"14 - Torre Perdida (Shadow)"
+	1150				"15 - Armadura del Heroe (DW)"
+	1151				"15 - Armadura del Heroe (DK)"
+	1152				"15 - Armadura del Heroe (ELF)"
+	1153				"15 - Armadura del Heroe (MG)"
+	1154				"15 - Armadura del Heroe (DL)"
+	1155				"15 - Armadura del Heroe (SUM)"
+	1156				"15 - Armadura del Heroe (RF)"
+	1157				"15 - Armadura del Heroe (GL)"
+	16				"16 - Reina de Hielo"
+	1170				"17 - Dungeon (Chief Skeleton Warrior)"
+	1171				"17 - Atlans (Vepar)"
+	1172				"17 - Elbeland (Captain Grizzly)"
+	1180				"18 - Dungeon (Thunder Lich)"
+	1181				"18 - Atlans (Bahamut)"
+	1182				"18 - Elbeland (Grizzly)"
+	19				"19 - Cazador de Gorgonas"
+	1200				"20 - Alas de Primer Nivel (DW)"
+	1201				"20 - Alas de Primer Nivel (DK)"
+	1202				"20 - Alas de Primer Nivel (ELF)"
+	1203				"20 - Alas de Primer Nivel (MG)"
+	1204				"20 - Alas de Primer Nivel (DL)"
+	1205				"20 - Alas de Primer Nivel (SUM)"
+	1206				"20 - Alas de Primer Nivel (RF)"
+	1207				"20 - Alas de Primer Nivel (GL)"
+	1210				"21 - Dungeon (Poison Bull Fighter)"
+	1211				"21 - Atlans (Vepar)"
+	1212				"21 - Elbeland (Grizzly)"
+	1220				"22 - Torre Perdida (Poison Shadow)"
+	1221				"22 - Dungeon (Poison Bull Fighter)"
+	1222				"22 - Elbeland (Grizzly)"
+	1230				"23 - Torre Perdida (Death Cow)"
+	1231				"23 - Atlans (Great Bahamut)"
+	1240				"24 - Torre Perdida (Death Knight)"
+	1241				"24 - Atlans (Great Bahamut)"
+	25				"25 - Senor Balrog"
+	1260				"26 - Atlans (Great Bahamut)"
+	1261				"26 - Torre Perdida (Death Knight)"
+	1270				"27 - Atlans (Lizard King)"
+	1271				"27 - Torre Perdida (Devil)"
+	1280				"28 - Atlans (Hydra)"
+	1281				"28 - Tarkan (Bloody wolf)"
+	1290				"29 - Atlans (Great Bahamut)"
+	1291				"29 - Tarkan (Mutant)"
+	1300				"30 - Arma Legendaria (DW)"
+	1301				"30 - Arma Legendaria (DK)"
+	1302				"30 - Arma Legendaria (ELF)"
+	1303				"30 - Arma Legendaria (MG)"
+	1304				"30 - Arma Legendaria (DL)"
+	1305				"30 - Arma Legendaria (SUM)"
+	1306				"30 - Arma Legendaria (RF)"
+	1307				"30 - Arma Legendaria (GL)"
+	1310				"31 - Tarkan (Tantalos)"
+	1311				"31 - Aida (Blue Golem)"
+	1312				"31 - Atlans (Silver Valkyrie)"
+	32				"32 - Caballero del Rayo"
+	1330				"33 - Tarkan (Mutant)"
+	1331				"33 - Aida (Death Tree)"
+	1332				"33 - Atlans (Great Bahamut)"
+	1340				"34 - Tarkan (Iron Wheel)"
+	1341				"34 - Aida (Death Rider)"
+	1342				"34 - Kanturu (Splinter Wolf)"
+	35				"35 - Bruja de Aida"
+	1360				"36 - Tarkan (Bloody wolf)"
+	1361				"36 - Aida (Forest Orc)"
+	1362				"36 - Icarus (Alquamos)"
+	1370				"37 - Tarkan (Tantalos)"
+	1371				"37 - Aida (Blue Golem)"
+	1372				"37 - Icarus (Queen Rainier)"
+	1380				"38 - Icarus (Alpha Crust)"
+	1381				"38 - Aida (Witch Queen)"
+	1382				"38 - Kanturu (Kentauros)"
+	1390				"39 - Icarus (Phantom Knight)"
+	1391				"39 - Kanturu (Gigantis)"
+	1400				"40 - Armadura Ancestral (DW)"
+	1401				"40 - Armadura Ancestral (DK)"
+	1402				"40 - Armadura Ancestral (ELF)"
+	1403				"40 - Armadura Ancestral (MG)"
+	1404				"40 - Armadura Ancestral (DL)"
+	1405				"40 - Armadura Ancestral (SUM)"
+	1406				"40 - Armadura Ancestral (RF)"
+	1407				"40 - Armadura Ancestral (GL)"
+	1410				"41 - Icarus (Alquamos)"
+	1411				"41 - Kanturu (Splinter Wolf)"
+	1412				"41 - Tierra de Prueba (Ax Warrior)"
+	1420				"42 - Icarus (Drakan)"
+	1421				"42 - Kanturu (Satyros)"
+	1422				"42 - Tierra de Prueba (Poison Golem)"
+	43				"43 - Tierra de Prueba"
+	44				"44 - Kalima Oscura"
+	1450				"45 - Icarus (Mega Crust)"
+	1451				"45 - Kanturu (Splinter Wolf)"
+	1452				"45 - Tarkan (Iron Wheel)"
+	1460				"46 - Icarus (Queen Rainier)"
+	1461				"46 - Kanturu (Satyros)"
+	1462				"46 - Tarkan (Tantalos)"
+	1470				"47 - Icarus (Alpha Crust)"
+	1471				"47 - Kanturu (Kentauros)"
+	1472				"47 - Tierra de Prueba (Queen Bee)"
+	1480				"48 - Icarus (Great Drakan)"
+	1481				"48 - Kanturu (Genocider)"
+	1482				"48 - Tierra de Prueba (Fire Golem)"
+	1490				"49 - Aida (Bloody Orc)"
+	1491				"49 - Kanturu (Berserker)"
+	1492				"49 - Kanturu Ruinas (Twin Tale)"
+	1500				"50 - Alas de Segundo Nivel (DW)"
+	1501				"50 - Alas de Segundo Nivel (DK)"
+	1502				"50 - Alas de Segundo Nivel (ELF)"
+	1503				"50 - Alas de Segundo Nivel (MG)"
+	1504				"50 - Alas de Segundo Nivel (DL)"
+	1505				"50 - Alas de Segundo Nivel (SUM)"
+	1506				"50 - Alas de Segundo Nivel (RF)"
+	1507				"50 - Alas de Segundo Nivel (GL)"
+	1510				"51 - Aida (Bloody Witch Queen)"
+	1511				"51 - Kanturu Ruinas (Dreadfear)"
+	1512				"51 - Kanturu (Kentauros Warrior)"
+	1520				"52 - Aida (Bloody Orc)"
+	1521				"52 - Kanturu Ruinas (Twin Tale)"
+	1522				"52 - Kanturu (Berserker Warrior)"
+	1530				"53 - Aida (Bloody Death Rider)"
+	1531				"53 - Kanturu Ruinas (Twin Tale)"
+	1532				"53 - Kanturu (Berserker Warrior)"
+	1540				"54 - Kanturu (Berserker Warrior)"
+	1541				"54 - Kanturu Ruinas (Persona)"
+	1542				"54 - Aida (Bloody Golem)"
+	1550				"55 - Kanturu (Gigantis Warrior)"
+	1552				"55 - Aida (Bloody Death Rider)"
+	1560				"56 - Kanturu (Kentauros)"
+	1561				"56 - Icarus (Alpha Crust)"
+	1562				"56 - Aida (Blue Golem)"
+	1570				"57 - Kanturu (Genocider)"
+	1571				"57 - Icarus (Great Drakan)"
+	1572				"57 - Tierra de Prueba (Fire Golem)"
+	1580				"58 - Kanturu (Berserker)"
+	1581				"58 - Icarus (Phantom Knight)"
+	1582				"58 - Tierra de Prueba (Queen Bee)"
+	1590				"59 - Kanturu (Gigantis)"
+	1591				"59 - Icarus (Alpha Crust)"
+	1592				"59 - Tierra de Prueba (Poison Golem)"
+	1600				"60 - Arma Divina (DW)"
+	1601				"60 - Arma Divina (DK)"
+	1602				"60 - Arma Divina (ELF)"
+	1603				"60 - Arma Divina (MG)"
+	1604				"60 - Arma Divina (DL)"
+	1605				"60 - Arma Divina (SUM)"
+	1606				"60 - Arma Divina (RF)"
+	1607				"60 - Arma Divina (GL)"
+	1610				"61 - Kanturu (Berserker)"
+	1611				"61 - Raklion (Ice Walker)"
+	1612				"61 - Aida (Bloody Orc)"
+	1620				"62 - Kanturu (Kentauros Warrior)"
+	1621				"62 - Raklion (Ice Giant)"
+	1622				"62 - Aida (Bloody Golem)"
+	63				"63 - Raklion (Iron Knight)"
+	64				"64 - Selupan"
+	1650				"65 - Vulcanus (Zombie Fighter)"
+	1651				"65 - Icarus (Alpha Crust)"
+	1652				"65 - Kanturu (Blade Hunter)"
+	1660				"66 - Vulcanus (Ash Slaughterer)"
+	1661				"66 - Icarus (Phantom Knight)"
+	1662				"66 - Kanturu (Berserker)"
+	1670				"67 - Vulcanus (Cruel Blood Assassin)"
+	1671				"67 - Aida (Bloody Orc)"
+	1672				"67 - Kanturu (Gigantis)"
+	1680				"68 - Vulcanus (Ruthless Lava Giant)"
+	1681				"68 - Aida (Bloody Golem)"
+	1682				"68 - Raklion (Giant Mammoth)"
+	1690				"69 - Vulcanus (Resurrected Gladiator)"
+	1691				"69 - Kanturu (Gigantis)"
+	1692				"69 - Karutan 1 (Venomous Chain Scorpion)"
+	1700				"70 - Armadura Real (DW)"
+	1701				"70 - Armadura Real (DK)"
+	1702				"70 - Armadura Real (ELF)"
+	1703				"70 - Armadura Real (MG)"
+	1704				"70 - Armadura Real (DL)"
+	1705				"70 - Armadura Real (SUM)"
+	1706				"70 - Armadura Real (RF)"
+	1707				"70 - Armadura Real (GL)"
+	1710				"71 - Vulcanus (Burning Lava Giant)"
+	1711				"71 - Karutan 1 (Crypta)"
+	1712				"71 - Aida (Bloody Orc)"
+	1720				"72 - Kanturu Ruinas (Persona)"
+	1721				"72 - Aida (Bloody Golem)"
+	1722				"72 - Karutan 2 (Condra)"
+	1730				"73 - Kanturu Ruinas (Twin Tale)"
+	1731				"73 - Aida (Bloody Orc)"
+	1732				"73 - Karutan 2 (Gollock)"
+	1740				"74 - Kanturu Ruinas (Persona)"
+	1741				"74 - Aida (Bloody Golem)"
+	1742				"74 - Karutan 2 (Condra)"
+	1750				"75 - Kanturu (Berserker Warrior)"
+	1751				"75 - Aida (Bloody Golem)"
+	1752				"75 - Raklion (Ice Giant)"
+	1760				"76 - Kanturu (Gigantis Warrior)"
+	1761				"76 - Raklion (Coolutin)"
+	1762				"76 - Aida (Bloody Witch Queen)"
+	1770				"77 - Kanturu (Gigantis Warrior)"
+	1771				"77 - Raklion (Ice Giant)"
+	1772				"77 - Aida (Bloody Death Rider)"
+	1780				"78 - Raklion (Coolutin)"
+	1781				"78 - Kanturu (Gigantis Warrior)"
+	1782				"78 - Raklion (Dark Mammoth)"
+	1790				"79 - Raklion (Iron Knight)"
+	1791				"79 - Raklion (Dark Mammoth)"
+	1792				"79 - Raklion (Dark Giant)"
+	80				"80 - Raklion (Dark Coolutin)"
+	81				"81 - Veterano de Kalima"
+	82				"82 - Castillo del Caos"
+	83				"83 - Doppelganger"
+	84				"84 - Cazador de Jefes I"
+	85				"85 - Kundun"
+	86				"86 - Guardian Imperial"
+	87				"87 - Coleccionista de Joyas"
+	88				"88 - Maestro Joyero"
+	89				"89 - Cazador de Jefes II"
+	1900				"90 - Alas de Tercer Nivel (DW)"
+	1901				"90 - Alas de Tercer Nivel (DK)"
+	1902				"90 - Alas de Tercer Nivel (ELF)"
+	1903				"90 - Alas de Tercer Nivel (MG)"
+	1904				"90 - Alas de Tercer Nivel (DL)"
+	1905				"90 - Alas de Tercer Nivel (SUM)"
+	1906				"90 - Alas de Tercer Nivel (RF)"
+	1907				"90 - Alas de Tercer Nivel (GL)"
+	91				"91 - Fin de la Pesadilla"
+	92				"92 - Senor de Raklion"
+	93				"93 - Furia de Medusa"
+	94				"94 - Arena de Campeones"
+	1950				"95 - Arma Suprema (DW)"
+	1951				"95 - Arma Suprema (DK)"
+	1952				"95 - Arma Suprema (ELF)"
+	1953				"95 - Arma Suprema (MG)"
+	1954				"95 - Arma Suprema (DL)"
+	1955				"95 - Arma Suprema (SUM)"
+	1956				"95 - Arma Suprema (RF)"
+	1957				"95 - Arma Suprema (GL)"
+	96				"96 - Plaza del Diablo Final"
+	97				"97 - Templo Final"
+	1980				"98 - Raklion (Dark Coolutin)"
+	1981				"98 - Raklion (Dark Iron Knight)"
+	1982				"98 - Raklion (Dark Coolutin)"
+	99				"99 - Ofrenda Final"
+	2000				"100 - Leyenda de MU (DW)"
+	2001				"100 - Leyenda de MU (DK)"
+	2002				"100 - Leyenda de MU (ELF)"
+	2003				"100 - Leyenda de MU (MG)"
+	2004				"100 - Leyenda de MU (DL)"
+	2005				"100 - Leyenda de MU (SUM)"
+	2006				"100 - Leyenda de MU (RF)"
+	2007				"100 - Leyenda de MU (GL)"
 end
 
 //--------------------------------------------------------------------------------------
@@ -416,188 +531,302 @@ end
 //  QuestIndex    NextDW         NextDK         NextFE         NextMG         NextDL         NextSU         NextRF         NextGL
 //------------------------------------------------------------------------------------------------------------------------------------
 3
-    1             1020           1021           1022           1023           1024           1025           1026           1027           //Paso 1
-    1020          3              *              *              *              *              *              *              *              //Paso 2 exclusivo DW
-    1021          *              3              *              *              *              *              *              *              //Paso 2 exclusivo DK
-    1022          *              *              3              *              *              *              *              *              //Paso 2 exclusivo ELF
-    1023          *              *              *              3              *              *              *              *              //Paso 2 exclusivo MG
-    1024          *              *              *              *              3              *              *              *              //Paso 2 exclusivo DL
-    1025          *              *              *              *              *              3              *              *              //Paso 2 exclusivo SUM
-    1026          *              *              *              *              *              *              3              *              //Paso 2 exclusivo RF
-    1027          *              *              *              *              *              *              *              3              //Paso 2 exclusivo GL
-    3             4              4              4              4              4              4              4              4              //Paso 3
-    4             5              5              5              5              5              5              5              5              //Paso 4
-    5             6              6              6              6              6              6              6              6              //Paso 5
-    6             7              7              7              7              7              7              7              7              //Paso 6
-    7             1080           1081           1082           1083           1084           1085           1086           1087           //Paso 7
-    1080          9              *              *              *              *              *              *              *              //Paso 8 exclusivo DW
-    1081          *              9              *              *              *              *              *              *              //Paso 8 exclusivo DK
-    1082          *              *              9              *              *              *              *              *              //Paso 8 exclusivo ELF
-    1083          *              *              *              9              *              *              *              *              //Paso 8 exclusivo MG
-    1084          *              *              *              *              9              *              *              *              //Paso 8 exclusivo DL
-    1085          *              *              *              *              *              9              *              *              //Paso 8 exclusivo SUM
-    1086          *              *              *              *              *              *              9              *              //Paso 8 exclusivo RF
-    1087          *              *              *              *              *              *              *              9              //Paso 8 exclusivo GL
-    9             10             10             10             10             10             10             10             10             //Paso 9
-    10            11             11             11             11             11             11             11             11             //Paso 10
-    11            12             12             12             12             12             12             12             12             //Paso 11
-    12            13             13             13             13             13             13             13             13             //Paso 12
-    13            14             14             14             14             14             14             14             14             //Paso 13
-    14            1150           1151           1152           1153           1154           1155           1156           1157           //Paso 14
-    1150          16             *              *              *              *              *              *              *              //Paso 15 exclusivo DW
-    1151          *              16             *              *              *              *              *              *              //Paso 15 exclusivo DK
-    1152          *              *              16             *              *              *              *              *              //Paso 15 exclusivo ELF
-    1153          *              *              *              16             *              *              *              *              //Paso 15 exclusivo MG
-    1154          *              *              *              *              16             *              *              *              //Paso 15 exclusivo DL
-    1155          *              *              *              *              *              16             *              *              //Paso 15 exclusivo SUM
-    1156          *              *              *              *              *              *              16             *              //Paso 15 exclusivo RF
-    1157          *              *              *              *              *              *              *              16             //Paso 15 exclusivo GL
-    16            17             17             17             17             17             17             17             17             //Paso 16
-    17            18             18             18             18             18             18             18             18             //Paso 17
-    18            19             19             19             19             19             19             19             19             //Paso 18
-    19            1200           1201           1202           1203           1204           1205           1206           1207           //Paso 19
-    1200          21             *              *              *              *              *              *              *              //Paso 20 exclusivo DW
-    1201          *              21             *              *              *              *              *              *              //Paso 20 exclusivo DK
-    1202          *              *              21             *              *              *              *              *              //Paso 20 exclusivo ELF
-    1203          *              *              *              21             *              *              *              *              //Paso 20 exclusivo MG
-    1204          *              *              *              *              21             *              *              *              //Paso 20 exclusivo DL
-    1205          *              *              *              *              *              21             *              *              //Paso 20 exclusivo SUM
-    1206          *              *              *              *              *              *              21             *              //Paso 20 exclusivo RF
-    1207          *              *              *              *              *              *              *              21             //Paso 20 exclusivo GL
-    21            22             22             22             22             22             22             22             22             //Paso 21
-    22            23             23             23             23             23             23             23             23             //Paso 22
-    23            24             24             24             24             24             24             24             24             //Paso 23
-    24            25             25             25             25             25             25             25             25             //Paso 24
-    25            26             26             26             26             26             26             26             26             //Paso 25
-    26            27             27             27             27             27             27             27             27             //Paso 26
-    27            28             28             28             28             28             28             28             28             //Paso 27
-    28            29             29             29             29             29             29             29             29             //Paso 28
-    29            1300           1301           1302           1303           1304           1305           1306           1307           //Paso 29
-    1300          31             *              *              *              *              *              *              *              //Paso 30 exclusivo DW
-    1301          *              31             *              *              *              *              *              *              //Paso 30 exclusivo DK
-    1302          *              *              31             *              *              *              *              *              //Paso 30 exclusivo ELF
-    1303          *              *              *              31             *              *              *              *              //Paso 30 exclusivo MG
-    1304          *              *              *              *              31             *              *              *              //Paso 30 exclusivo DL
-    1305          *              *              *              *              *              31             *              *              //Paso 30 exclusivo SUM
-    1306          *              *              *              *              *              *              31             *              //Paso 30 exclusivo RF
-    1307          *              *              *              *              *              *              *              31             //Paso 30 exclusivo GL
-    31            32             32             32             32             32             32             32             32             //Paso 31
-    32            33             33             33             33             33             33             33             33             //Paso 32
-    33            34             34             34             34             34             34             34             34             //Paso 33
-    34            35             35             35             35             35             35             35             35             //Paso 34
-    35            36             36             36             36             36             36             36             36             //Paso 35
-    36            37             37             37             37             37             37             37             37             //Paso 36
-    37            38             38             38             38             38             38             38             38             //Paso 37
-    38            39             39             39             39             39             39             39             39             //Paso 38
-    39            1400           1401           1402           1403           1404           1405           1406           1407           //Paso 39
-    1400          41             *              *              *              *              *              *              *              //Paso 40 exclusivo DW
-    1401          *              41             *              *              *              *              *              *              //Paso 40 exclusivo DK
-    1402          *              *              41             *              *              *              *              *              //Paso 40 exclusivo ELF
-    1403          *              *              *              41             *              *              *              *              //Paso 40 exclusivo MG
-    1404          *              *              *              *              41             *              *              *              //Paso 40 exclusivo DL
-    1405          *              *              *              *              *              41             *              *              //Paso 40 exclusivo SUM
-    1406          *              *              *              *              *              *              41             *              //Paso 40 exclusivo RF
-    1407          *              *              *              *              *              *              *              41             //Paso 40 exclusivo GL
-    41            42             42             42             42             42             42             42             42             //Paso 41
-    42            43             43             43             43             43             43             43             43             //Paso 42
-    43            44             44             44             44             44             44             44             44             //Paso 43
-    44            45             45             45             45             45             45             45             45             //Paso 44
-    45            46             46             46             46             46             46             46             46             //Paso 45
-    46            47             47             47             47             47             47             47             47             //Paso 46
-    47            48             48             48             48             48             48             48             48             //Paso 47
-    48            49             49             49             49             49             49             49             49             //Paso 48
-    49            1500           1501           1502           1503           1504           1505           1506           1507           //Paso 49
-    1500          51             *              *              *              *              *              *              *              //Paso 50 exclusivo DW
-    1501          *              51             *              *              *              *              *              *              //Paso 50 exclusivo DK
-    1502          *              *              51             *              *              *              *              *              //Paso 50 exclusivo ELF
-    1503          *              *              *              51             *              *              *              *              //Paso 50 exclusivo MG
-    1504          *              *              *              *              51             *              *              *              //Paso 50 exclusivo DL
-    1505          *              *              *              *              *              51             *              *              //Paso 50 exclusivo SUM
-    1506          *              *              *              *              *              *              51             *              //Paso 50 exclusivo RF
-    1507          *              *              *              *              *              *              *              51             //Paso 50 exclusivo GL
-    51            52             52             52             52             52             52             52             52             //Paso 51
-    52            53             53             53             53             53             53             53             53             //Paso 52
-    53            54             54             54             54             54             54             54             54             //Paso 53
-    54            55             55             55             55             55             55             55             55             //Paso 54
-    55            56             56             56             56             56             56             56             56             //Paso 55
-    56            57             57             57             57             57             57             57             57             //Paso 56
-    57            58             58             58             58             58             58             58             58             //Paso 57
-    58            59             59             59             59             59             59             59             59             //Paso 58
-    59            1600           1601           1602           1603           1604           1605           1606           1607           //Paso 59
-    1600          61             *              *              *              *              *              *              *              //Paso 60 exclusivo DW
-    1601          *              61             *              *              *              *              *              *              //Paso 60 exclusivo DK
-    1602          *              *              61             *              *              *              *              *              //Paso 60 exclusivo ELF
-    1603          *              *              *              61             *              *              *              *              //Paso 60 exclusivo MG
-    1604          *              *              *              *              61             *              *              *              //Paso 60 exclusivo DL
-    1605          *              *              *              *              *              61             *              *              //Paso 60 exclusivo SUM
-    1606          *              *              *              *              *              *              61             *              //Paso 60 exclusivo RF
-    1607          *              *              *              *              *              *              *              61             //Paso 60 exclusivo GL
-    61            62             62             62             62             62             62             62             62             //Paso 61
-    62            63             63             63             63             63             63             63             63             //Paso 62
-    63            64             64             64             64             64             64             64             64             //Paso 63
-    64            65             65             65             65             65             65             65             65             //Paso 64
-    65            66             66             66             66             66             66             66             66             //Paso 65
-    66            67             67             67             67             67             67             67             67             //Paso 66
-    67            68             68             68             68             68             68             68             68             //Paso 67
-    68            69             69             69             69             69             69             69             69             //Paso 68
-    69            1700           1701           1702           1703           1704           1705           1706           1707           //Paso 69
-    1700          71             *              *              *              *              *              *              *              //Paso 70 exclusivo DW
-    1701          *              71             *              *              *              *              *              *              //Paso 70 exclusivo DK
-    1702          *              *              71             *              *              *              *              *              //Paso 70 exclusivo ELF
-    1703          *              *              *              71             *              *              *              *              //Paso 70 exclusivo MG
-    1704          *              *              *              *              71             *              *              *              //Paso 70 exclusivo DL
-    1705          *              *              *              *              *              71             *              *              //Paso 70 exclusivo SUM
-    1706          *              *              *              *              *              *              71             *              //Paso 70 exclusivo RF
-    1707          *              *              *              *              *              *              *              71             //Paso 70 exclusivo GL
-    71            72             72             72             72             72             72             72             72             //Paso 71
-    72            73             73             73             73             73             73             73             73             //Paso 72
-    73            74             74             74             74             74             74             74             74             //Paso 73
-    74            75             75             75             75             75             75             75             75             //Paso 74
-    75            76             76             76             76             76             76             76             76             //Paso 75
-    76            77             77             77             77             77             77             77             77             //Paso 76
-    77            78             78             78             78             78             78             78             78             //Paso 77
-    78            79             79             79             79             79             79             79             79             //Paso 78
-    79            80             80             80             80             80             80             80             80             //Paso 79
-    80            81             81             81             81             81             81             81             81             //Paso 80
-    81            82             82             82             82             82             82             82             82             //Paso 81
-    82            83             83             83             83             83             83             83             83             //Paso 82
-    83            84             84             84             84             84             84             84             84             //Paso 83
-    84            85             85             85             85             85             85             85             85             //Paso 84
-    85            86             86             86             86             86             86             86             86             //Paso 85
-    86            87             87             87             87             87             87             87             87             //Paso 86
-    87            88             88             88             88             88             88             88             88             //Paso 87
-    88            89             89             89             89             89             89             89             89             //Paso 88
-    89            1900           1901           1902           1903           1904           1905           1906           1907           //Paso 89
-    1900          91             *              *              *              *              *              *              *              //Paso 90 exclusivo DW
-    1901          *              91             *              *              *              *              *              *              //Paso 90 exclusivo DK
-    1902          *              *              91             *              *              *              *              *              //Paso 90 exclusivo ELF
-    1903          *              *              *              91             *              *              *              *              //Paso 90 exclusivo MG
-    1904          *              *              *              *              91             *              *              *              //Paso 90 exclusivo DL
-    1905          *              *              *              *              *              91             *              *              //Paso 90 exclusivo SUM
-    1906          *              *              *              *              *              *              91             *              //Paso 90 exclusivo RF
-    1907          *              *              *              *              *              *              *              91             //Paso 90 exclusivo GL
-    91            92             92             92             92             92             92             92             92             //Paso 91
-    92            93             93             93             93             93             93             93             93             //Paso 92
-    93            94             94             94             94             94             94             94             94             //Paso 93
-    94            1950           1951           1952           1953           1954           1955           1956           1957           //Paso 94
-    1950          96             *              *              *              *              *              *              *              //Paso 95 exclusivo DW
-    1951          *              96             *              *              *              *              *              *              //Paso 95 exclusivo DK
-    1952          *              *              96             *              *              *              *              *              //Paso 95 exclusivo ELF
-    1953          *              *              *              96             *              *              *              *              //Paso 95 exclusivo MG
-    1954          *              *              *              *              96             *              *              *              //Paso 95 exclusivo DL
-    1955          *              *              *              *              *              96             *              *              //Paso 95 exclusivo SUM
-    1956          *              *              *              *              *              *              96             *              //Paso 95 exclusivo RF
-    1957          *              *              *              *              *              *              *              96             //Paso 95 exclusivo GL
-    96            97             97             97             97             97             97             97             97             //Paso 96
-    97            98             98             98             98             98             98             98             98             //Paso 97
-    98            99             99             99             99             99             99             99             99             //Paso 98
-    99            2000           2001           2002           2003           2004           2005           2006           2007           //Paso 99
-    2000          *              *              *              *              *              *              *              *              //Paso 100 exclusivo DW
-    2001          *              *              *              *              *              *              *              *              //Paso 100 exclusivo DK
-    2002          *              *              *              *              *              *              *              *              //Paso 100 exclusivo ELF
-    2003          *              *              *              *              *              *              *              *              //Paso 100 exclusivo MG
-    2004          *              *              *              *              *              *              *              *              //Paso 100 exclusivo DL
-    2005          *              *              *              *              *              *              *              *              //Paso 100 exclusivo SUM
-    2006          *              *              *              *              *              *              *              *              //Paso 100 exclusivo RF
-    2007          *              *              *              *              *              *              *              *              //Paso 100 exclusivo GL
+	1				1020			1021			1022			1023			1024			1025			1026			1027		//Paso 1 mapa Lorencia
+	1020				1031			*			*			*			*			*			*			*		//Paso 2 mapa Lorencia clases DW
+	1021				*			1030			*			*			*			*			*			*		//Paso 2 mapa Lorencia clases DK
+	1022				*			*			1032			*			*			*			*			*		//Paso 2 mapa Lorencia clases ELF
+	1023				*			*			*			1030			*			*			*			*		//Paso 2 mapa Lorencia clases MG
+	1024				*			*			*			*			1030			*			*			*		//Paso 2 mapa Lorencia clases DL
+	1025				*			*			*			*			*			1031			*			*		//Paso 2 mapa Lorencia clases SUM
+	1026				*			*			*			*			*			*			1032			*		//Paso 2 mapa Lorencia clases RF
+	1027				*			*			*			*			*			*			*			1030		//Paso 2 mapa Lorencia clases GL
+	1030				*			1040			*			1040			1040			*			*			1040		//Paso 3 mapa Lorencia clases DK/MG/DL/GL
+	1031				1041			*			*			*			*			1041			*			*		//Paso 3 mapa Noria clases DW/SUM
+	1032				*			*			1042			*			*			*			1042			*		//Paso 3 mapa Elbeland clases ELF/RF
+	1040				*			1050			*			1050			1050			*			*			1050		//Paso 4 mapa Lorencia clases DK/MG/DL/GL
+	1041				1051			*			*			*			*			1051			*			*		//Paso 4 mapa Noria clases DW/SUM
+	1042				*			*			1052			*			*			*			1052			*		//Paso 4 mapa Elbeland clases ELF/RF
+	1050				*			1060			*			1060			1060			*			*			1060		//Paso 5 mapa Noria clases DK/MG/DL/GL
+	1051				1061			*			*			*			*			1061			*			*		//Paso 5 mapa Lorencia clases DW/SUM
+	1052				*			*			1062			*			*			*			1062			*		//Paso 5 mapa Elbeland clases ELF/RF
+	1060				*			1070			*			1070			1070			*			*			1070		//Paso 6 mapa Noria clases DK/MG/DL/GL
+	1061				1071			*			*			*			*			1071			*			*		//Paso 6 mapa Lorencia clases DW/SUM
+	1062				*			*			1072			*			*			*			1072			*		//Paso 6 mapa Elbeland clases ELF/RF
+	1070				*			1081			*			1083			1084			*			*			1087		//Paso 7 mapa Elbeland clases DK/MG/DL/GL
+	1071				1080			*			*			*			*			1085			*			*		//Paso 7 mapa Lorencia clases DW/SUM
+	1072				*			*			1082			*			*			*			1086			*		//Paso 7 mapa Dungeon clases ELF/RF
+	1080				1091			*			*			*			*			*			*			*		//Paso 8 mapa Dungeon clases DW
+	1081				*			1090			*			*			*			*			*			*		//Paso 8 mapa Elbeland clases DK
+	1082				*			*			1092			*			*			*			*			*		//Paso 8 mapa Dungeon clases ELF
+	1083				*			*			*			1090			*			*			*			*		//Paso 8 mapa Elbeland clases MG
+	1084				*			*			*			*			1090			*			*			*		//Paso 8 mapa Elbeland clases DL
+	1085				*			*			*			*			*			1091			*			*		//Paso 8 mapa Dungeon clases SUM
+	1086				*			*			*			*			*			*			1092			*		//Paso 8 mapa Dungeon clases RF
+	1087				*			*			*			*			*			*			*			1090		//Paso 8 mapa Elbeland clases GL
+	1090				*			1100			*			1100			1100			*			*			1100		//Paso 9 mapa Elbeland clases DK/MG/DL/GL
+	1091				1101			*			*			*			*			1101			*			*		//Paso 9 mapa Dungeon clases DW/SUM
+	1092				*			*			1102			*			*			*			1102			*		//Paso 9 mapa Noria clases ELF/RF
+	1100				*			1110			*			1110			1110			*			*			1110		//Paso 10 mapa Elbeland clases DK/MG/DL/GL
+	1101				1111			*			*			*			*			1111			*			*		//Paso 10 mapa Dungeon clases DW/SUM
+	1102				*			*			1112			*			*			*			1112			*		//Paso 10 mapa Devias clases ELF/RF
+	1110				*			1120			*			1120			1120			*			*			1120		//Paso 11 mapa Elbeland clases DK/MG/DL/GL
+	1111				1121			*			*			*			*			1121			*			*		//Paso 11 mapa Dungeon clases DW/SUM
+	1112				*			*			1122			*			*			*			1122			*		//Paso 11 mapa Devias clases ELF/RF
+	1120				*			1130			*			1130			1130			*			*			1130		//Paso 12 mapa Dungeon clases DK/MG/DL/GL
+	1121				1131			*			*			*			*			1131			*			*		//Paso 12 mapa Elbeland clases DW/SUM
+	1122				*			*			1132			*			*			*			1132			*		//Paso 12 mapa Devias clases ELF/RF
+	1130				*			1140			*			1140			1140			*			*			1140		//Paso 13 mapa Dungeon clases DK/MG/DL/GL
+	1131				1141			*			*			*			*			1141			*			*		//Paso 13 mapa Elbeland clases DW/SUM
+	1132				*			*			1142			*			*			*			1142			*		//Paso 13 mapa Torre Perdida clases ELF/RF
+	1140				*			1151			*			1153			1154			*			*			1157		//Paso 14 mapa Dungeon clases DK/MG/DL/GL
+	1141				1150			*			*			*			*			1155			*			*		//Paso 14 mapa Elbeland clases DW/SUM
+	1142				*			*			1152			*			*			*			1156			*		//Paso 14 mapa Torre Perdida clases ELF/RF
+	1150				16			*			*			*			*			*			*			*		//Paso 15 mapa Atlans clases DW
+	1151				*			16			*			*			*			*			*			*		//Paso 15 mapa Dungeon clases DK
+	1152				*			*			16			*			*			*			*			*		//Paso 15 mapa Torre Perdida clases ELF
+	1153				*			*			*			16			*			*			*			*		//Paso 15 mapa Dungeon clases MG
+	1154				*			*			*			*			16			*			*			*		//Paso 15 mapa Dungeon clases DL
+	1155				*			*			*			*			*			16			*			*		//Paso 15 mapa Atlans clases SUM
+	1156				*			*			*			*			*			*			16			*		//Paso 15 mapa Torre Perdida clases RF
+	1157				*			*			*			*			*			*			*			16		//Paso 15 mapa Dungeon clases GL
+	16				1171			1170			1172			1170			1170			1171			1172			1170		//Paso 16
+	1170				*			1180			*			1180			1180			*			*			1180		//Paso 17 mapa Dungeon clases DK/MG/DL/GL
+	1171				1181			*			*			*			*			1181			*			*		//Paso 17 mapa Atlans clases DW/SUM
+	1172				*			*			1182			*			*			*			1182			*		//Paso 17 mapa Elbeland clases ELF/RF
+	1180				*			19			*			19			19			*			*			19		//Paso 18 mapa Dungeon clases DK/MG/DL/GL
+	1181				19			*			*			*			*			19			*			*		//Paso 18 mapa Atlans clases DW/SUM
+	1182				*			*			19			*			*			*			19			*		//Paso 18 mapa Elbeland clases ELF/RF
+	19				1200			1201			1202			1203			1204			1205			1206			1207		//Paso 19
+	1200				1211			*			*			*			*			*			*			*		//Paso 20 mapa Atlans clases DW
+	1201				*			1210			*			*			*			*			*			*		//Paso 20 mapa Dungeon clases DK
+	1202				*			*			1212			*			*			*			*			*		//Paso 20 mapa Elbeland clases ELF
+	1203				*			*			*			1210			*			*			*			*		//Paso 20 mapa Dungeon clases MG
+	1204				*			*			*			*			1210			*			*			*		//Paso 20 mapa Dungeon clases DL
+	1205				*			*			*			*			*			1211			*			*		//Paso 20 mapa Atlans clases SUM
+	1206				*			*			*			*			*			*			1212			*		//Paso 20 mapa Elbeland clases RF
+	1207				*			*			*			*			*			*			*			1210		//Paso 20 mapa Dungeon clases GL
+	1210				*			1220			*			1220			1220			*			*			1220		//Paso 21 mapa Dungeon clases DK/MG/DL/GL
+	1211				1221			*			*			*			*			1221			*			*		//Paso 21 mapa Atlans clases DW/SUM
+	1212				*			*			1222			*			*			*			1222			*		//Paso 21 mapa Elbeland clases ELF/RF
+	1220				*			1230			*			1230			1230			*			*			1230		//Paso 22 mapa Torre Perdida clases DK/MG/DL/GL
+	1221				1231			*			*			*			*			1231			*			*		//Paso 22 mapa Dungeon clases DW/SUM
+	1222				*			*			1230			*			*			*			1230			*		//Paso 22 mapa Elbeland clases ELF/RF
+	1230				*			1240			1240			1240			1240			*			1240			1240		//Paso 23 mapa Torre Perdida clases DK/ELF/MG/DL/RF/GL
+	1231				1241			*			*			*			*			1241			*			*		//Paso 23 mapa Atlans clases DW/SUM
+	1240				*			25			25			25			25			*			25			25		//Paso 24 mapa Torre Perdida clases DK/ELF/MG/DL/RF/GL
+	1241				25			*			*			*			*			25			*			*		//Paso 24 mapa Atlans clases DW/SUM
+	25				1261			1260			1260			1260			1260			1261			1260			1260		//Paso 25
+	1260				*			1270			1270			1270			1270			*			1270			1270		//Paso 26 mapa Atlans clases DK/ELF/MG/DL/RF/GL
+	1261				1271			*			*			*			*			1271			*			*		//Paso 26 mapa Torre Perdida clases DW/SUM
+	1270				*			1280			1280			1280			1280			*			1280			1280		//Paso 27 mapa Atlans clases DK/ELF/MG/DL/RF/GL
+	1271				1281			*			*			*			*			1281			*			*		//Paso 27 mapa Torre Perdida clases DW/SUM
+	1280				*			1290			1290			1290			1290			*			1290			1290		//Paso 28 mapa Atlans clases DK/ELF/MG/DL/RF/GL
+	1281				1291			*			*			*			*			1291			*			*		//Paso 28 mapa Tarkan clases DW/SUM
+	1290				*			1301			1302			1303			1304			*			1306			1307		//Paso 29 mapa Atlans clases DK/ELF/MG/DL/RF/GL
+	1291				1300			*			*			*			*			1305			*			*		//Paso 29 mapa Tarkan clases DW/SUM
+	1300				1311			*			*			*			*			*			*			*		//Paso 30 mapa Aida clases DW
+	1301				*			1310			*			*			*			*			*			*		//Paso 30 mapa Tarkan clases DK
+	1302				*			*			1312			*			*			*			*			*		//Paso 30 mapa Atlans clases ELF
+	1303				*			*			*			1310			*			*			*			*		//Paso 30 mapa Tarkan clases MG
+	1304				*			*			*			*			1310			*			*			*		//Paso 30 mapa Tarkan clases DL
+	1305				*			*			*			*			*			1311			*			*		//Paso 30 mapa Aida clases SUM
+	1306				*			*			*			*			*			*			1312			*		//Paso 30 mapa Atlans clases RF
+	1307				*			*			*			*			*			*			*			1310		//Paso 30 mapa Tarkan clases GL
+	1310				*			32			*			32			32			*			*			32		//Paso 31 mapa Tarkan clases DK/MG/DL/GL
+	1311				32			*			*			*			*			32			*			*		//Paso 31 mapa Aida clases DW/SUM
+	1312				*			*			32			*			*			*			32			*		//Paso 31 mapa Atlans clases ELF/RF
+	32				1331			1330			1332			1330			1330			1331			1332			1330		//Paso 32
+	1330				*			1340			*			1340			1340			*			*			1340		//Paso 33 mapa Tarkan clases DK/MG/DL/GL
+	1331				1341			*			*			*			*			1341			*			*		//Paso 33 mapa Aida clases DW/SUM
+	1332				*			*			1342			*			*			*			1342			*		//Paso 33 mapa Atlans clases ELF/RF
+	1340				*			35			*			35			35			*			*			35		//Paso 34 mapa Tarkan clases DK/MG/DL/GL
+	1341				35			*			*			*			*			35			*			*		//Paso 34 mapa Aida clases DW/SUM
+	1342				*			*			35			*			*			*			35			*		//Paso 34 mapa Kanturu clases ELF/RF
+	35				1361			1360			1362			1360			1360			1361			1362			1360		//Paso 35
+	1360				*			1370			*			1370			1370			*			*			1370		//Paso 36 mapa Tarkan clases DK/MG/DL/GL
+	1361				1371			*			*			*			*			1371			*			*		//Paso 36 mapa Aida clases DW/SUM
+	1362				*			*			1372			*			*			*			1372			*		//Paso 36 mapa Icarus clases ELF/RF
+	1370				*			1380			*			1380			1380			*			*			1380		//Paso 37 mapa Tarkan clases DK/MG/DL/GL
+	1371				1381			*			*			*			*			1381			*			*		//Paso 37 mapa Aida clases DW/SUM
+	1372				*			*			1382			*			*			*			1382			*		//Paso 37 mapa Icarus clases ELF/RF
+	1380				*			1390			*			1390			1390			*			*			1390		//Paso 38 mapa Icarus clases DK/MG/DL/GL
+	1381				1391			*			*			*			*			1391			*			*		//Paso 38 mapa Aida clases DW/SUM
+	1382				*			*			1391			*			*			*			1391			*		//Paso 38 mapa Kanturu clases ELF/RF
+	1390				*			1401			*			1403			1404			*			*			1407		//Paso 39 mapa Icarus clases DK/MG/DL/GL
+	1391				1400			*			1402			*			*			1405			1406			*		//Paso 39 mapa Kanturu clases DW/ELF/SUM/RF
+	1400				1411			*			*			*			*			*			*			*		//Paso 40 clases DW
+	1401				*			1410			*			*			*			*			*			*		//Paso 40 clases DK
+	1402				*			*			1412			*			*			*			*			*		//Paso 40 clases ELF
+	1403				*			*			*			1410			*			*			*			*		//Paso 40 clases MG
+	1404				*			*			*			*			1410			*			*			*		//Paso 40 clases DL
+	1405				*			*			*			*			*			1411			*			*		//Paso 40 clases SUM
+	1406				*			*			*			*			*			*			1412			*		//Paso 40 clases RF
+	1407				*			*			*			*			*			*			*			1410		//Paso 40 clases GL
+	1410				*			1420			*			1420			1420			*			*			1420		//Paso 41 mapa Icarus clases DK/MG/DL/GL
+	1411				1421			*			*			*			*			1421			*			*		//Paso 41 mapa Kanturu clases DW/SUM
+	1412				*			*			1422			*			*			*			1422			*		//Paso 41 mapa Tierra de Prueba clases ELF/RF
+	1420				*			43			*			43			43			*			*			43		//Paso 42 mapa Icarus clases DK/MG/DL/GL
+	1421				43			*			*			*			*			43			*			*		//Paso 42 mapa Kanturu clases DW/SUM
+	1422				*			*			43			*			*			*			43			*		//Paso 42 mapa Tierra de Prueba clases ELF/RF
+	43				44			44			44			44			44			44			44			44		//Paso 43
+	44				1451			1450			1452			1450			1450			1451			1452			1450		//Paso 44
+	1450				*			1460			*			1460			1460			*			*			1460		//Paso 45 mapa Icarus clases DK/MG/DL/GL
+	1451				1461			*			*			*			*			1461			*			*		//Paso 45 mapa Kanturu clases DW/SUM
+	1452				*			*			1462			*			*			*			1462			*		//Paso 45 mapa Tarkan clases ELF/RF
+	1460				*			1470			*			1470			1470			*			*			1470		//Paso 46 mapa Icarus clases DK/MG/DL/GL
+	1461				1471			*			*			*			*			1471			*			*		//Paso 46 mapa Kanturu clases DW/SUM
+	1462				*			*			1472			*			*			*			1472			*		//Paso 46 mapa Tarkan clases ELF/RF
+	1470				*			1480			*			1480			1480			*			*			1480		//Paso 47 mapa Icarus clases DK/MG/DL/GL
+	1471				1481			*			*			*			*			1481			*			*		//Paso 47 mapa Kanturu clases DW/SUM
+	1472				*			*			1482			*			*			*			1482			*		//Paso 47 mapa Tierra de Prueba clases ELF/RF
+	1480				*			1490			*			1490			1490			*			*			1490		//Paso 48 mapa Icarus clases DK/MG/DL/GL
+	1481				1491			*			*			*			*			1491			*			*		//Paso 48 mapa Kanturu clases DW/SUM
+	1482				*			*			1492			*			*			*			1492			*		//Paso 48 mapa Tierra de Prueba clases ELF/RF
+	1490				*			1501			*			1503			1504			*			*			1507		//Paso 49 mapa Aida clases DK/MG/DL/GL
+	1491				1500			*			*			*			*			1505			*			*		//Paso 49 mapa Kanturu clases DW/SUM
+	1492				*			*			1502			*			*			*			1506			*		//Paso 49 mapa Kanturu Ruinas clases ELF/RF
+	1500				1511			*			*			*			*			*			*			*		//Paso 50 mapa Kanturu clases DW
+	1501				*			1510			*			*			*			*			*			*		//Paso 50 mapa Aida clases DK
+	1502				*			*			1512			*			*			*			*			*		//Paso 50 mapa Kanturu Ruinas clases ELF
+	1503				*			*			*			1510			*			*			*			*		//Paso 50 mapa Aida clases MG
+	1504				*			*			*			*			1510			*			*			*		//Paso 50 mapa Aida clases DL
+	1505				*			*			*			*			*			1511			*			*		//Paso 50 mapa Kanturu clases SUM
+	1506				*			*			*			*			*			*			1512			*		//Paso 50 mapa Kanturu Ruinas clases RF
+	1507				*			*			*			*			*			*			*			1510		//Paso 50 mapa Aida clases GL
+	1510				*			1520			*			1520			1520			*			*			1520		//Paso 51 mapa Aida clases DK/MG/DL/GL
+	1511				1521			*			*			*			*			1521			*			*		//Paso 51 mapa Kanturu Ruinas clases DW/SUM
+	1512				*			*			1522			*			*			*			1522			*		//Paso 51 mapa Kanturu clases ELF/RF
+	1520				*			1530			*			1530			1530			*			*			1530		//Paso 52 mapa Aida clases DK/MG/DL/GL
+	1521				1531			*			*			*			*			1531			*			*		//Paso 52 mapa Kanturu Ruinas clases DW/SUM
+	1522				*			*			1532			*			*			*			1532			*		//Paso 52 mapa Kanturu clases ELF/RF
+	1530				*			1540			*			1540			1540			*			*			1540		//Paso 53 mapa Aida clases DK/MG/DL/GL
+	1531				1541			*			*			*			*			1541			*			*		//Paso 53 mapa Kanturu Ruinas clases DW/SUM
+	1532				*			*			1542			*			*			*			1542			*		//Paso 53 mapa Kanturu clases ELF/RF
+	1540				*			1550			*			1550			1550			*			*			1550		//Paso 54 mapa Kanturu clases DK/MG/DL/GL
+	1541				1550			*			*			*			*			1550			*			*		//Paso 54 mapa Kanturu Ruinas clases DW/SUM
+	1542				*			*			1552			*			*			*			1552			*		//Paso 54 mapa Aida clases ELF/RF
+	1550				1561			1560			*			1560			1560			1561			*			1560		//Paso 55 mapa Kanturu clases DW/DK/MG/DL/SUM/GL
+	1552				*			*			1562			*			*			*			1562			*		//Paso 55 mapa Aida clases ELF/RF
+	1560				*			1570			*			1570			1570			*			*			1570		//Paso 56 mapa Kanturu clases DK/MG/DL/GL
+	1561				1571			*			*			*			*			1571			*			*		//Paso 56 mapa Icarus clases DW/SUM
+	1562				*			*			1572			*			*			*			1572			*		//Paso 56 mapa Aida clases ELF/RF
+	1570				*			1580			*			1580			1580			*			*			1580		//Paso 57 mapa Kanturu clases DK/MG/DL/GL
+	1571				1581			*			*			*			*			1581			*			*		//Paso 57 mapa Icarus clases DW/SUM
+	1572				*			*			1582			*			*			*			1582			*		//Paso 57 mapa Tierra de Prueba clases ELF/RF
+	1580				*			1590			*			1590			1590			*			*			1590		//Paso 58 mapa Kanturu clases DK/MG/DL/GL
+	1581				1591			*			*			*			*			1591			*			*		//Paso 58 mapa Icarus clases DW/SUM
+	1582				*			*			1592			*			*			*			1592			*		//Paso 58 mapa Tierra de Prueba clases ELF/RF
+	1590				*			1601			*			1603			1604			*			*			1607		//Paso 59 mapa Kanturu clases DK/MG/DL/GL
+	1591				1600			*			*			*			*			1605			*			*		//Paso 59 mapa Icarus clases DW/SUM
+	1592				*			*			1602			*			*			*			1606			*		//Paso 59 mapa Tierra de Prueba clases ELF/RF
+	1600				1611			*			*			*			*			*			*			*		//Paso 60 clases DW
+	1601				*			1610			*			*			*			*			*			*		//Paso 60 clases DK
+	1602				*			*			1612			*			*			*			*			*		//Paso 60 clases ELF
+	1603				*			*			*			1610			*			*			*			*		//Paso 60 clases MG
+	1604				*			*			*			*			1610			*			*			*		//Paso 60 clases DL
+	1605				*			*			*			*			*			1611			*			*		//Paso 60 clases SUM
+	1606				*			*			*			*			*			*			1612			*		//Paso 60 clases RF
+	1607				*			*			*			*			*			*			*			1610		//Paso 60 clases GL
+	1610				*			1620			*			1620			1620			*			*			1620		//Paso 61 mapa Kanturu clases DK/MG/DL/GL
+	1611				1621			*			*			*			*			1621			*			*		//Paso 61 mapa Raklion clases DW/SUM
+	1612				*			*			1622			*			*			*			1622			*		//Paso 61 mapa Aida clases ELF/RF
+	1620				*			63			*			63			63			*			*			63		//Paso 62 mapa Kanturu clases DK/MG/DL/GL
+	1621				63			*			*			*			*			63			*			*		//Paso 62 mapa Raklion clases DW/SUM
+	1622				*			*			63			*			*			*			63			*		//Paso 62 mapa Aida clases ELF/RF
+	63				64			64			64			64			64			64			64			64		//Paso 63 mapa Raklion
+	64				1651			1650			1652			1650			1650			1651			1652			1650		//Paso 64
+	1650				*			1660			*			1660			1660			*			*			1660		//Paso 65 mapa Vulcanus clases DK/MG/DL/GL
+	1651				1661			*			*			*			*			1661			*			*		//Paso 65 mapa Icarus clases DW/SUM
+	1652				*			*			1662			*			*			*			1662			*		//Paso 65 mapa Kanturu clases ELF/RF
+	1660				*			1670			*			1670			1670			*			*			1670		//Paso 66 mapa Vulcanus clases DK/MG/DL/GL
+	1661				1671			*			*			*			*			1671			*			*		//Paso 66 mapa Icarus clases DW/SUM
+	1662				*			*			1672			*			*			*			1672			*		//Paso 66 mapa Kanturu clases ELF/RF
+	1670				*			1680			*			1680			1680			*			*			1680		//Paso 67 mapa Vulcanus clases DK/MG/DL/GL
+	1671				1681			*			*			*			*			1681			*			*		//Paso 67 mapa Aida clases DW/SUM
+	1672				*			*			1682			*			*			*			1682			*		//Paso 67 mapa Kanturu clases ELF/RF
+	1680				*			1690			*			1690			1690			*			*			1690		//Paso 68 mapa Vulcanus clases DK/MG/DL/GL
+	1681				1691			*			*			*			*			1691			*			*		//Paso 68 mapa Aida clases DW/SUM
+	1682				*			*			1692			*			*			*			1692			*		//Paso 68 mapa Raklion clases ELF/RF
+	1690				*			1701			*			1703			1704			*			*			1707		//Paso 69 mapa Vulcanus clases DK/MG/DL/GL
+	1691				1700			*			*			*			*			1705			*			*		//Paso 69 mapa Kanturu clases DW/SUM
+	1692				*			*			1702			*			*			*			1706			*		//Paso 69 mapa Karutan 1 clases ELF/RF
+	1700				1711			*			*			*			*			*			*			*		//Paso 70 mapa Kanturu clases DW
+	1701				*			1710			*			*			*			*			*			*		//Paso 70 mapa Vulcanus clases DK
+	1702				*			*			1712			*			*			*			*			*		//Paso 70 mapa Karutan 1 clases ELF
+	1703				*			*			*			1710			*			*			*			*		//Paso 70 mapa Vulcanus clases MG
+	1704				*			*			*			*			1710			*			*			*		//Paso 70 mapa Vulcanus clases DL
+	1705				*			*			*			*			*			1711			*			*		//Paso 70 mapa Kanturu clases SUM
+	1706				*			*			*			*			*			*			1712			*		//Paso 70 mapa Karutan 1 clases RF
+	1707				*			*			*			*			*			*			*			1710		//Paso 70 mapa Vulcanus clases GL
+	1710				*			1720			*			1720			1720			*			*			1720		//Paso 71 mapa Vulcanus clases DK/MG/DL/GL
+	1711				1721			*			*			*			*			1721			*			*		//Paso 71 mapa Karutan 1 clases DW/SUM
+	1712				*			*			1722			*			*			*			1722			*		//Paso 71 mapa Aida clases ELF/RF
+	1720				*			1730			*			1730			1730			*			*			1730		//Paso 72 mapa Kanturu Ruinas clases DK/MG/DL/GL
+	1721				1731			*			*			*			*			1731			*			*		//Paso 72 mapa Aida clases DW/SUM
+	1722				*			*			1732			*			*			*			1732			*		//Paso 72 mapa Karutan 2 clases ELF/RF
+	1730				*			1740			*			1740			1740			*			*			1740		//Paso 73 mapa Kanturu Ruinas clases DK/MG/DL/GL
+	1731				1741			*			*			*			*			1741			*			*		//Paso 73 mapa Aida clases DW/SUM
+	1732				*			*			1742			*			*			*			1742			*		//Paso 73 mapa Karutan 2 clases ELF/RF
+	1740				*			1750			*			1750			1750			*			*			1750		//Paso 74 mapa Kanturu Ruinas clases DK/MG/DL/GL
+	1741				1751			*			*			*			*			1751			*			*		//Paso 74 mapa Aida clases DW/SUM
+	1742				*			*			1752			*			*			*			1752			*		//Paso 74 mapa Karutan 2 clases ELF/RF
+	1750				*			1760			*			1760			1760			*			*			1760		//Paso 75 mapa Kanturu clases DK/MG/DL/GL
+	1751				1761			*			*			*			*			1761			*			*		//Paso 75 mapa Aida clases DW/SUM
+	1752				*			*			1762			*			*			*			1762			*		//Paso 75 mapa Raklion clases ELF/RF
+	1760				*			1770			*			1770			1770			*			*			1770		//Paso 76 mapa Kanturu clases DK/MG/DL/GL
+	1761				1771			*			*			*			*			1771			*			*		//Paso 76 mapa Raklion clases DW/SUM
+	1762				*			*			1772			*			*			*			1772			*		//Paso 76 mapa Aida clases ELF/RF
+	1770				*			1780			*			1780			1780			*			*			1780		//Paso 77 mapa Kanturu clases DK/MG/DL/GL
+	1771				1781			*			*			*			*			1781			*			*		//Paso 77 mapa Raklion clases DW/SUM
+	1772				*			*			1782			*			*			*			1782			*		//Paso 77 mapa Aida clases ELF/RF
+	1780				*			1790			*			1790			1790			*			*			1790		//Paso 78 mapa Raklion clases DK/MG/DL/GL
+	1781				1791			*			*			*			*			1791			*			*		//Paso 78 mapa Kanturu clases DW/SUM
+	1782				*			*			1792			*			*			*			1792			*		//Paso 78 mapa Raklion clases ELF/RF
+	1790				*			80			*			80			80			*			*			80		//Paso 79 mapa Raklion clases DK/MG/DL/GL
+	1791				80			*			*			*			*			80			*			*		//Paso 79 mapa Raklion clases DW/SUM
+	1792				*			*			80			*			*			*			80			*		//Paso 79 mapa Raklion clases ELF/RF
+	80				81			81			81			81			81			81			81			81		//Paso 80 mapa Raklion
+	81				82			82			82			82			82			82			82			82		//Paso 81
+	82				83			83			83			83			83			83			83			83		//Paso 82
+	83				84			84			84			84			84			84			84			84		//Paso 83
+	84				85			85			85			85			85			85			85			85		//Paso 84
+	85				86			86			86			86			86			86			86			86		//Paso 85
+	86				87			87			87			87			87			87			87			87		//Paso 86
+	87				88			88			88			88			88			88			88			88		//Paso 87
+	88				89			89			89			89			89			89			89			89		//Paso 88
+	89				1900			1901			1902			1903			1904			1905			1906			1907		//Paso 89
+	1900				91			*			*			*			*			*			*			*		//Paso 90 clases DW
+	1901				*			91			*			*			*			*			*			*		//Paso 90 clases DK
+	1902				*			*			91			*			*			*			*			*		//Paso 90 clases ELF
+	1903				*			*			*			91			*			*			*			*		//Paso 90 clases MG
+	1904				*			*			*			*			91			*			*			*		//Paso 90 clases DL
+	1905				*			*			*			*			*			91			*			*		//Paso 90 clases SUM
+	1906				*			*			*			*			*			*			91			*		//Paso 90 clases RF
+	1907				*			*			*			*			*			*			*			91		//Paso 90 clases GL
+	91				92			92			92			92			92			92			92			92		//Paso 91
+	92				93			93			93			93			93			93			93			93		//Paso 92
+	93				94			94			94			94			94			94			94			94		//Paso 93
+	94				1950			1951			1952			1953			1954			1955			1956			1957		//Paso 94
+	1950				96			*			*			*			*			*			*			*		//Paso 95 clases DW
+	1951				*			96			*			*			*			*			*			*		//Paso 95 clases DK
+	1952				*			*			96			*			*			*			*			*		//Paso 95 clases ELF
+	1953				*			*			*			96			*			*			*			*		//Paso 95 clases MG
+	1954				*			*			*			*			96			*			*			*		//Paso 95 clases DL
+	1955				*			*			*			*			*			96			*			*		//Paso 95 clases SUM
+	1956				*			*			*			*			*			*			96			*		//Paso 95 clases RF
+	1957				*			*			*			*			*			*			*			96		//Paso 95 clases GL
+	96				97			97			97			97			97			97			97			97		//Paso 96
+	97				1981			1980			1982			1980			1980			1981			1982			1980		//Paso 97
+	1980				*			99			*			99			99			*			*			99		//Paso 98 mapa Raklion clases DK/MG/DL/GL
+	1981				99			*			*			*			*			99			*			*		//Paso 98 mapa Raklion clases DW/SUM
+	1982				*			*			99			*			*			*			99			*		//Paso 98 mapa Raklion clases ELF/RF
+	99				2000			2001			2002			2003			2004			2005			2006			2007		//Paso 99
+	2000				*			*			*			*			*			*			*			*		//Paso 100 clases DW
+	2001				*			*			*			*			*			*			*			*		//Paso 100 clases DK
+	2002				*			*			*			*			*			*			*			*		//Paso 100 clases ELF
+	2003				*			*			*			*			*			*			*			*		//Paso 100 clases MG
+	2004				*			*			*			*			*			*			*			*		//Paso 100 clases DL
+	2005				*			*			*			*			*			*			*			*		//Paso 100 clases SUM
+	2006				*			*			*			*			*			*			*			*		//Paso 100 clases RF
+	2007				*			*			*			*			*			*			*			*		//Paso 100 clases GL
 end

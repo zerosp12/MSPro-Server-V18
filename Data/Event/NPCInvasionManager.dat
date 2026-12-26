@@ -6,13 +6,22 @@
 //-----------------------------------------------------------------------------------------------------------------
 
 0
-//-----------------------
-// NPC Invasion Manager.
-//-------------------------------------------------------------------------------------------------
-// [1~100] [*/0000]    [*/0~12]     [*/0~31]   [*/1~7]    [*/0~23]    [*/0~59]   [*/0~59]
-// ID	   StartYear   StartMonth   StartDay   StartDoW   StartHour   StartMin   StartSec   Comment
-//-------------------------------------------------------------------------------------------------
-//   1	   *		   *			*		   *		  15		  29		 0			// NPC Shop
+//---------------------------------------------------------------------------------------------
+// Schedule
+// When each NPC invasion starts.
+//   Invasion: The invasion this start belongs to. The same number joins the rows of the other parts.
+//   Year: The year it starts. A wildcard means every year.
+//   Month: The month it starts, 1 to 12. A wildcard means every month.
+//   Day: The day of the month it starts, 1 to 31. A wildcard means every day.
+//   Day of the week: -1 Every day | 1 Sunday | 2 Monday | 3 Tuesday | 4 Wednesday | 5 Thursday | 6 Friday | 7 Saturday
+//   Hour: The hour it starts, 0 to 23. A wildcard means every hour.
+//   Minute: The minute it starts, 0 to 59. A wildcard means every minute.
+//   Second: The second it starts, 0 to 59.
+//---------------------------------------------------------------------------------------------
+//  [1~99]    [Number]    [Number]    [Number]    [Number]     [Number]    [Number]    [Number]
+//  ID        Year        Month       Day         DayOfWeek    Hour        Minute      Second
+//---------------------------------------------------------------------------------------------
+    1         *           *           *           *            *           47          0           // NPC Shop
 end
 
 
@@ -30,7 +39,7 @@ end
 //  [1~99]    [1~6500]    [1~6500]    [Number]     [Number]    [1~99]
 //  ID        Appears     GoodBye     AllServer    DurTime     OpenCount
 //----------------------------------------------------------------------
-    1         1           2           1            10          1            // NPC Shop
+    1         1           2           1            5           -1           // NPC Shop
 end
 
 
@@ -52,7 +61,7 @@ end
 //  [1~99]    [0~19]    [Number]    [Number]    [0~255]    [0~255]    [0~255]    [0~255]    [*/0~6]    [Number]
 //  ID        Group     NPC         Map         X          Y          X2         Y2         Dir        NPCManager
 //---------------------------------------------------------------------------------------------------------------
-    1         0         380         0           140        120        140        120        3          11
+    1         0         578         0           130        133        130        133        2          -1
 end
 
 
