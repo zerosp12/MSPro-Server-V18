@@ -9,56 +9,60 @@
 ;==================================================
 ; Connection Settings
 ;==================================================
-DataServerAddress 			= 127.0.0.1
-JoinServerAddress 			= 127.0.0.1
-ConnectServerAddress 		= 127.0.0.1
-ServerManagerAddress 		= 127.0.0.1
+DataServerAddress 		= 127.0.0.1
+JoinServerAddress 		= 127.0.0.1
+ConnectServerAddress 	= 127.0.0.1
+ServerManagerAddress 	= 127.0.0.1	
 
-DataServerPort 				= 55963
-JoinServerPort 				= 55971
-ConnectServerPort 			= 55558
-ServerManagerPort 	 		= 54301
+DataServerPort 			= 55963
+JoinServerPort 			= 55971
+ConnectServerPort 		= 55558
+ServerManagerPort 	 	= 54301       
 
 ;==================================================
 ; Log Settings
 ;==================================================
-WriteChatLog 				= 1
-WriteCommandLog 			= 0
-WriteTradeLog 				= 0
-WriteConnectLog 			= 1
-WriteHackLog 				= 0
-WriteCashShopLog 			= 0
-WriteChaosMixLog 			= 0
+WriteChatLog 			= 1
+WriteCommandLog 		= 1
+WriteTradeLog 			= 1
+WriteConnectLog 		= 1
+WriteHackLog 			= 1
+WriteCashShopLog 		= 1
+WriteChaosMixLog 		= 1
 
 ;==================================================
 ; Server Settings
 ;==================================================
-ServerName 					= MSPro V18 CS
-ServerCode 					= 19
+ServerName 					= MSPro V18
+ServerCode 					= 1
 ServerLockMin               = 0
 ServerLockMax               = 3
-ServerPort 					= 55904
+ServerPort 					= 55903
 ServerVersion 				= 1.04.05
 ServerSerial 				= TbYehR2hFUPBKgX2
-ServerMaxUserNumber 		= 100
+ServerMaxUserNumber 		= 600
 MaxItemOption 				= 7
-MaxIpConnection 			= 99
+MaxIpConnection 			= 99999
 PersonalCodeCheck 			= 0
 SetItemAcceptHarmonySwitch 	= 0
-AccountLevelMessageType 	= 1 //0: Muestra fecha - 1: Muestra dias restantes - OJO CAMBIAR MENSAJES EN Message_ENG, SPN y POR
-CharacterCloseCount 		= 0 //Segundos de espera al seleccionar server o personaje
+AccountLevelMessageType 	= 0 //0: Muestra fecha - 1: Muestra dias restantes - OJO CAMBIAR MENSAJES EN Message_ENG, SPN y POR
+CharacterCloseCount 		= 1 //Segundos de espera al seleccionar server o personaje
 
 MonsterLifeRate 						= 100
 MonsterDamageMinRate					= 100
 MonsterDamageMaxRate					= 100
 MonsterDefenseMaxRate 					= 100
 MonsterMagicDefenseRate 				= 100
-MonsterHitDamageResetWhenDie 	 		= 0  ; [0/1] Reset Dmg acumulado al morir (Solo si mueres por el Mob)
+MonsterHitDamageResetWhenDie 	 		= 0 ; [0/1] Reset Dmg acumulado al morir (Solo si mueres por el Mob)
 MonsterHitDamageResetTime		 		= 30 ; [Seconds] Reset Dmg acumulado a los segundos declarados del ultimo Golpe
 MonsterHitDamageResetMaxDistance 		= 20 ; [Pasos] Reset Dmg a tantos pasos del Mob
 MonsterHitDamagePartyResetTime	 		= 30 ; [Seconds] Reset Dmg acumulado a los segundos declarados en Party del ultimo Golpe
 MonsterHitDamageResetPartyMaxDistance   = 20 ; [Pasos] Reset Dmg a tantos pasos del Mob en Party
-MonsterSpotBackToStartPoint 			= 0  ; [0/1] Los Mobs intentaran volver a su Spot si no hay nadie a quien Atacar
+
+MonsterHitDamageForceReset = 1
+
+MonsterSpotBackToStartPoint 			= 0 ; [0/1] Los Mobs intentaran volver a su Spot si no hay nadie a quien Atacar
+
 
 ;==================================================
 ; Enter Server Settings
@@ -106,37 +110,45 @@ MoneyValue_AL3 					= 10900
 ; Item Drop Settings
 ;==================================================
 ItemDropTime = 30
-ItemDropRate_AL0 = 40
-ItemDropRate_AL1 = 40
-ItemDropRate_AL2 = 40
-ItemDropRate_AL3 = 40
+ItemDropRate_AL0 = 80
+ItemDropRate_AL1 = 80
+ItemDropRate_AL2 = 80
+ItemDropRate_AL3 = 80
 
 ;==================================================
 ; Money Drop Settings
 ;==================================================
-MoneyDropTime 					= 15
-MoneyAmountDropRate_AL0 		= 40
-MoneyAmountDropRate_AL1 		= 40
-MoneyAmountDropRate_AL2 		= 40
-MoneyAmountDropRate_AL3 		= 40
+MoneyDropTime = 15
+MoneyAmountDropRate_AL0 = 40
+MoneyAmountDropRate_AL1 = 40
+MoneyAmountDropRate_AL2 = 40
+MoneyAmountDropRate_AL3 = 40
 
 ;==================================================
 ; Health Bar
 ;==================================================
-MonsterHealthBarSwitch 			 = 1
-UserHealthBarSwitch 			 = 1
+MonsterHealthBarSwitch 		= 1
+UserHealthBarSwitch 		= 1
 
 ;==================================================
 ; PK Settings
 ;==================================================
-NonPK 							  = 0
-PKLimitFree 					  = 0
-PKDownTime1 					  = 3600
-PKDownTime2 					  = 3600
-MaxPKCountLimit					  = -1		; //V7
+NonPK 					= 0
+PKLimitFree 			= 1
+PKDownTime1 			= 3600
+PKDownTime2 			= 3600
+MaxPKCountLimit			= -1		; //V7
 GuildAllowAttackBetweenMembers 	  = 0
 AllianceAllowAttackBetweenMembers = 0
 
+
+;==================================================
+; Self Defense Time (in seconds)
+;==================================================
+SelfDefenseTime_AL0		= 60
+SelfDefenseTime_AL1		= 60
+SelfDefenseTime_AL2		= 60
+SelfDefenseTime_AL3		= 60
 
 ;==================================================
 ; Trade Settings
@@ -176,8 +188,8 @@ GuildCreateMaxMasterReset	= 9999	; //V8
 GuildCreateWCCoinsReq		= 0		; //V8
 GuildCreateWPCoinsReq		= 0		; //V8
 GuildCreateGoblinCoinsReq	= 0		; //V8
-GuildInsertMaxUser1 		= 40
-GuildInsertMaxUser2 		= 80
+GuildInsertMaxUser1 		= 20
+GuildInsertMaxUser2 		= 20
 GuildAllianceMinUser 		= 1
 GuildAllianceMaxCount 		= 5
 GuildOwnerDestroyLimit 		= 1
@@ -208,33 +220,33 @@ ElfBufferDurationTime_AL3   = 1800
 ;==================================================
 ; Experience Settings
 ;==================================================
-CharacterMaxLevel					= 400
-EnableFormulaLvl1000				= 0
-		
-AddExperienceRate_AL0 				= 500
-AddExperienceRate_AL1 				= 500
-AddExperienceRate_AL2 				= 500
-AddExperienceRate_AL3 				= 500
-	
-AddMasterExperienceRate_AL0 		= 500
-AddMasterExperienceRate_AL1 		= 500
-AddMasterExperienceRate_AL2 		= 500
-AddMasterExperienceRate_AL3 		= 500
+CharacterMaxLevel			= 400
+EnableFormulaLvl1000		= 0
+
+AddExperienceRate_AL0 		= 100
+AddExperienceRate_AL1 		= 100
+AddExperienceRate_AL2 		= 100
+AddExperienceRate_AL3 		= 100
+
+AddMasterExperienceRate_AL0 	= 100
+AddMasterExperienceRate_AL1 	= 100
+AddMasterExperienceRate_AL2 	= 100
+AddMasterExperienceRate_AL3 	= 100
 
 MinMasterExperienceMonsterLevel_AL0 = 35
 MinMasterExperienceMonsterLevel_AL1 = 35
 MinMasterExperienceMonsterLevel_AL2 = 35
 MinMasterExperienceMonsterLevel_AL3 = 35
 
-AddEventExperienceRate_AL0 		= 1000
-AddEventExperienceRate_AL1 		= 1000
-AddEventExperienceRate_AL2 		= 1000
-AddEventExperienceRate_AL3 		= 1000
+AddEventExperienceRate_AL0 		= 100
+AddEventExperienceRate_AL1 		= 100
+AddEventExperienceRate_AL2 		= 100
+AddEventExperienceRate_AL3 		= 100
 	
-AddQuestExperienceRate_AL0 		= 1000
-AddQuestExperienceRate_AL1 		= 1000
-AddQuestExperienceRate_AL2 		= 1000
-AddQuestExperienceRate_AL3 		= 1000
+AddQuestExperienceRate_AL0 		= 100
+AddQuestExperienceRate_AL1 		= 100
+AddQuestExperienceRate_AL2 		= 100
+AddQuestExperienceRate_AL3 		= 100
 
 OffAttackExperienceRate_AL0 	= 100
 OffAttackExperienceRate_AL1 	= 100
@@ -359,6 +371,22 @@ GLCreateMasterReset_AL1 	= 0
 GLCreateMasterReset_AL2 	= 0
 GLCreateMasterReset_AL3 	= 0
 
+CharacterDelete_MaxLevel_AL0 = 300
+CharacterDelete_MaxLevel_AL1 = 300
+CharacterDelete_MaxLevel_AL2 = 300
+CharacterDelete_MaxLevel_AL3 = 300
+
+CharacterDelete_MaxResets_AL0 = -1
+CharacterDelete_MaxResets_AL1 = -1
+CharacterDelete_MaxResets_AL2 = -1
+CharacterDelete_MaxResets_AL3 = -1
+
+CharacterDelete_MaxMasterResets_AL0 = -1
+CharacterDelete_MaxMasterResets_AL1 = -1
+CharacterDelete_MaxMasterResets_AL2 = -1
+CharacterDelete_MaxMasterResets_AL3 = -1
+
+
 ;==================================================
 ; Shield Gauge Settings
 ;==================================================
@@ -373,30 +401,51 @@ ShieldGaugeAttackComboMiss 	= 0
 ;==================================================
 PartyReconnectTime 			= 300
 PartyDisablePK 				= 0
-PartyMaxMembers				= 5     
+PartyMaxMembers				= 10
 
-PartyGeneralExperience1 	= 100
-PartyGeneralExperience2 	= 210
-PartyGeneralExperience3 	= 310
-PartyGeneralExperience4 	= 410
-PartyGeneralExperience5 	= 520
-PartyGeneralExperience6 	= 610
-PartyGeneralExperience7 	= 770
-PartyGeneralExperience8 	= 880
-PartyGeneralExperience9 	= 900
-PartyGeneralExperience10 	= 1030
-                              
-PartySpecialExperience1 	= 100
-PartySpecialExperience2 	= 250
-PartySpecialExperience3 	= 360
-PartySpecialExperience4 	= 480
-PartySpecialExperience5 	= 600
-PartySpecialExperience6 	= 690
-PartySpecialExperience7 	= 830
-PartySpecialExperience8 	= 950
-PartySpecialExperience9 	= 990
-PartySpecialExperience10	= 1130
+PartyGeneralExperience1  = 100   ; X1
+PartyGeneralExperience2  = 200  ; X2
+PartyGeneralExperience3  = 300  ; X3
+PartyGeneralExperience4  = 400  ; X4
+PartyGeneralExperience5  = 500  ; X5
+PartyGeneralExperience6  = 600   ; X6
+PartyGeneralExperience7  = 700   ; X7
+PartyGeneralExperience8  = 800   ; X8
+PartyGeneralExperience9  = 900   ; X9
+PartyGeneralExperience10 = 1000   ; X10
 
+PartySpecialExperience1  = 100   ; X1
+PartySpecialExperience2  = 1200  ; X2
+PartySpecialExperience3  = 1800  ; X3
+PartySpecialExperience4  = 2600  ; X4
+PartySpecialExperience5  = 3200  ; X5
+PartySpecialExperience6  = 100   ; X6
+PartySpecialExperience7  = 100   ; X7
+PartySpecialExperience8  = 100   ; X8
+PartySpecialExperience9  = 100   ; X9
+PartySpecialExperience10 = 100   ; X10
+
+PartyDivideZen = 1
+PartyDivideZen_MinAL = 0
+
+;==================================================
+; PartyMonsterFormulaMaxLevelPlus
+;==================================================
+;   Margin added to Monster level before the Party-Level exp Penalty.
+;   If PartyLevel > (MonsterLevel + Plus): Exp * (MonsterLevel + Plus) / PartyLevel.
+;   Higher = Penalty starts Later and Softer.
+
+PartyMonsterFormulaLevelChange = 65
+
+;==================================================
+; PartyMonsterFormulaLevelChange
+;==================================================
+;   Monster level threshold for an extra Exp Bonus (Level >= Value).
+;   Solo:  Bonus scales with how far above threshold, weighted by MonsterLevel / 4
+;   Party: Bonus inverse to Player Level -> (200 - PlayerLevel/5), capped at 800
+;   Higher = Fewer monsters Affected.
+
+PartyMonsterFormulaMaxLevelPlus = 10
 
 ;==================================================
 ; Party Add Settings
@@ -447,7 +496,7 @@ Party_MaxAccountLevelLimit_AL2	= 10
 Party_MaxAccountLevelLimit_AL3  = 10
 								  
 ;==================================================
-; Potion Settings
+; Potion Settings Rate
 ;==================================================
 ApplePotionRate 			= 10
 
@@ -484,9 +533,16 @@ TransformationRing4 		= 8
 TransformationRing5 		= 9
 TransformationRing6 		= 41
 
+DisableHalloweenRingTransform 	= 0
+DisableChristmasRingTransform 	= 0
+DisableSnowmanRingTransform 	= 0
+DisablePandaRingTransform 		= 0
+DisableSkeletonRingTransform 	= 0
+
 ;==================================================
 ; Jewel Settings
 ;==================================================
+BlessActiveSuccessRate 		= 1
 BlessSuccessRate_AL0        = 100
 BlessSuccessRate_AL1        = 100
 BlessSuccessRate_AL2        = 100
@@ -574,14 +630,14 @@ GensSystemLeaveBlock 			= 0
 ; Helper Settings
 ;==================================================
 HelperSwitch 			= 1
-HelperActiveLevel 		= 80
+HelperActiveLevel 		= 1
 HelperActiveDelay 		= 5
 HelperActiveMoney1 		= 20
 HelperActiveMoney2 		= 50
 HelperActiveMoney3 		= 80
 HelperActiveMoney4 		= 100
 HelperActiveMoney5 		= 120
-MuHelperOnlyForVip 		= 0
+MuHelperOnlyForVip = 0
 
 ;==================================================
 ; Master Reset HP Bonus System
@@ -599,12 +655,12 @@ MasterReset_HpBonus_MAX 	= 10000
 DisableLightningEffect  	= 1
 DisableCycloneEffect  		= 1
 DisableTwistEffect  		= 1
-DisableLungEffect  		    = 1
+DisableLungEffect  			= 1
 DisableFallingEffect  		= 1
 DisableUpperCutEffect  		= 1
-
+							  
 ;==================================================
-; PK Item Drop
+; Pk Item Drop
 ;==================================================
 PkItemDropSwitch 			= 1
 PkItemDropEnable_AL0 		= 1
@@ -631,12 +687,11 @@ PkItemDropApplySlotList_AL2 = 1,1,1,1,1,1,1,1,1,1,1,1
 PkItemDropApplySlotList_AL3 = 1,1,1,1,1,1,1,1,1,1,1,1
 PkItemDropCount = 1 ;Agregado V14
 
-
 PkCanEnterBC 				= 0
 PkCanEnterCC 				= 0
 PkCanEnterDS 				= 0
 
-PkShopBuyMaxPkLevel			= 4
+PkShopBuyMaxPkLevel 		= 4
 
 ;==================================================
 ; Cash Shop Settings
@@ -664,8 +719,8 @@ SpeedHackTimeTolerance 		= 0		; Time Delay on ms
 EnableLatencyHackCheck 		= 0
 LatencyHackTimeTolerance	= 0		; Time Delay on ms
 
-EnableAutoPotionHackCheck 	= 0
-AutoPotionHackTimeTolerance = 1000	; Time Delay on ms
+EnableAutoPotionHackCheck 	= 1	
+AutoPotionHackTimeTolerance = 500	; Time Delay on ms
 
 CheckAutoComboHack			= 0
 AutoComboHackTimeTolerance 	= 434	; Time Delay on ms
@@ -697,9 +752,10 @@ DKStartGate = 17
 FEStartGate = 27
 MGStartGate = 17
 DLStartGate = 17
-SUStartGate = 267
+SUStartGate = 17
 RFStartGate = 17
 GLStartGate = 17
+
 
 ;==================================================
 ; Debug Logs

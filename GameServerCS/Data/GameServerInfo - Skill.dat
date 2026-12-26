@@ -24,6 +24,28 @@ ManaShieldTimeConstA = 60
 ManaShieldTimeConstB = 40
 ManaShieldMaxRate = 50
 
+ManaShieldManaDownRate_Level0				= 20
+ManaShieldManaDownRate_Level1				= 21
+ManaShieldManaDownRate_Level2				= 22
+ManaShieldManaDownRate_Level3				= 23
+ManaShieldManaDownRate_Level4				= 24
+ManaShieldManaDownRate_Level5				= 25
+ManaShieldManaDownRate_Level6				= 26
+ManaShieldManaDownRate_Level7				= 27
+ManaShieldManaDownRate_Level8				= 28
+ManaShieldManaDownRate_Level9				= 29
+ManaShieldManaDownRate_Level10				= 30
+ManaShieldManaDownRate_Level11				= 31
+ManaShieldManaDownRate_Level12				= 32
+ManaShieldManaDownRate_Level13				= 33
+ManaShieldManaDownRate_Level14				= 34
+ManaShieldManaDownRate_Level15				= 35
+ManaShieldManaDownRate_Level16				= 36
+ManaShieldManaDownRate_Level17				= 37
+ManaShieldManaDownRate_Level18				= 38
+ManaShieldManaDownRate_Level19				= 39
+ManaShieldManaDownRate_Level20				= 40
+
 ;==================================================
 ; Defense Skill Settings
 ;==================================================
@@ -267,9 +289,56 @@ GreaterDefenseSuccessRateTimeConstA = 60
 GreaterDefenseSuccessRateTimeConstB = 10
 
 ;==================================================
+; Party Heal Skill Settings
+;==================================================
+PartyHealConstA = 5
+PartyHealConstB = 5
+
+;==================================================
+; Bless Skill Settings
+;==================================================
+BlessConstA = 100
+BlessTimeConstA = 300
+
+;==================================================
+; Blind Skill Settings
+;==================================================
+BlindConstA = 20
+BlindConstB = 25	
+BlindConstC = 50
+BlindTimeConstA = 5
+
+;==================================================
+; Earth Prison Skill Settings
+;==================================================
+EarthPrisonConstA = 10
+
+;==================================================
+; Iron Defense Skill Settings
+;==================================================
+IronDefenseConstA = 800
+IronDefenseConstB = 800
+IronDefenseTimeConstA = 10
+
+;==================================================
+; Blood Howling Skill Settings
+;==================================================
+BloodHowlingConstA = 10
+BloodHowlingConstB = 200
+BloodHowlingTimeConstA = 60
+
+;==================================================
 ; Teleport
 ;==================================================
 AllowAttackOnTeleport = 0
+AllowTeleportWhenFreeze = 1
+
+
+PoisonEffectRate = 100
+IceArrowEffectRate = 40
+DarkHorseSkillEffectRate = 100
+DecayEffectRate = 100
+FrozenStabEffectRate = 100
 
 ;==================================================
 ; SummonSkill(DL) Settings
@@ -302,3 +371,4 @@ TeleportAllyRestoreOffHelper_AL0 = 1
 TeleportAllyRestoreOffHelper_AL1 = 1
 TeleportAllyRestoreOffHelper_AL2 = 1
 TeleportAllyRestoreOffHelper_AL3 = 1
+

@@ -7,6 +7,6 @@
 
 [Settings]
 Enabled					= 0
-TimeInterval			= 15		; Tiempo en Segundos
+TimeInterval			= 15	; Tiempo en Segundos
 FreeIpinterval			= 2		; Tiempo en Minutos
 IPMaxTimeInterval		= 3		; Tiempo en Segundos(REVISAR)
