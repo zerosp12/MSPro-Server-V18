@@ -13,7 +13,7 @@ CustomQuestSwitch 					= 1
 CustomDeathMessageSwitch			= 1
 CustomQuizSwitch 					= 1
 CustomNpcCollectorSwitch			= 1
-CustomRankingSwitch 				= 0
+CustomRankingSwitch 				= 1
 CustomEventTimeSwitch 				= 1
 CustomNpcQuestSwitch 				= 1
 CustomNpcRequerimentEnabled 		= 1
@@ -23,7 +23,7 @@ Check380MixItemLevel        		= 0 //V10 Permite mix items 380, sin solicitar niv
 BlockAccountShowMessage   			= 1
 BlockCharacterShowMessage 			= 1
 DisableSpecialClassMoveLevel 		= 0 //(0/1)DESACTIVA DIFERENCIA DE NIVEL DL,MG,RF
-
+JewelOfHarmonyOptionMaxLevel		= 13
 
 ;==================================================
 ; Custom Guild Warehouse
@@ -50,13 +50,41 @@ CustomShopMessageBox 			    = 0
 ; Die Message System(Bulling System)
 ;==================================================
 AllowDieMsgOnUser 					= 1
+
+DieMsgOnUser_Back_R					= 255
+DieMsgOnUser_Back_G					= 0
+DieMsgOnUser_Back_B					= 0
+DieMsgOnUser_Back_A					= 200
+DieMsgOnUser_Text_R					= 255
+DieMsgOnUser_Text_G					= 255
+DieMsgOnUser_Text_B					= 255
+DieMsgOnUser_Text_A					= 255
+
 AllowDieMsgOnMonster				= 1
+
+DieMsgOnMonster_Back_R				= 255
+DieMsgOnMonster_Back_G				= 0
+DieMsgOnMonster_Back_B				= 0
+DieMsgOnMonster_Back_A				= 200
+DieMsgOnMonster_Text_R				= 255
+DieMsgOnMonster_Text_G				= 255
+DieMsgOnMonster_Text_B				= 255
+DieMsgOnMonster_Text_A				= 255
 
 ;==================================================
 ; Online User System
 ;==================================================
 OnlineGmSwitch 						= 1
 OnlineUserSwitch 					= 1
+
+OnlineUser_Back_R				= 255
+OnlineUser_Back_G				= 180
+OnlineUser_Back_B				= 20
+OnlineUser_Back_A				= 200
+OnlineUser_Text_R				= 0
+OnlineUser_Text_G				= 0
+OnlineUser_Text_B				= 0
+OnlineUser_Text_A				= 255
 
 ;==================================================
 ; Plus Item Level Mix Announce
@@ -107,10 +135,10 @@ CustomStoreOfflineMapZone 			= -1
 ;==================================================
 ; Custom Attack Settings
 ;==================================================
-CustomAttackTime_AL0 				= 0
-CustomAttackTime_AL1 				= 0
-CustomAttackTime_AL2 				= 0
-CustomAttackTime_AL3 				= 0
+CustomAttackTime_AL0 				= 70000
+CustomAttackTime_AL1 				= 70000
+CustomAttackTime_AL2 				= 70000
+CustomAttackTime_AL3 				= 70000
 CustomAttackAutoBuff_AL0 			= 1
 CustomAttackAutoBuff_AL1 			= 1
 CustomAttackAutoBuff_AL2 			= 1
@@ -120,7 +148,7 @@ CustomAttackAutoResume_AL0 			= 1
 CustomAttackAutoResume_AL1 			= 1
 CustomAttackAutoResume_AL2 			= 1
 CustomAttackAutoResume_AL3 			= 1
-DisableAttackWhenSkillPressed 		= 0
+DisableAttackWhenSkillPressed 		= 1
 
 ;==================================================
 ; Custom Attack Offline Settings
@@ -137,7 +165,7 @@ CustomOnlineLotteryNoOff 			= 1
 ; Custom RankUser Settings (CustomRankUser.txt)
 ; Type Reset = 0, Type Master Reset = 1, Type Level = 2
 ;==================================================
-CustomRankUserSwitch 				= 0
+CustomRankUserSwitch 				= 1
 CustomRankUserType 					= 0
 CustomRankUserRewardSwitch 			= 1
 CustomRankUserNoticeToAll 			= 1
@@ -183,13 +211,13 @@ Enable    							= 1
 ; PlayerDie Log Information [V7]
 ;==================================================
 [PlayerLog]
-Enable    							= 1
+Enable    							= 0
 
 ;==================================================
 ; Penalty System [V7]
 ;==================================================
 [PenaltySystem]
-Enable    							= 1
+Enable    							= 0
 Save    							= 1
 PenaltyType    						= 1	// 0 Account 1 Character
 PenaltyMoveTime     				= 1	// Minutes
@@ -206,7 +234,7 @@ DebugLog     						= 1
 ; Rune Effects on Client Side
 ;==================================================
 [UserEffects]
-Enable = 0
+Enable = 1
 Check_GM = 2 			//1: Check CtlCode 32 - 2: Check GM List using GM_Level
 Check_GM_Level = 2
 Check_AccountLevel_1 = 1
@@ -224,7 +252,7 @@ MaxCmd = 65000
 ; Ruudsystem  [V8]
 ;==================================================
 [RuudSystem]
-Enable = 0
+Enable = 1
 ShowContributionMsg   = 1 //Muestra mensaje al obtener Contribution Points - Solo Type 0
 //0: Borra Contribution al terminar el Evento - Entrega Mastery Box
 //1: Entrega los Puntos directamente en Ruud - No entrega Mastery Box
@@ -234,14 +262,14 @@ EventContributionType = 0
 // Warehouse Selector UI
 //-------------------------------------
 [WareHouseSeletor]
-Enable = 0
+Enable = 1
 MaxWarehouse_AL0 = 10
 MaxWarehouse_AL1 = 10
 MaxWarehouse_AL2 = 10
 MaxWarehouse_AL3 = 10
 
 [PetInventory]
-Enable = 0
+Enable = 1
 
 [AutoSystem]
 Enable = 1 //V10
@@ -250,23 +278,23 @@ Enable = 1 //V10
 ; AddStats Panel [Have Encoder Switch!]  [V11]
 ;==================================================
 [AddStatsPanel]
-Enable = 0
-ActivateAutoAddWhenReset = 0
+Enable = 1
+ActivateAutoAddWhenReset = 1
 
 ;==================================================
 ; Flags System [Have Encoder Switch!]  [V11]
 ;==================================================
 [FlagsSystem]
-Enable = 0
+Enable = 1
 
 [TalismanOfLuck]
-MaxTalismanCount = 10
+MaxTalismanCount = 20
 
 ;==================================================
 ; Gremory Case Enable [Have Encoder Switch!]
 ;==================================================
 [GremoryCase]
-Enable = 0
+Enable = 1
 ExpirationDays = 30
 
 [SDShield]
@@ -289,3 +317,36 @@ MinResets = 0
 MinMasterResets = 0
 
 
+[ItemMarket]
+Enable = 1
+SafeZoneCheck = 0
+Enable_OffMarket = 1
+
+SendJewelsToBank = 1
+
+//Enable Currency
+Zen_Enable = 1
+WC_Enable = 1
+WP_Enable = 1
+GP_Enable = 1
+Ruuds_Enable = 1
+JoChaos_Enable = 0
+JoBless_Enable = 0
+JoSoul_Enable = 1
+JoLife_Enable = 1
+JoCreation_Enable = 1
+
+[CharExtraInfo]
+Enabled = 1
+ShowMasterLevel = 0
+ShowResets = 1
+ShowMasterResets = 0
+ShowExperience = 1
+ShowItemDrop = 1
+
+[BuffManager]
+BuffAlwaysOverwrite = 0 //Overwrite Buffs without check if current value is higher
+
+[WebBrowser]
+URL = https://www.muserverpro.com/news-guides/
+ForceOpenWhenChangeURL = 1

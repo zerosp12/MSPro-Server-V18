@@ -58,7 +58,7 @@ DisableSDDamage				= 0
 
 [NPC]
 DisablePetTrainer			= 0
-DisableShadowPhantomQuest	= 0
+DisableShadowPhantomQuest	= 1
 
 [Skills]
 RemoveSiegeAtStart			= 0 ;Remove Siege Skills from Characters
@@ -66,4 +66,25 @@ RemoveSiegeAtStart			= 0 ;Remove Siege Skills from Characters
 [Item]
 Allow_LuckyItemToRepair 	= 0
 Allow_LuckyItemToPKDrop 	= 0
-Allow_LuckyItemToVault 		= 0
+Allow_LuckyItemToVault  	= 0
+
+[Arrows]
+StopConsumption_AL0 = 0
+StopConsumption_AL1 = 0
+StopConsumption_AL2 = 0
+StopConsumption_AL3 = 0
+
+StopConsumption_MinLevel_AL0 = 300
+StopConsumption_MinLevel_AL1 = 300
+StopConsumption_MinLevel_AL2 = 300
+StopConsumption_MinLevel_AL3 = 300
+
+StopConsumption_MinResets_AL0 = 0
+StopConsumption_MinResets_AL1 = 0
+StopConsumption_MinResets_AL2 = 0
+StopConsumption_MinResets_AL3 = 0
+
+StopConsumption_MinMasterResets_AL0 = 0
+StopConsumption_MinMasterResets_AL1 = 0
+StopConsumption_MinMasterResets_AL2 = 0
+StopConsumption_MinMasterResets_AL3 = 0
