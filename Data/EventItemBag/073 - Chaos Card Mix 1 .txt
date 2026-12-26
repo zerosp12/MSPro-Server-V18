@@ -166,4 +166,15 @@ end
     13         12         0           0           0           1           1         1
     13         13         0           0           0           1           1         1
     13         3          0           0           0           0           0         0
+    6          512        0           0           1           1           1         1            //Lapid Shield (GL)
+    7          512        0           0           0           1           1         1            //Robust Helmet (GL)
+    7          513        0           0           0           1           1         1            //Gru Hill Helmet (GL)
+    8          512        0           0           0           1           1         1            //Robust Armor (GL)
+    8          513        0           0           0           1           1         1            //Gru Hill Armor (GL)
+    9          512        0           0           0           1           1         1            //Robust Pants (GL)
+    9          513        0           0           0           1           1         1            //Gru Hill Pants (GL)
+    10         512        0           0           0           1           1         1            //Robust Gloves (GL)
+    10         513        0           0           0           1           1         1            //Gru Hill Gloves (GL)
+    11         512        0           0           0           1           1         1            //Robust Boots (GL)
+    11         513        0           0           0           1           1         1            //Gru Hill Boots (GL)
 end

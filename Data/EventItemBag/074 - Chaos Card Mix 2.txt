@@ -180,4 +180,21 @@ end
     13         4          0           0           0           0           0         0
     13         5          0           0           0           0           0         0
     13         37         0           0           0           0           0         0
+    6          512        5           7           1           1           1         1            //Lapid Shield (GL)
+    6          513        5           7           0           1           1         1            //Pluma Shield (GL)
+    7          512        5           7           0           1           1         1            //Robust Helmet (GL)
+    7          513        5           7           0           1           1         1            //Gru Hill Helmet (GL)
+    7          514        5           7           0           1           1         1            //Princie Helmet (GL)
+    8          512        5           7           0           1           1         1            //Robust Armor (GL)
+    8          513        5           7           0           1           1         1            //Gru Hill Armor (GL)
+    8          514        5           7           0           1           1         1            //Princie Armor (GL)
+    9          512        5           7           0           1           1         1            //Robust Pants (GL)
+    9          513        5           7           0           1           1         1            //Gru Hill Pants (GL)
+    9          514        5           7           0           1           1         1            //Princie Pants (GL)
+    10         512        5           7           0           1           1         1            //Robust Gloves (GL)
+    10         513        5           7           0           1           1         1            //Gru Hill Gloves (GL)
+    10         514        5           7           0           1           1         1            //Princie Gloves (GL)
+    11         512        5           7           0           1           1         1            //Robust Boots (GL)
+    11         513        5           7           0           1           1         1            //Gru Hill Boots (GL)
+    11         514        5           7           0           1           1         1            //Princie Boots (GL)
 end

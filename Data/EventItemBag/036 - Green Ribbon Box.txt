@@ -276,4 +276,24 @@ end
     10         36         3           5           0        1        1         1            //Iris Set
     11         36         3           5           0        1        1         1            //Iris Set
  
+    7          513        4           6           0        1        1         0            //Gru Hill Helmet (GL)
+    7          513        4           6           0        1        1         1            //Gru Hill Helmet (GL)
+    7          514        3           5           0        1        1         0            //Princie Helmet (GL)
+    7          514        3           5           0        1        1         1            //Princie Helmet (GL)
+    8          513        4           6           0        1        1         0            //Gru Hill Armor (GL)
+    8          513        4           6           0        1        1         1            //Gru Hill Armor (GL)
+    8          514        3           5           0        1        1         0            //Princie Armor (GL)
+    8          514        3           5           0        1        1         1            //Princie Armor (GL)
+    9          513        4           6           0        1        1         0            //Gru Hill Pants (GL)
+    9          513        4           6           0        1        1         1            //Gru Hill Pants (GL)
+    9          514        3           5           0        1        1         0            //Princie Pants (GL)
+    9          514        3           5           0        1        1         1            //Princie Pants (GL)
+    10         513        4           6           0        1        1         0            //Gru Hill Gloves (GL)
+    10         513        4           6           0        1        1         1            //Gru Hill Gloves (GL)
+    10         514        3           5           0        1        1         0            //Princie Gloves (GL)
+    10         514        3           5           0        1        1         1            //Princie Gloves (GL)
+    11         513        4           6           0        1        1         0            //Gru Hill Boots (GL)
+    11         513        4           6           0        1        1         1            //Gru Hill Boots (GL)
+    11         514        3           5           0        1        1         0            //Princie Boots (GL)
+    11         514        3           5           0        1        1         1            //Princie Boots (GL)
 end

@@ -118,6 +118,16 @@ end
     6          13         0           0           1           0           1         2
     6          14         0           0           1           0           1         2
     6          16         0           0           1           0           1         2
+    7          514        0           0           0           0           1         1            //Princie Helmet (GL)
+    7          514        0           0           0           0           1         2            //Princie Helmet (GL)
+    8          514        0           0           0           0           1         1            //Princie Armor (GL)
+    8          514        0           0           0           0           1         2            //Princie Armor (GL)
+    9          514        0           0           0           0           1         1            //Princie Pants (GL)
+    9          514        0           0           0           0           1         2            //Princie Pants (GL)
+    10         514        0           0           0           0           1         1            //Princie Gloves (GL)
+    10         514        0           0           0           0           1         2            //Princie Gloves (GL)
+    11         514        0           0           0           0           1         1            //Princie Boots (GL)
+    11         514        0           0           0           0           1         2            //Princie Boots (GL)
 end
 2
 //------------------------------------------------------------------------------------------------------------------------

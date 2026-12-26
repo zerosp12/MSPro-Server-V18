@@ -136,4 +136,14 @@ end
     8          59         4           6           0        1        1         0            //Set Sacred
     9          59         4           6           0        1        1         0            //Set Sacred
     11         59         4           6           0        1        1         0            //Set Sacred
+    7          513        4           6           0        1        1         0            //Gru Hill Helmet (GL)
+    7          514        4           6           0        1        1         0            //Princie Helmet (GL)
+    8          513        4           6           0        1        1         0            //Gru Hill Armor (GL)
+    8          514        4           6           0        1        1         0            //Princie Armor (GL)
+    9          513        4           6           0        1        1         0            //Gru Hill Pants (GL)
+    9          514        4           6           0        1        1         0            //Princie Pants (GL)
+    10         513        4           6           0        1        1         0            //Gru Hill Gloves (GL)
+    10         514        4           6           0        1        1         0            //Princie Gloves (GL)
+    11         513        4           6           0        1        1         0            //Gru Hill Boots (GL)
+    11         514        4           6           0        1        1         0            //Princie Boots (GL)
 end

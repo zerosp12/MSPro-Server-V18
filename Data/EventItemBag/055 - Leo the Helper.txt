@@ -91,4 +91,9 @@ end
     11         10         6           6           1           1           1         0
     11         11         6           6           1           1           1         0
     11         12         6           6           1           1           1         0
+    7          512        6           6           1           1           1         0            //Robust Helmet (GL)
+    8          512        6           6           1           1           1         0            //Robust Armor (GL)
+    9          512        6           6           1           1           1         0            //Robust Pants (GL)
+    10         512        6           6           1           1           1         0            //Robust Gloves (GL)
+    11         512        6           6           1           1           1         0            //Robust Boots (GL)
 end

@@ -162,4 +162,18 @@ end
     13         18         5           6           0           0           0         0
     14         28         5           7           0           0           0         0
     13         51         2           3           0           0           0         0
+    7          513        6           9           0           1           1         0            //Gru Hill Helmet (GL)
+    7          513        0           0           0           1           1         1            //Gru Hill Helmet (GL)
+    7          514        6           9           0           1           1         0            //Princie Helmet (GL)
+    8          513        6           9           0           1           1         0            //Gru Hill Armor (GL)
+    8          513        0           0           0           1           1         1            //Gru Hill Armor (GL)
+    8          514        6           9           0           1           1         0            //Princie Armor (GL)
+    9          513        6           9           0           1           1         0            //Gru Hill Pants (GL)
+    9          513        0           0           0           1           1         1            //Gru Hill Pants (GL)
+    9          514        6           9           0           1           1         0            //Princie Pants (GL)
+    10         513        0           0           0           1           1         1            //Gru Hill Gloves (GL)
+    10         514        6           9           0           1           1         0            //Princie Gloves (GL)
+    11         513        0           0           0           1           1         1            //Gru Hill Boots (GL)
+    11         514        6           9           0           1           1         0            //Princie Boots (GL)
+    11         514        0           0           0           1           1         1            //Princie Boots (GL)
 end

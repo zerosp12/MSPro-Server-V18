@@ -315,4 +315,19 @@ end
     14         19         3           4           0        0        0         0            //
     13         18         4           5           0        0        0         0            //
     14         28         3           5           0        0        0         0            //
+    3          512        6           9           1        1        1         0            //Lapid Lance (GL)
+    3          516        6           9           1        1        1         0            //Prickle Lance (GL)
+    6          512        6           9           1        1        1         0            //Lapid Shield (GL)
+    7          512        6           9           0        1        1         0            //Robust Helmet (GL)
+    7          512        0           0           0        1        1         1            //Robust Helmet (GL)
+    7          513        6           9           0        1        1         0            //Gru Hill Helmet (GL)
+    8          512        6           9           0        1        1         0            //Robust Armor (GL)
+    8          513        6           9           0        1        1         0            //Gru Hill Armor (GL)
+    9          512        6           9           0        1        1         0            //Robust Pants (GL)
+    9          513        6           9           0        1        1         0            //Gru Hill Pants (GL)
+    10         512        0           0           0        1        1         1            //Robust Gloves (GL)
+    10         513        6           9           0        1        1         0            //Gru Hill Gloves (GL)
+    11         512        6           9           0        1        1         0            //Robust Boots (GL)
+    11         512        0           0           0        1        1         1            //Robust Boots (GL)
+    11         513        6           9           0        1        1         0            //Gru Hill Boots (GL)
 end
