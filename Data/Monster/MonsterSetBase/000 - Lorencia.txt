@@ -36,11 +36,13 @@
     0375            00            132          161          03           //Chaos Card Master
     0257            00            132          165          03           //Shadow Phantom Soldier
     0257            00            132          090          03           //Shadow Phantom Soldier
-    0257            00            170          129          01           //Shadow Phantom Soldier
+    0257            00            172          129          01           //Shadow Phantom Soldier
     0547            00            139          138          03           //Market Union Member Julia
     0543            00            137          121          03           //Gens Duprian Steward
     0544            00            137          133          03           //Gens Vanert Steward
     0582            00            130          125          03           //Gillard
+    0578            00            130          129          03           //Weapons Merchant Bolo
+    0238            00            130          127          03           //Chaos Goblin
 end
 
 1
@@ -61,10 +63,124 @@ end
 end
 
 2
-//---------------------
-// INDIVIDUAL MONSTERS
-//---------------------------------------------------------------
-//                [0~30]        [1~255]     [1~255]     [-1/0~8]
-// MonsterIndex   SpawnRadius   LocationX   LocationY   Direction
-//---------------------------------------------------------------
+//--------------------------------------------------------------------
+// Part 2
+// Monster spawn placement - 000 - Lorencia.txt
+//--------------------------------------------------------------------
+//  MonsterIndex    SpawnRadius    LocationX    LocationY    Direction
+//--------------------------------------------------------------------
+    2               03             219          107          -1           // BudgeDragon (Quest Progresiva)
+    2               03             209          86           -1           // BudgeDragon (Quest Progresiva)
+    2               03             217          85           -1           // BudgeDragon (Quest Progresiva)
+    2               03             212          106          -1           // BudgeDragon (Quest Progresiva)
+    2               03             202          100          -1           // BudgeDragon (Quest Progresiva)
+    2               03             224          121          -1           // BudgeDragon (Quest Progresiva)
+    2               03             211          97           -1           // BudgeDragon (Quest Progresiva)
+    2               03             202          108          -1           // BudgeDragon (Quest Progresiva)
+    2               03             216          112          -1           // BudgeDragon (Quest Progresiva)
+    2               03             198          103          -1           // BudgeDragon (Quest Progresiva)
+    2               03             219          94           -1           // BudgeDragon (Quest Progresiva)
+    2               03             174          151          -1           // BudgeDragon (Quest Progresiva)
+    2               03             197          130          -1           // BudgeDragon (Quest Progresiva)
+    2               03             200          115          -1           // BudgeDragon (Quest Progresiva)
+    2               03             209          119          -1           // BudgeDragon (Quest Progresiva)
+    2               03             213          109          -1           // BudgeDragon (Quest Progresiva)
+    2               03             203          111          -1           // BudgeDragon (Quest Progresiva)
+    2               03             213          96           -1           // BudgeDragon (Quest Progresiva)
+    2               03             213          98           -1           // BudgeDragon (Quest Progresiva)
+    2               03             219          105          -1           // BudgeDragon (Quest Progresiva)
+    2               03             198          142          -1           // BudgeDragon (Quest Progresiva)
+    2               03             182          111          -1           // BudgeDragon (Quest Progresiva)
+    2               03             206          102          -1           // BudgeDragon (Quest Progresiva)
+    2               03             233          98           -1           // BudgeDragon (Quest Progresiva)
+    3               03             174          198          -1           // Spider (Quest Progresiva)
+    3               03             193          168          -1           // Spider (Quest Progresiva)
+    3               03             187          92           -1           // Spider (Quest Progresiva)
+    3               03             192          140          -1           // Spider (Quest Progresiva)
+    3               03             191          154          -1           // Spider (Quest Progresiva)
+    3               03             157          166          -1           // Spider (Quest Progresiva)
+    3               03             188          157          -1           // Spider (Quest Progresiva)
+    3               03             207          106          -1           // Spider (Quest Progresiva)
+    3               03             155          173          -1           // Spider (Quest Progresiva)
+    3               03             152          181          -1           // Spider (Quest Progresiva)
+    3               03             180          144          -1           // Spider (Quest Progresiva)
+    3               03             188          165          -1           // Spider (Quest Progresiva)
+    3               03             155          189          -1           // Spider (Quest Progresiva)
+    3               03             189          92           -1           // Spider (Quest Progresiva)
+    3               03             195          110          -1           // Spider (Quest Progresiva)
+    3               03             211          116          -1           // Spider (Quest Progresiva)
+    3               03             199          117          -1           // Spider (Quest Progresiva)
+    3               03             179          104          -1           // Spider (Quest Progresiva)
+    3               03             188          121          -1           // Spider (Quest Progresiva)
+    3               03             140          169          -1           // Spider (Quest Progresiva)
+    3               03             190          102          -1           // Spider (Quest Progresiva)
+    3               03             181          160          -1           // Spider (Quest Progresiva)
+    4               03             55           213          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             37           124          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             29           111          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             67           117          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             125          224          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             75           122          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             70           135          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             135          198          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             35           120          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             124          205          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             57           134          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             59           113          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             54           130          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             43           213          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             146          196          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             144          186          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             71           138          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             67           212          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             61           147          -1           // EliteBullFighter (Quest Progresiva)
+    4               03             39           149          -1           // EliteBullFighter (Quest Progresiva)
+    7               03             56           196          -1           // Giant (Quest Progresiva)
+    7               03             76           194          -1           // Giant (Quest Progresiva)
+    7               03             68           200          -1           // Giant (Quest Progresiva)
+    7               03             37           173          -1           // Giant (Quest Progresiva)
+    7               03             24           194          -1           // Giant (Quest Progresiva)
+    7               03             43           179          -1           // Giant (Quest Progresiva)
+    7               03             42           190          -1           // Giant (Quest Progresiva)
+    7               03             74           196          -1           // Giant (Quest Progresiva)
+    7               03             25           82           -1           // Giant (Quest Progresiva)
+    7               03             24           75           -1           // Giant (Quest Progresiva)
+    7               03             51           200          -1           // Giant (Quest Progresiva)
+    7               03             33           183          -1           // Giant (Quest Progresiva)
+    7               03             59           96           -1           // Giant (Quest Progresiva)
+    7               03             38           192          -1           // Giant (Quest Progresiva)
+    7               03             38           189          -1           // Giant (Quest Progresiva)
+    7               03             41           198          -1           // Giant (Quest Progresiva)
+    7               03             51           75           -1           // Giant (Quest Progresiva)
+    7               03             40           217          -1           // Giant (Quest Progresiva)
+    7               03             42           63           -1           // Giant (Quest Progresiva)
+    7               03             43           93           -1           // Giant (Quest Progresiva)
+    7               03             82           211          -1           // Giant (Quest Progresiva)
+    7               03             67           217          -1           // Giant (Quest Progresiva)
+    14              03             83           72           -1           // Skeleton (Quest Progresiva)
+    14              03             96           82           -1           // Skeleton (Quest Progresiva)
+    14              03             98           93           -1           // Skeleton (Quest Progresiva)
+    14              03             81           51           -1           // Skeleton (Quest Progresiva)
+    14              03             79           70           -1           // Skeleton (Quest Progresiva)
+    14              03             75           54           -1           // Skeleton (Quest Progresiva)
+    14              03             115          83           -1           // Skeleton (Quest Progresiva)
+    14              03             82           54           -1           // Skeleton (Quest Progresiva)
+    14              03             86           73           -1           // Skeleton (Quest Progresiva)
+    14              03             89           56           -1           // Skeleton (Quest Progresiva)
+    14              03             104          93           -1           // Skeleton (Quest Progresiva)
+    14              03             100          51           -1           // Skeleton (Quest Progresiva)
+    14              03             117          67           -1           // Skeleton (Quest Progresiva)
+    14              03             119          66           -1           // Skeleton (Quest Progresiva)
+    14              03             80           56           -1           // Skeleton (Quest Progresiva)
+    14              03             81           47           -1           // Skeleton (Quest Progresiva)
+    14              03             85           63           -1           // Skeleton (Quest Progresiva)
+    14              03             96           48           -1           // Skeleton (Quest Progresiva)
+    14              03             103          49           -1           // Skeleton (Quest Progresiva)
+    14              03             101          45           -1           // Skeleton (Quest Progresiva)
+    14              03             77           70           -1           // Skeleton (Quest Progresiva)
+    14              03             75           71           -1           // Skeleton (Quest Progresiva)
+    14              03             92           46           -1           // Skeleton (Quest Progresiva)
+    14              03             96           79           -1           // Skeleton (Quest Progresiva)
+    14              03             123          82           -1           // Skeleton (Quest Progresiva)
+    14              03             81           59           -1           // Skeleton (Quest Progresiva)
 end

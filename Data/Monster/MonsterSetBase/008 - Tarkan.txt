@@ -18,6 +18,18 @@
 //  MonsterIndex    SpawnRadius    LocationX    LocationY    Direction
 //--------------------------------------------------------------------
     0582            00             195          059          03           //Gillard (Quests)
+    2101            00             188          54           -1           //Mining Area (Small)
+    2101            00             198          64           -1           //Mining Area (Small)
+    2101            00             206          72           -1           //Mining Area (Small)
+    2101            00             206          55           -1           //Mining Area (Small)
+    2101            00             186          60           -1           //Mining Area (Small)
+    2102            00             164          58           -1           //Mining Area (Medium)
+    2102            00             197          57           -1           //Mining Area (Medium)
+    2102            00             192          73           -1           //Mining Area (Medium)
+    2102            00             203          65           -1           //Mining Area (Medium)
+    2103            00             205          59           -1           //Mining Area (Large)
+    2103            00             201          70           -1           //Mining Area (Large)
+    2103            00             199          56           -1           //Mining Area (Large)
 end
 
 1
@@ -72,4 +84,18 @@ end
 //--------------------------------------------------------------------
     059             30             011          241          -1           //Zaikan
     063             30             161          225          -1           //Death Beam Knight
+	57  		  03			26  		77  		-1		// IronWheel (Quest Progresiva)
+	57  		  03			75  		68  		-1		// IronWheel (Quest Progresiva)
+	57  		  03			82  		85  		-1		// IronWheel (Quest Progresiva)
+	57  		  03			110 		85  		-1		// IronWheel (Quest Progresiva)
+	57  		  03			67  		76  		-1		// IronWheel (Quest Progresiva)
+	57  		  03			131 		78  		-1		// IronWheel (Quest Progresiva)
+	57  		  03			71  		87  		-1		// IronWheel (Quest Progresiva)
+	63  		  03			152 		219 		-1		// DeathBeamKnight (Quest Progresiva)
+	63  		  03			160 		213 		-1		// DeathBeamKnight (Quest Progresiva)
+	63  		  03			160 		227 		-1		// DeathBeamKnight (Quest Progresiva)
+	63  		  03			153 		221 		-1		// DeathBeamKnight (Quest Progresiva)
+	63  		  03			155 		214 		-1		// DeathBeamKnight (Quest Progresiva)
+	63  		  03			150 		223 		-1		// DeathBeamKnight (Quest Progresiva)
+	63  		  03			164 		224 		-1		// DeathBeamKnight (Quest Progresiva)
 end

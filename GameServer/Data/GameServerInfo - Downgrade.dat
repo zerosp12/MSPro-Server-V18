@@ -39,6 +39,7 @@ DisableMagicGladiator		= 0
 DisableSummoner				= 0
 DisableDarkLord				= 0
 DisableRageFighter			= 0
+DisableGrowLancer = 0
 
 [Events]
 DisableDoubleGoer			= 0

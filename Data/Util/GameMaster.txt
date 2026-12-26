@@ -12,8 +12,15 @@
 //   Character: The character that has the powers; the GameServer needs the account, the character and the level to match.
 //   Level: 0 to 10, compared with the level each command asks for in Command.txt.
 //----------------------------------------------------------
-//  [Text]     [Text]           [0~10]
-//  Account    NameCharacter    Level
+//  [Text]          [Text]           [0~10]
+//  Account         NameCharacter    Level
 //----------------------------------------------------------
-    "zero"     "Zero"           2
+    "MSProDW"        "MSProDW"        2
+    "MSProDK"        "MSProDK"        2
+    "MSProFE"        "MSProFE"        2
+    "MSProMG"        "MSProMG"        2
+    "MSProDL"        "MSProDL"        2
+    "MSProSU"        "MSProSU"        2
+    "MSProRF"        "MSProRF"        2
+    "MSProGL"        "MSProGL"        2
 end

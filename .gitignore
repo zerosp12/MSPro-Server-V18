@@ -21,3 +21,4 @@ _Backups/
 LOG_*/**
 !**/.gitkeep
 DiscordSettings.txt
+Data/Hack/Msp2Tickets/

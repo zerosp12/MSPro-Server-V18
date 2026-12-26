@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -158,6 +159,6 @@ end
     6          14         0           0           0        1        1         2            // Legendary Shield
     6          11         0           0           0        1        1         2            // Serpent Shield
     6          12         0           0           0        1        1         2            // Bronze Shield
-    3          15         0           0           1        1        1         2            //Pluma Lance (GL)
-    3          16         0           0           1        1        1         2            //Vis Lance (GL)
+    3          514        0           0           1        1        1         2            //Pluma Lance (GL)
+    3          515        0           0           1        1        1         2            //Vis Lance (GL)
 end

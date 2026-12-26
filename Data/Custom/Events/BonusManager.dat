@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -72,8 +73,8 @@ end
 //   Monster level, at least: Only for monsters of at least this level. * for any.
 //   Monster level, at most: Only for monsters of at most this level. * for any.
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-//  [0~29]        [0~8]         [0~1000000]       [0~1000000]       [0~1000000]       [0~1000000]       [*/0~8191]    [*/0~15]     [*/0~114]    [Number]        [*/0~150]          [*/0~150]
+//  [0~29]        [0~8]         [0~1000000]       [0~1000000]       [0~1000000]       [0~1000000]       [*/Section] [*/Index]    [*/0~15]     [*/0~114]    [Number]        [*/0~150]          [*/0~150]
 //  EventIndex    BonusIndex    BonusValue_AL0    BonusValue_AL1    BonusValue_AL2    BonusValue_AL3    ItemIndex     ItemLevel    MapNumber    MonsterClass    MonsterLevelMin    MonsterLevelMax
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0             0             50                50                50                50                *             *            *            *               *                  *                  // + 50% exp extra (Happy Hour)
+  0  0  50  50  50  50  *  *  *  *  *  *  *  // + 50% exp extra (Happy Hour)
 end

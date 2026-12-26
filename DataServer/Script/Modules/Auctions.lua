@@ -4,6 +4,7 @@ local CHANNEL = "auctions"
 local Config = require("Modules.AuctionsConfig")
 local ZERO = {0,0,0,0,0,0,0,0,0,0}
 local MAX_PRICE = 2000000000
+local MAX_ITEM_TYPE = 1024 -- Keep in sync with GameServer ItemManager.h
 local function must(value, err)
     if value == nil then error(err or "sql", 0) end
     return value
@@ -78,6 +79,21 @@ Platform.Install("auctions",function()
         CREATE INDEX IX_MSPro_Auctions_Ends ON MSPro_Auctions(State,Ends,ID)]])
     exec([[IF NOT EXISTS (SELECT 1 FROM sys.indexes WHERE name='IX_MSPro_AuctionDelivery_Owner')
         CREATE INDEX IX_MSPro_AuctionDelivery_Owner ON MSPro_AuctionDeliveries(Account,Name,Claimed,ID)]])
+    -- Info keeps a copy of the item: follow Migrate_Items1024.sql. Idempotent.
+    for _,t in ipairs({"MSPro_Auctions","MSPro_AuctionDeliveries"}) do
+        for _,r in ipairs(query("SELECT ID,Item,Info FROM "..t.." WHERE Item IS NOT NULL AND Info IS NOT NULL")) do
+            local item=Unpack(r.Info)
+            if type(item)=="table" and #r.Item==16 then
+                local b0,b7,b9=r.Item:byte(1),r.Item:byte(8),r.Item:byte(10)
+                local index=b0+(b7>=128 and 256 or 0)+(b9%2)*512+math.floor(b9/16)*1024 -- Lua 5.2: no bit operators
+                if item.index~=index or (item.raw~=nil and item.raw~=r.Item) then
+                    item.index=index
+                    if item.raw~=nil then item.raw=r.Item end
+                    exec("UPDATE "..t.." SET Info=? WHERE ID=?",packed(item),r.ID)
+                end
+            end
+        end
+    end
 end)
 
 local function operationResult(msg)
@@ -326,11 +342,11 @@ function handlers.sync(msg)
     name=name:gsub("%[","[[]"):gsub("%%","[%%]"):gsub("_","[_]")
     local pattern="%"..name.."%"
     if view=="mine" then
-        rows=query("SELECT a.*,COUNT(*) OVER() AS TotalRows FROM MSPro_Auctions a WHERE a.OwnerAccount=? AND a.OwnerName=? AND a.Released=0 AND (?=-1 OR a.ItemIndex/512=?) AND a.ItemName LIKE ? AND NOT EXISTS(SELECT 1 FROM MSPro_Auctions newer WHERE newer.Serial=a.Serial AND newer.ID>a.ID AND newer.OwnerAccount=a.OwnerAccount AND newer.OwnerName=a.OwnerName) ORDER BY a.ID DESC OFFSET ? ROWS FETCH NEXT 7 ROWS ONLY",msg.account,msg.name,section,section,pattern,page*6)
+        rows=query("SELECT a.*,COUNT(*) OVER() AS TotalRows FROM MSPro_Auctions a WHERE a.OwnerAccount=? AND a.OwnerName=? AND a.Released=0 AND (?=-1 OR a.ItemIndex/"..MAX_ITEM_TYPE.."=?) AND a.ItemName LIKE ? AND NOT EXISTS(SELECT 1 FROM MSPro_Auctions newer WHERE newer.Serial=a.Serial AND newer.ID>a.ID AND newer.OwnerAccount=a.OwnerAccount AND newer.OwnerName=a.OwnerName) ORDER BY a.ID DESC OFFSET ? ROWS FETCH NEXT 7 ROWS ONLY",msg.account,msg.name,section,section,pattern,page*6)
     elseif view=="bids" then
-        rows=query("SELECT a.*,COUNT(*) OVER() AS TotalRows FROM MSPro_Auctions a WHERE EXISTS(SELECT 1 FROM MSPro_AuctionBids b WHERE b.AuctionID=a.ID AND b.Account=? AND b.Name=?) AND (?=-1 OR a.ItemIndex/512=?) AND a.ItemName LIKE ? ORDER BY a.ID DESC OFFSET ? ROWS FETCH NEXT 7 ROWS ONLY",msg.account,msg.name,section,section,pattern,page*6)
+        rows=query("SELECT a.*,COUNT(*) OVER() AS TotalRows FROM MSPro_Auctions a WHERE EXISTS(SELECT 1 FROM MSPro_AuctionBids b WHERE b.AuctionID=a.ID AND b.Account=? AND b.Name=?) AND (?=-1 OR a.ItemIndex/"..MAX_ITEM_TYPE.."=?) AND a.ItemName LIKE ? ORDER BY a.ID DESC OFFSET ? ROWS FETCH NEXT 7 ROWS ONLY",msg.account,msg.name,section,section,pattern,page*6)
     else
-        rows=query("SELECT *,COUNT(*) OVER() AS TotalRows FROM MSPro_Auctions WHERE State='active' AND Ends>? AND (?=-1 OR ItemIndex/512=?) AND ItemName LIKE ? ORDER BY ID DESC OFFSET ? ROWS FETCH NEXT 7 ROWS ONLY",os.time(),section,section,pattern,page*6)
+        rows=query("SELECT *,COUNT(*) OVER() AS TotalRows FROM MSPro_Auctions WHERE State='active' AND Ends>? AND (?=-1 OR ItemIndex/"..MAX_ITEM_TYPE.."=?) AND ItemName LIKE ? ORDER BY ID DESC OFFSET ? ROWS FETCH NEXT 7 ROWS ONLY",os.time(),section,section,pattern,page*6)
     end
     local matches={}
     local ids={};for _,a in ipairs(rows) do ids[#ids+1]=a.ID end

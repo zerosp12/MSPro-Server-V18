@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -147,12 +148,12 @@ end
 //  Section    Type       MinLevel    MaxLevel    Skill    Luck     Option    Excellent
 //-------------------------------------------------------------------------------------
     12         15         0           0           0        0        0         0            //Jewel Of Chaos
-    3          13         3           3           0        0        0         0            //Lapid Lance (GL)
-    3          17         3           3           0        0        0         0            //Prickle Lance (GL)
-    6          29         3           3           0        0        0         0            //Lapid Shield (GL)
-    7          91         3           3           0        0        0         0            //Robust set (GL)
-    8          91         3           3           0        0        0         0            //Robust set (GL)
-    9          91         3           3           0        0        0         0            //Robust set (GL)
-    10         91         3           3           0        0        0         0            //Robust set (GL)
-    11         91         3           3           0        0        0         0            //Robust set (GL)
+    3          512        3           3           0        0        0         0            //Lapid Lance (GL)
+    3          516        3           3           0        0        0         0            //Prickle Lance (GL)
+    6          512        3           3           0        0        0         0            //Lapid Shield (GL)
+    7          512        3           3           0        0        0         0            //Robust set (GL)
+    8          512        3           3           0        0        0         0            //Robust set (GL)
+    9          512        3           3           0        0        0         0            //Robust set (GL)
+    10         512        3           3           0        0        0         0            //Robust set (GL)
+    11         512        3           3           0        0        0         0            //Robust set (GL)
 end

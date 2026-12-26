@@ -43,6 +43,7 @@
     22         259         *           *             *             0              //Priestess Reira
     23         577         *           *             *             0              //Leina
     24         578         *           *             *             0              //Bolo
+   25      578		     *	        *	*	0	   //Bolo 2
 //----------------------------------------------------------------------------
 // Shop Manager
 // Which NPC opens which shop and where it stands. A row with the place filled in wins at that place; a row with the place left as * opens its shop for that NPC wherever it stands (if several rows have the same NPC, the lowest shop number is used). Shops 500 to 999 are special shops by VIP level.

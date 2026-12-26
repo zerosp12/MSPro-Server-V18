@@ -6,7 +6,6 @@
 //-----------------------------------------------------------------------------------------------------------------
 
 0
-//-----------------------------------------------------------------------------------
 //----------------------------------------------------------------------------------------
 // PK Penalty Settings
 // Whether the PK penalty is on and the minutes a penalized player cannot move, trade or shop.
@@ -50,13 +49,20 @@ end
 end
 
 3
-//-----------------------------------------------------------------------------------
+//----------------------------------------------------------------------------
 // Cost For Kill Players
-//-----------------------------------------------------------------------------------
-// [0~999]  	[   	  0~999999 		   ]    		[0~2000000000]
-// Index		WC		WP		GP		Ruud			Zen
-//-----------------------------------------------------------------------------------
-//	0			20		20		1		100				2000
+// What a player who becomes a PK in the area pays. It is taken from what the player has (never below 0).
+//   Penalty: Number of the area this cost belongs to.
+//   WCoin C: WCoin C taken. 0 takes none.
+//   WCoin P: WCoin P taken. 0 takes none.
+//   Goblin Points: Goblin Points taken. 0 takes none.
+//   Ruud: Ruud taken. 0 takes none.
+//   Zen: Zen taken. * takes none.
+//----------------------------------------------------------------------------
+//  [0~999]    [Number]    [Number]    [Number]    [Number]    [-1~2000000000]
+//  Index      WC          WP          GP          Ruud        Zen
+//----------------------------------------------------------------------------
+    0          0           0           0           0           1000
 end
 
 4

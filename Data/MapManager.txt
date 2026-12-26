@@ -58,6 +58,7 @@ Name = "Dungeon"
 DeathGate = 17
 CustomAttack = 0
 CustomPick = 0
+ExeDropRate = 100000
 
 [2]
 Name = "Devias"

@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -34,8 +35,8 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         2           0           10000       0         0          0          0          0            *               *               *               0               0               1        1        1        0        0        1        0        0
-    0         2           0           10000       0         0          0          0          0            *               *               *               0               3               1        1        1        0        0        1        0        0
+  0  2  -1  0    10000   0  0  0  0  0  *   *    *    0  0  1  1  1  0  0  1  0  0
+  0  2  -1  0    10000   0  0  0  0  0  *   *    *    0  3  1  1  1  0  0  1  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -65,7 +66,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         1           7191        1           0         0          0          0          0            45              60              450             0               1               1        1        1        0        0        1        0        0
+  0  1  14  23   1       0  0  0  0  0  45  60   450  0  1  1  1  1  0  0  1  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -95,8 +96,8 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         2           0           20000       0         0          0          0          0            *               *               *               1               0               1        1        1        0        0        1        0        0
-    0         2           0           20000       0         0          0          0          0            *               *               *               1               3               1        1        1        0        0        1        0        0
+  0  2  -1  0    20000   0  0  0  0  0  *   *    *    1  0  1  1  1  0  0  1  0  0
+  0  2  -1  0    20000   0  0  0  0  0  *   *    *    1  3  1  1  1  0  0  1  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -126,7 +127,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         1           7192        1           0         0          0          0          0            62              76              350             1               1               0        1        0        0        0        0        0        0
+  0  1  14  24   1       0  0  0  0  0  62  76   350  1  1  0  1  0  0  0  0  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -156,7 +157,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         1           7193        1           0         0          0          0          0            62              76              350             1               1               0        0        1        0        0        0        0        0
+  0  1  14  25   1       0  0  0  0  0  62  76   350  1  1  0  0  1  0  0  0  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -186,7 +187,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         1           7194        1           0         0          0          0          0            62              76              350             1               1               1        0        0        0        0        0        0        0
+  0  1  14  26   1       0  0  0  0  0  62  76   350  1  1  1  0  0  0  0  0  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -216,7 +217,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         1           7236        1           0         0          0          0          0            62              76              350             1               1               0        0        0        0        0        1        0        0
+  0  1  14  68   1       0  0  0  0  0  62  76   350  1  1  0  0  0  0  0  1  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -246,8 +247,8 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         2           0           30000       0         0          0          0          0            *               *               *               2               0               2        2        2        0        0        2        0        0
-    0         2           0           30000       0         0          0          0          0            *               *               *               2               3               2        2        2        0        0        2        0        0
+  0  2  -1  0    30000   0  0  0  0  0  *   *    *    2  0  2  2  2  0  0  2  0  0
+  0  2  -1  0    30000   0  0  0  0  0  *   *    *    2  3  2  2  2  0  0  2  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -277,7 +278,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         1           7191        1           1         0          0          0          0            72              108             300             2               1               2        2        2        0        0        2        0        0
+  0  1  14  23   1       1  0  0  0  0  72  108  300  2  1  2  2  2  0  0  2  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -307,8 +308,8 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         2           0           20000       0         0          0          0          0            *               *               *               3               0               2        2        2        0        0        2        0        0
-    0         2           0           20000       0         0          0          0          0            *               *               *               3               3               2        2        2        0        0        2        0        0
+  0  2  -1  0    20000   0  0  0  0  0  *   *    *    3  0  2  2  2  0  0  2  0  0
+  0  2  -1  0    20000   0  0  0  0  0  *   *    *    3  3  2  2  2  0  0  2  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -338,7 +339,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         1           7192        1           1         0          0          0          0            72              108             300             3               1               2        2        2        0        0        2        0        0
+  0  1  14  24   1       1  0  0  0  0  72  108  300  3  1  2  2  2  0  0  2  0  0
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -368,8 +369,8 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         2           0           50000       0         0          0          0          0            *               *               *               4               0               2        2        2        1        1        2        1        1
-    0         2           0           50000       0         0          0          0          0            *               *               *               4               3               2        2        2        1        1        2        1        1
+  0  2  -1  0    50000   0  0  0  0  0  *   *    *    4  0  2  2  2  1  1  2  1  1
+  0  2  -1  0    50000   0  0  0  0  0  *   *    *    4  3  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -399,7 +400,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         1           7233        1           0         0          0          0          0            *               63              300             4               1               2        2        2        1        1        2        1        1
+  0  1  14  65   1       0  0  0  0  0  *   63   300  4  1  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -429,7 +430,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    1         1           7234        1           0         0          0          0          0            *               309             300             4               1               2        2        2        1        1        2        1        1
+  1  1  14  66   1       0  0  0  0  0  *   309  300  4  1  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -459,7 +460,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    2         1           7235        1           0         0          0          0          0            *               77              300             4               1               2        2        2        1        1        2        1        1
+  2  1  14  67   1       0  0  0  0  0  *   77   300  4  1  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -489,8 +490,8 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         2           0           70000       0         0          0          0          0            *               *               *               5               0               2        2        2        1        1        2        1        1
-    0         2           0           70000       0         0          0          0          0            *               *               *               5               3               2        2        2        1        1        2        1        1
+  0  2  -1  0    70000   0  0  0  0  0  *   *    *    5  0  2  2  2  1  1  2  1  1
+  0  2  -1  0    70000   0  0  0  0  0  *   *    *    5  3  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -520,7 +521,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         4           409         20          0         0          0          0          0            *               *               *               5               1               2        2        2        1        1        2        1        1
+  0  4  -1  409  20      0  0  0  0  0  *   *    *    5  1  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -550,7 +551,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    1         4           410         20          0         0          0          0          0            *               *               *               5               1               2        2        2        1        1        2        1        1
+  1  4  -1  410  20      0  0  0  0  0  *   *    *    5  1  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -580,7 +581,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    2         4           411         20          0         0          0          0          0            *               *               *               5               1               2        2        2        1        1        2        1        1
+  2  4  -1  411  20      0  0  0  0  0  *   *    *    5  1  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -610,8 +611,8 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         2           0           100000      0         0          0          0          0            *               *               *               6               0               2        2        2        1        1        2        1        1
-    0         2           0           100000      0         0          0          0          0            *               *               *               6               3               2        2        2        1        1        2        1        1
+  0  2  -1  0    100000  0  0  0  0  0  *   *    *    6  0  2  2  2  1  1  2  1  1
+  0  2  -1  0    100000  0  0  0  0  0  *   *    *    6  3  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -641,7 +642,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         4           412         1           0         0          0          0          0            *               *               *               6               1               2        2        2        1        1        2        1        1
+  0  4  -1  412  1       0  0  0  0  0  *   *    *    6  1  2  2  2  1  1  2  1  1
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Quest Objectives
 // What has to be done or brought to finish each step of a quest. A step is finished when every row of it that fits the player's class and state is met. The GameServer reads 100 rows at most.
@@ -671,7 +672,7 @@
 //  [0~4]     [Number]    [Number]    [Number]    [0~15]    [0~1]      [0~1]      [0~7]      [0~63]       [Number]        [Number]        [*/-1~10000]    [0~199]         [0~3]           [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]    [0~3]
 //  Number    Type        Index       Quantity    Level     Option1    Option2    Option3    NewOption    DropMinLevel    DropMaxLevel    ItemDropRate    RequireIndex    RequireState    DW       DK       FE       MG       DL       SU       RF       GL
 //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    0         2           0           20000       0         0          0          0          0            *               *               *               7               0               0        0        0        1        1        0        1        1
-    0         2           0           20000       0         0          0          0          0            *               *               *               7               3               0        0        0        1        1        0        1        1
-    0         1           7192        1           1         0          0          0          0            72              108             300             7               1               0        0        0        1        1        0        1        1
+  0  2  -1  0    20000   0  0  0  0  0  *   *    *    7  0  0  0  0  1  1  0  1  1
+  0  2  -1  0    20000   0  0  0  0  0  *   *    *    7  3  0  0  0  1  1  0  1  1
+  0  1  14  24   1       1  0  0  0  0  72  108  300  7  1  0  0  0  1  1  0  1  1
 end

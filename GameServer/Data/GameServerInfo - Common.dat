@@ -40,7 +40,7 @@ ServerLockMax               = 3
 ServerPort 					= 55903
 ServerVersion 				= 1.04.05
 ServerSerial 				= TbYehR2hFUPBKgX2
-ServerMaxUserNumber 		= 1000
+ServerMaxUserNumber 		= 600
 MaxItemOption 				= 7
 MaxIpConnection 			= 99999
 PersonalCodeCheck 			= 0
@@ -223,8 +223,8 @@ ElfBufferDurationTime_AL3   = 1800
 CharacterMaxLevel			= 400
 EnableFormulaLvl1000		= 0
 
-AddExperienceRate_AL0 		= 500
-AddExperienceRate_AL1 		= 500
+AddExperienceRate_AL0 		= 5500
+AddExperienceRate_AL1 		= 5500
 AddExperienceRate_AL2 		= 500
 AddExperienceRate_AL3 		= 500
 
@@ -278,14 +278,15 @@ MG_EnableCreate 			= 0
 DL_EnableCreate 			= 0
 SU_EnableCreate 			= 0
 RF_EnableCreate  			= 0
-AllowLevelUp 				= 100
+GL_EnableCreate  			= 0
+AllowLevelUp 				= 1
 AllowLevelUpEvent 			= 1
-AllowLevelUpQuest 			= 100
+AllowLevelUpQuest 			= 1
 
-MaxStatPoint_AL0 		= 32767
-MaxStatPoint_AL1 		= 32767
-MaxStatPoint_AL2 		= 32767
-MaxStatPoint_AL3 		= 32767
+MaxStatPoint_AL0 		= 65000
+MaxStatPoint_AL1 		= 65000
+MaxStatPoint_AL2 		= 65000
+MaxStatPoint_AL3 		= 65000
 
 MarlonQuestLevelUpPoint			= 1
 MarlonQuestLevelUpPoint_Special = 0 ;Agregado V14
@@ -296,6 +297,7 @@ MGLevelUpPoint 				= 7
 DLLevelUpPoint 				= 7
 SULevelUpPoint 				= 5
 RFLevelUpPoint 				= 7
+GLLevelUpPoint 				= 7
 
 MGCreateLevel_AL0 			= 220
 MGCreateLevel_AL1 			= 220
@@ -346,16 +348,28 @@ RFCreateLevel_AL0 			= 150
 RFCreateLevel_AL1 			= 150
 RFCreateLevel_AL2 			= 150
 RFCreateLevel_AL3 			= 150
+GLCreateLevel_AL0 			= 220
+GLCreateLevel_AL1 			= 220
+GLCreateLevel_AL2 			= 220
+GLCreateLevel_AL3 			= 220
 
 RFCreateReset_AL0 			= 0
 RFCreateReset_AL1 			= 0
 RFCreateReset_AL2 			= 0
 RFCreateReset_AL3 			= 0
+GLCreateReset_AL0 			= 0
+GLCreateReset_AL1 			= 0
+GLCreateReset_AL2 			= 0
+GLCreateReset_AL3 			= 0
 
 RFCreateMasterReset_AL0 	= 0
 RFCreateMasterReset_AL1 	= 0
 RFCreateMasterReset_AL2 	= 0
 RFCreateMasterReset_AL3 	= 0
+GLCreateMasterReset_AL0 	= 0
+GLCreateMasterReset_AL1 	= 0
+GLCreateMasterReset_AL2 	= 0
+GLCreateMasterReset_AL3 	= 0
 
 CharacterDelete_MaxLevel_AL0 = 300
 CharacterDelete_MaxLevel_AL1 = 300
@@ -638,12 +652,12 @@ MasterReset_HpBonus_MAX 	= 10000
 ;==================================================
 ; Disable Skill Effects
 ;==================================================
-DisableLightningEffect  	= 0
-DisableCycloneEffect  		= 0
-DisableTwistEffect  		= 0
-DisableLungEffect  			= 0
-DisableFallingEffect  		= 0
-DisableUpperCutEffect  		= 0
+DisableLightningEffect  	= 1
+DisableCycloneEffect  		= 1
+DisableTwistEffect  		= 1
+DisableLungEffect  			= 1
+DisableFallingEffect  		= 1
+DisableUpperCutEffect  		= 1
 							  
 ;==================================================
 ; Pk Item Drop
@@ -705,8 +719,8 @@ SpeedHackTimeTolerance 		= 0		; Time Delay on ms
 EnableLatencyHackCheck 		= 0
 LatencyHackTimeTolerance	= 0		; Time Delay on ms
 
-EnableAutoPotionHackCheck 	= 0	
-AutoPotionHackTimeTolerance = 1000	; Time Delay on ms
+EnableAutoPotionHackCheck 	= 1	
+AutoPotionHackTimeTolerance = 500	; Time Delay on ms
 
 CheckAutoComboHack			= 0
 AutoComboHackTimeTolerance 	= 434	; Time Delay on ms
@@ -740,6 +754,7 @@ MGStartGate = 17
 DLStartGate = 17
 SUStartGate = 17
 RFStartGate = 17
+GLStartGate = 17
 
 
 ;==================================================

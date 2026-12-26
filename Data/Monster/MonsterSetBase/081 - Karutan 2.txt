@@ -52,4 +52,19 @@ end
 //                [0~30]        [1~255]     [1~255]     [-1/0~8]
 // MonsterIndex   SpawnRadius   LocationX   LocationY   Direction
 //---------------------------------------------------------------
+	572 		  03			204 		135 		-1		// Gollock (Quest Progresiva)
+	572 		  03			62  		139 		-1		// Gollock (Quest Progresiva)
+	572 		  03			210 		170 		-1		// Gollock (Quest Progresiva)
+	572 		  03			213 		128 		-1		// Gollock (Quest Progresiva)
+	572 		  03			69  		146 		-1		// Gollock (Quest Progresiva)
+	572 		  03			52  		128 		-1		// Gollock (Quest Progresiva)
+	572 		  03			133 		114 		-1		// Gollock (Quest Progresiva)
+	572 		  03			66  		179 		-1		// Gollock (Quest Progresiva)
+	572 		  03			68  		167 		-1		// Gollock (Quest Progresiva)
+	572 		  03			146 		134 		-1		// Gollock (Quest Progresiva)
+	572 		  03			66  		173 		-1		// Gollock (Quest Progresiva)
+	572 		  03			69  		134 		-1		// Gollock (Quest Progresiva)
+	572 		  03			73  		174 		-1		// Gollock (Quest Progresiva)
+	572 		  03			60  		173 		-1		// Gollock (Quest Progresiva)
+	572 		  03			128 		141 		-1		// Gollock (Quest Progresiva)
 end

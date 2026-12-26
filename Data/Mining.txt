@@ -1,0 +1,41 @@
+//-----------------------------------------------------------------------------------------------------------------
+//->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
+//->>  Web: www.muserverpro.com
+//->>  FB: @mspromu
+//->>  2020 - 2026 MuServerPro Team
+//-----------------------------------------------------------------------------------------------------------------
+
+//--------------------------------------------------------------------------------------------------------------------------------------
+// Pandora Mining
+// Rewards of the mining veins. The last Stage of each Index is the final one.
+//   Index: Vein monster (2101 Small | 2102 Medium | 2103 Large).
+//   Stage: Mining stage, from 1. Up to 5.
+//   Durability: Pandora Pick durability spent per attempt.
+//   ItemRate: Success chance of the stage, over 10000.
+//   ItemType / ItemIndex: Jewel given. It must have a bundle (14 13 = Jewel of Bless).
+//   ItemCount: Jewels the player collects when stopping at this stage.
+//   BonusRate: Bonus chance when collecting, over 10000. 0 = no bonus.
+//   BonusType / BonusIndex: Bonus jewel. It must have a bundle.
+//   BonusCount: Bonus jewels.
+// A claim (ItemCount + BonusCount) must fit in 40 inventory slots.
+//--------------------------------------------------------------------------------------------------------------------------------------
+//  Index    Stage    Durability    ItemRate    ItemType    ItemIndex    ItemCount    BonusRate    BonusType    BonusIndex    BonusCount
+//--------------------------------------------------------------------------------------------------------------------------------------
+// Small vein
+    2101     1        2             7000        14          13           1            0            14           13            0
+    2101     2        2             7000        14          13           3            0            14           13            0
+    2101     3        2             7000        14          13           7            1            14           13            100
+
+// Medium vein
+    2102     1        4             7000        14          13           2            0            14           13            0
+    2102     2        4             7000        14          13           6            0            14           13            0
+    2102     3        4             7000        14          13           15           0            14           13            0
+    2102     4        4             7000        14          13           34           1            14           13            400
+
+// Large vein
+    2103     1        8             7000        14          13           4            0            14           13            0
+    2103     2        8             7000        14          13           12           0            14           13            0
+    2103     3        8             7000        14          13           29           0            14           13            0
+    2103     4        8             7000        14          13           65           0            14           13            0
+    2103     5        8             7000        14          13           125          1            14           13            900
+end

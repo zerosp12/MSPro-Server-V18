@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -50,20 +51,20 @@ end
 //  [Number]    [0~15]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]
 //  Index       Level     Grade       Option0     Option1     Option2     Option3     Option4     Option5     Option6     Duration
 //--------------------------------------------------------------------------------------------------------------------------------
-    5123        0         0           61          11          61          61          0           *           *           *           //Legendary Gloves
-    5667        0         0           61          11          61          61          0           *           *           *           //Eclipse Boots
-    520         0         0           61          61          61          61          0           *           *           *           //Crescent Axe
-    4677        0         0           61          11          61          61          0           *           *           *           //Lucky Legendary Pants
-    3619        0         0           61          11          61          61          0           *           *           *           //Eclipse Helm
-    3653        0         0           61          11          61          61          0           *           *           *           //Lucky Legendary Helm
-    3087        0         0           61          11          61          61          0           *           *           *           //Grand Soul Shield
-    4611        0         0           61          11          61          61          0           *           *           *           //Legendary Pants
-    5155        0         0           61          11          61          61          0           *           *           *           //Eclipse Gloves
-    5701        0         0           61          11          61          61          0           *           *           *           //Lucky Legendary Boots
-    5138        0         0           61          11          61          61          0           *           *           *           //Grand Soul Gloves
-    5650        0         0           61          11          61          61          0           *           *           *           //Grand Soul Boots
-    4165        0         0           61          11          61          61          0           *           *           *           //Lucky Legendary Armor
-    5189        0         0           61          11          61          61          0           *           *           *           //Lucky Legendary Gloves
+  10  3   0  0  61  11  61  61  0  *  *  *  //Legendary Gloves
+  11  35  0  0  61  11  61  61  0  *  *  *  //Eclipse Boots
+  1   8   0  0  61  61  61  61  0  *  *  *  //Crescent Axe
+  9   69  0  0  61  11  61  61  0  *  *  *  //Lucky Legendary Pants
+  7   35  0  0  61  11  61  61  0  *  *  *  //Eclipse Helm
+  7   69  0  0  61  11  61  61  0  *  *  *  //Lucky Legendary Helm
+  6   15  0  0  61  11  61  61  0  *  *  *  //Grand Soul Shield
+  9   3   0  0  61  11  61  61  0  *  *  *  //Legendary Pants
+  10  35  0  0  61  11  61  61  0  *  *  *  //Eclipse Gloves
+  11  69  0  0  61  11  61  61  0  *  *  *  //Lucky Legendary Boots
+  10  18  0  0  61  11  61  61  0  *  *  *  //Grand Soul Gloves
+  11  18  0  0  61  11  61  61  0  *  *  *  //Grand Soul Boots
+  8   69  0  0  61  11  61  61  0  *  *  *  //Lucky Legendary Armor
+  10  69  0  0  61  11  61  61  0  *  *  *  //Lucky Legendary Gloves
 end
 
 6
@@ -74,20 +75,20 @@ end
 //  [Number]    [0~15]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]
 //  Index       Level     Grade       Option0     Option1     Option2     Option3     Option4     Option5     Option6     Duration
 //--------------------------------------------------------------------------------------------------------------------------------
-    15          0         0           61          61          61          61          0           *           *           *           //Giant Sword
-    4130        0         0           61          11          61          61          0           *           *           *           //Ashcrow Armor
-    5666        0         0           61          11          61          61          0           *           *           *           //Ashcrow Boots
-    3084        0         0           61          11          61          61          0           *           *           *           //Bronze Shield
-    1029        0         0           61          61          61          61          0           *           *           *           //Crystal Sword
-    1545        0         0           61          61          61          61          0           *           *           *           //Bill of Balrog
-    3618        0         0           61          11          61          61          0           *           *           *           //Ashcrow Helm
-    1028        0         0           61          61          61          61          0           *           *           *           //Crystal Morning Star
-    4624        0         0           61          11          61          61          0           *           *           *           //Black Dragon Pants
-    4617        0         0           61          11          61          61          0           *           *           *           //Plate Pants
-    3080        0         0           61          11          61          61          0           *           *           *           //Tower Shield
-    4675        0         0           61          11          61          61          0           *           *           *           //Lucky Dragon Pants
-    4163        0         0           61          11          61          61          0           *           *           *           //Lucky Dragon Armor
-    1540        0         0           61          61          61          61          0           *           *           *           //Serpent Spear
+  0   15  0  0  61  61  61  61  0  *  *  *  //Giant Sword
+  8   34  0  0  61  11  61  61  0  *  *  *  //Ashcrow Armor
+  11  34  0  0  61  11  61  61  0  *  *  *  //Ashcrow Boots
+  6   12  0  0  61  11  61  61  0  *  *  *  //Bronze Shield
+  2   5   0  0  61  61  61  61  0  *  *  *  //Crystal Sword
+  3   9   0  0  61  61  61  61  0  *  *  *  //Bill of Balrog
+  7   34  0  0  61  11  61  61  0  *  *  *  //Ashcrow Helm
+  2   4   0  0  61  61  61  61  0  *  *  *  //Crystal Morning Star
+  9   16  0  0  61  11  61  61  0  *  *  *  //Black Dragon Pants
+  9   9   0  0  61  11  61  61  0  *  *  *  //Plate Pants
+  6   8   0  0  61  11  61  61  0  *  *  *  //Tower Shield
+  9   67  0  0  61  11  61  61  0  *  *  *  //Lucky Dragon Pants
+  8   67  0  0  61  11  61  61  0  *  *  *  //Lucky Dragon Armor
+  3   4   0  0  61  61  61  61  0  *  *  *  //Serpent Spear
 end
 
 7
@@ -98,20 +99,20 @@ end
 //  [Number]    [0~15]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]
 //  Index       Level     Grade       Option0     Option1     Option2     Option3     Option4     Option5     Option6     Duration
 //--------------------------------------------------------------------------------------------------------------------------------
-    5645        0         0           61          11          61          61          0           *           *           *           //Spirit Boots
-    2061        0         0           61          61          61          61          0           *           *           *           //Bluewing Crossbow
-    4164        0         0           61          11          61          61          0           *           *           *           //Lucky Guardian Armor
-    2052        0         0           61          61          61          61          0           *           *           *           //Tiger Bow
-    2064        0         0           61          61          61          61          0           *           *           *           //Saint Crossbow
-    5188        0         0           61          11          61          61          0           *           *           *           //Lucky Guardian Gloves
-    14          0         0           61          61          61          61          0           *           *           *           //Lighting Sword
-    5134        0         0           61          11          61          61          0           *           *           *           //Guardian Gloves
-    2054        0         0           61          61          61          61          0           *           *           *           //Chaos Nature Bow
-    5646        0         0           61          11          61          61          0           *           *           *           //Guardian Boots
-    5156        0         0           61          11          61          61          0           *           *           *           //Iris Gloves
-    1029        0         0           61          61          61          61          0           *           *           *           //Crystal Sword
-    13          0         0           61          61          61          61          0           *           *           *           //Double Blade
-    3652        0         0           61          11          61          61          0           *           *           *           //Lucky Guardian Helm
+  11  13  0  0  61  11  61  61  0  *  *  *  //Spirit Boots
+  4   13  0  0  61  61  61  61  0  *  *  *  //Bluewing Crossbow
+  8   68  0  0  61  11  61  61  0  *  *  *  //Lucky Guardian Armor
+  4   4   0  0  61  61  61  61  0  *  *  *  //Tiger Bow
+  4   16  0  0  61  61  61  61  0  *  *  *  //Saint Crossbow
+  10  68  0  0  61  11  61  61  0  *  *  *  //Lucky Guardian Gloves
+  0   14  0  0  61  61  61  61  0  *  *  *  //Lighting Sword
+  10  14  0  0  61  11  61  61  0  *  *  *  //Guardian Gloves
+  4   6   0  0  61  61  61  61  0  *  *  *  //Chaos Nature Bow
+  11  14  0  0  61  11  61  61  0  *  *  *  //Guardian Boots
+  10  36  0  0  61  11  61  61  0  *  *  *  //Iris Gloves
+  2   5   0  0  61  61  61  61  0  *  *  *  //Crystal Sword
+  0   13  0  0  61  61  61  61  0  *  *  *  //Double Blade
+  7   68  0  0  61  11  61  61  0  *  *  *  //Lucky Guardian Helm
 end
 
 8
@@ -122,20 +123,20 @@ end
 //  [Number]    [0~15]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]
 //  Index       Level     Grade       Option0     Option1     Option2     Option3     Option4     Option5     Option6     Duration
 //--------------------------------------------------------------------------------------------------------------------------------
-    10          0         0           61          61          61          61          0           *           *           *           //Light Saber
-    3085        0         0           61          11          61          61          0           *           *           *           //Dragon Shield
-    1536        0         0           61          61          61          61          0           *           *           *           //Light Spear
-    2567        0         0           61          11          61          61          0           *           *           *           //Chaos Lighting Staff
-    2566        0         0           61          11          61          61          0           *           *           *           //Staff of Resurrection
-    5633        0         0           61          11          61          61          0           *           *           *           //Dragon Boots
-    5641        0         0           61          11          61          61          0           *           *           *           //Plate Boots
-    1029        0         0           61          61          61          61          0           *           *           *           //Crystal Sword
-    13          0         0           61          61          61          61          0           *           *           *           //Double Blade
-    16          0         0           61          61          61          61          0           *           *           *           //Sword of Destruction
-    5121        0         0           61          11          61          61          0           *           *           *           //Dragon Gloves
-    5135        0         0           61          11          61          61          0           *           *           *           //Storm Crow Gloves
-    5191        0         0           61          11          61          61          0           *           *           *           //Lucky Atlans Gloves
-    3086        0         0           61          11          61          61          0           *           *           *           //Legendary Shield
+  0   10  0  0  61  61  61  61  0  *  *  *  //Light Saber
+  6   13  0  0  61  11  61  61  0  *  *  *  //Dragon Shield
+  3   0   0  0  61  61  61  61  0  *  *  *  //Light Spear
+  5   7   0  0  61  11  61  61  0  *  *  *  //Chaos Lighting Staff
+  5   6   0  0  61  11  61  61  0  *  *  *  //Staff of Resurrection
+  11  1   0  0  61  11  61  61  0  *  *  *  //Dragon Boots
+  11  9   0  0  61  11  61  61  0  *  *  *  //Plate Boots
+  2   5   0  0  61  61  61  61  0  *  *  *  //Crystal Sword
+  0   13  0  0  61  61  61  61  0  *  *  *  //Double Blade
+  0   16  0  0  61  61  61  61  0  *  *  *  //Sword of Destruction
+  10  1   0  0  61  11  61  61  0  *  *  *  //Dragon Gloves
+  10  15  0  0  61  11  61  61  0  *  *  *  //Storm Crow Gloves
+  10  71  0  0  61  11  61  61  0  *  *  *  //Lucky Atlans Gloves
+  6   14  0  0  61  11  61  61  0  *  *  *  //Legendary Shield
 end
 
 9
@@ -146,20 +147,20 @@ end
 //  [Number]    [0~15]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]
 //  Index       Level     Grade       Option0     Option1     Option2     Option3     Option4     Option5     Option6     Duration
 //--------------------------------------------------------------------------------------------------------------------------------
-    5657        0         0           61          11          61          61          0           *           *           *           //Light Plate Boots
-    3083        0         0           61          11          61          61          0           *           *           *           //Serpent Shield
-    1034        0         0           61          61          61          61          0           *           *           *           //Great Scepter
-    4162        0         0           61          11          61          61          0           *           *           *           //Lucky Dark Soul Armor
-    4122        0         0           61          11          61          61          0           *           *           *           //Adamantine Armor
-    3093        0         0           61          11          61          61          0           *           *           *           //Cross Shield
-    5659        0         0           61          11          61          61          0           *           *           *           //Dark Steel Boots
-    3610        0         0           61          11          61          61          0           *           *           *           //Adamantine Mask
-    1033        0         0           61          61          61          61          0           *           *           *           //Master Scepter
-    4121        0         0           61          11          61          61          0           *           *           *           //Light Plate Armor
-    5186        0         0           61          11          61          61          0           *           *           *           //Lucky Dark Soul Gloves
-    5698        0         0           61          11          61          61          0           *           *           *           //Lucky Dark Soul Boots
-    4674        0         0           61          11          61          61          0           *           *           *           //Lucky Dark Soul Pants
-    5145        0         0           61          11          61          61          0           *           *           *           //Light Plate Gloves
+  11  25  0  0  61  11  61  61  0  *  *  *  //Light Plate Boots
+  6   11  0  0  61  11  61  61  0  *  *  *  //Serpent Shield
+  2   10  0  0  61  61  61  61  0  *  *  *  //Great Scepter
+  8   66  0  0  61  11  61  61  0  *  *  *  //Lucky Dark Soul Armor
+  8   26  0  0  61  11  61  61  0  *  *  *  //Adamantine Armor
+  6   21  0  0  61  11  61  61  0  *  *  *  //Cross Shield
+  11  27  0  0  61  11  61  61  0  *  *  *  //Dark Steel Boots
+  7   26  0  0  61  11  61  61  0  *  *  *  //Adamantine Mask
+  2   9   0  0  61  61  61  61  0  *  *  *  //Master Scepter
+  8   25  0  0  61  11  61  61  0  *  *  *  //Light Plate Armor
+  10  66  0  0  61  11  61  61  0  *  *  *  //Lucky Dark Soul Gloves
+  11  66  0  0  61  11  61  61  0  *  *  *  //Lucky Dark Soul Boots
+  9   66  0  0  61  11  61  61  0  *  *  *  //Lucky Dark Soul Pants
+  10  25  0  0  61  11  61  61  0  *  *  *  //Light Plate Gloves
 end
 
 10
@@ -170,20 +171,20 @@ end
 //  [Number]    [0~15]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]
 //  Index       Level     Grade       Option0     Option1     Option2     Option3     Option4     Option5     Option6     Duration
 //--------------------------------------------------------------------------------------------------------------------------------
-    4137        0         0           61          11          61          61          0           *           *           *           //Ancient Armor
-    5160        0         0           61          11          61          61          0           *           *           *           //Red Wing Gloves
-    5674        0         0           61          11          61          61          0           *           *           *           //Demonic Boots
-    3654        0         0           61          11          61          61          0           *           *           *           //Lucky Red Wing Helm
-    2577        0         0           61          11          61          61          0           *           *           *           //Ancient Stick
-    2575        0         0           61          11          61          61          0           *           *           *           //Violent Wind Stick
-    5161        0         0           61          11          61          61          0           *           *           *           //Ancient Gloves
-    3624        0         0           61          11          61          61          0           *           *           *           //Red Wing Helm
-    2581        0         0           61          61          61          61          0           *           *           *           //Book of Samut
-    2576        0         0           61          11          61          61          0           *           *           *           //Red Wing Stick
-    2583        0         0           61          61          61          61          0           *           *           *           //Book of Lagle
-    5673        0         0           61          11          61          61          0           *           *           *           //Ancient Boots
-    5672        0         0           61          11          61          61          0           *           *           *           //Red Wing Boots
-    5162        0         0           61          11          61          61          0           *           *           *           //Demonic Gloves
+  8   41  0  0  61  11  61  61  0  *  *  *  //Ancient Armor
+  10  40  0  0  61  11  61  61  0  *  *  *  //Red Wing Gloves
+  11  42  0  0  61  11  61  61  0  *  *  *  //Demonic Boots
+  7   70  0  0  61  11  61  61  0  *  *  *  //Lucky Red Wing Helm
+  5   17  0  0  61  11  61  61  0  *  *  *  //Ancient Stick
+  5   15  0  0  61  11  61  61  0  *  *  *  //Violent Wind Stick
+  10  41  0  0  61  11  61  61  0  *  *  *  //Ancient Gloves
+  7   40  0  0  61  11  61  61  0  *  *  *  //Red Wing Helm
+  5   21  0  0  61  61  61  61  0  *  *  *  //Book of Samut
+  5   16  0  0  61  11  61  61  0  *  *  *  //Red Wing Stick
+  5   23  0  0  61  61  61  61  0  *  *  *  //Book of Lagle
+  11  41  0  0  61  11  61  61  0  *  *  *  //Ancient Boots
+  11  40  0  0  61  11  61  61  0  *  *  *  //Red Wing Boots
+  10  42  0  0  61  11  61  61  0  *  *  *  //Demonic Gloves
 end
 
 11
@@ -194,20 +195,20 @@ end
 //  [Number]    [0~15]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]
 //  Index       Level     Grade       Option0     Option1     Option2     Option3     Option4     Option5     Option6     Duration
 //--------------------------------------------------------------------------------------------------------------------------------
-    5693        0         0           61          11          61          61          0           *           *           *           //Piercing Boots
-    4155        0         0           61          11          61          61          0           *           *           *           //Sacred Armor
-    1028        0         0           61          61          61          61          0           *           *           *           //Crystal Morning Star
-    5641        0         0           61          11          61          61          0           *           *           *           //Plate Boots
-    4668        0         0           61          11          61          61          0           *           *           *           //Storm Hard Pants
-    4680        0         0           61          11          61          61          0           *           *           *           //Lucky Storm Hard Pants
-    4156        0         0           61          11          61          61          0           *           *           *           //Storm Hard Armor
-    5704        0         0           61          11          61          61          0           *           *           *           //Lucky Storm Hard Boots
-    5691        0         0           61          11          61          61          0           *           *           *           //Sacred Boots
-    3593        0         0           61          11          61          61          0           *           *           *           //Plate Helm
-    4667        0         0           61          11          61          61          0           *           *           *           //Sacred Pants
-    4617        0         0           61          11          61          61          0           *           *           *           //Plate Pants
-    3644        0         0           61          11          61          61          0           *           *           *           //Storm Hard Helm
-    5692        0         0           61          11          61          61          0           *           *           *           //Storm Hard Boots
+  11  61  0  0  61  11  61  61  0  *  *  *  //Piercing Boots
+  8   59  0  0  61  11  61  61  0  *  *  *  //Sacred Armor
+  2   4   0  0  61  61  61  61  0  *  *  *  //Crystal Morning Star
+  11  9   0  0  61  11  61  61  0  *  *  *  //Plate Boots
+  9   60  0  0  61  11  61  61  0  *  *  *  //Storm Hard Pants
+  9   72  0  0  61  11  61  61  0  *  *  *  //Lucky Storm Hard Pants
+  8   60  0  0  61  11  61  61  0  *  *  *  //Storm Hard Armor
+  11  72  0  0  61  11  61  61  0  *  *  *  //Lucky Storm Hard Boots
+  11  59  0  0  61  11  61  61  0  *  *  *  //Sacred Boots
+  7   9   0  0  61  11  61  61  0  *  *  *  //Plate Helm
+  9   59  0  0  61  11  61  61  0  *  *  *  //Sacred Pants
+  9   9   0  0  61  11  61  61  0  *  *  *  //Plate Pants
+  7   60  0  0  61  11  61  61  0  *  *  *  //Storm Hard Helm
+  11  60  0  0  61  11  61  61  0  *  *  *  //Storm Hard Boots
 end
 
 12
@@ -218,20 +219,20 @@ end
 //  [Number]    [0~15]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]
 //  Index       Level     Grade       Option0     Option1     Option2     Option3     Option4     Option5     Option6     Duration
 //--------------------------------------------------------------------------------------------------------------------------------
-    4189        0         0           61          11          61          61          0           *           *           *           //Princie Armor
-    5212        0         0           61          11          61          61          0           *           *           *           //Gru Hill Gloves
-    1554        0         0           61          61          61          61          0           *           *           *           //Alacran Lance
-    1551        0         0           61          61          61          61          0           *           *           *           //Pluma Lance
-    3676        0         0           61          11          61          61          0           *           *           *           //Gru Hill Helmet
-    5724        0         0           61          11          61          61          0           *           *           *           //Gru Hill Boots
-    3677        0         0           61          11          61          61          0           *           *           *           //Princie Helmet
-    4701        0         0           61          11          61          61          0           *           *           *           //Princie Pants
-    1550        0         0           61          61          61          61          0           *           *           *           //Conmocion Lance
-    4188        0         0           61          11          61          61          0           *           *           *           //Gru Hill Armor
-    4700        0         0           61          11          61          61          0           *           *           *           //Gru Hill Pants
-    5725        0         0           61          11          61          61          0           *           *           *           //Princie Boots
-    3102        0         0           61          11          61          61          0           *           *           *           //Pluma Shield
-    5213        0         0           61          11          61          61          0           *           *           *           //Princie Gloves
+  8   514  0  0  61  11  61  61  0  *  *  *  //Princie Armor
+  10  513  0  0  61  11  61  61  0  *  *  *  //Gru Hill Gloves
+  3   517  0  0  61  61  61  61  0  *  *  *  //Alacran Lance
+  3   514  0  0  61  61  61  61  0  *  *  *  //Pluma Lance
+  7   513  0  0  61  11  61  61  0  *  *  *  //Gru Hill Helmet
+  11  513  0  0  61  11  61  61  0  *  *  *  //Gru Hill Boots
+  7   514  0  0  61  11  61  61  0  *  *  *  //Princie Helmet
+  9   514  0  0  61  11  61  61  0  *  *  *  //Princie Pants
+  3   513  0  0  61  61  61  61  0  *  *  *  //Conmocion Lance
+  8   513  0  0  61  11  61  61  0  *  *  *  //Gru Hill Armor
+  9   513  0  0  61  11  61  61  0  *  *  *  //Gru Hill Pants
+  11  514  0  0  61  11  61  61  0  *  *  *  //Princie Boots
+  6   513  0  0  61  11  61  61  0  *  *  *  //Pluma Shield
+  10  514  0  0  61  11  61  61  0  *  *  *  //Princie Gloves
 end
 
 13
@@ -242,13 +243,13 @@ end
 //  [Number]    [0~15]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]    [Number]
 //  Index       Level     Grade       Option0     Option1     Option2     Option3     Option4     Option5     Option6     Duration
 //--------------------------------------------------------------------------------------------------------------------------------
-    7181        0         0           11          11          11          11          0           *           *           *           //?
-    7182        0         0           11          11          11          11          0           *           *           *           //?
-    6159        0         0           11          11          11          11          0           *           *           *           //?
-    6677        0         0           11          11          11          11          0           *           *           *           //?
-    6678        0         0           11          11          11          11          0           *           *           *           //?
-    6679        0         0           11          11          11          11          0           *           *           *           //?
-    6681        0         0           11          11          11          11          0           *           *           *           //?
-    6682        0         0           11          11          11          11          0           *           *           *           //?
-    6683        0         0           11          11          11          11          0           *           *           *           //?
+  14  13  0  0  11  11  11  11  0  *  *  *  //?
+  14  14  0  0  11  11  11  11  0  *  *  *  //?
+  12  15  0  0  11  11  11  11  0  *  *  *  //?
+  13  21  0  0  11  11  11  11  0  *  *  *  //?
+  13  22  0  0  11  11  11  11  0  *  *  *  //?
+  13  23  0  0  11  11  11  11  0  *  *  *  //?
+  13  25  0  0  11  11  11  11  0  *  *  *  //?
+  13  26  0  0  11  11  11  11  0  *  *  *  //?
+  13  27  0  0  11  11  11  11  0  *  *  *  //?
 end

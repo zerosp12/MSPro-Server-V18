@@ -234,7 +234,7 @@ DebugLog     						= 1
 ; Rune Effects on Client Side
 ;==================================================
 [UserEffects]
-Enable = 0
+Enable = 1
 Check_GM = 2 			//1: Check CtlCode 32 - 2: Check GM List using GM_Level
 Check_GM_Level = 2
 Check_AccountLevel_1 = 1
@@ -322,25 +322,24 @@ Enable = 1
 SafeZoneCheck = 0
 Enable_OffMarket = 1
 
-SendJewelsToBank = 0
+SendJewelsToBank = 1
 
 //Enable Currency
 Zen_Enable = 1
 WC_Enable = 1
 WP_Enable = 1
-GP_Enable = 0
-Ruuds_Enable = 0
-JoChaos_Enable = 1
-JoBless_Enable = 1
+GP_Enable = 1
+Ruuds_Enable = 1
+JoChaos_Enable = 0
+JoBless_Enable = 0
 JoSoul_Enable = 1
-JoLife_Enable = 0
-JoCreation_Enable = 0
+JoLife_Enable = 1
+JoCreation_Enable = 1
 
 [CharExtraInfo]
 Enabled = 1
 ShowMasterLevel = 0
 ShowResets = 1
-ShowMasterResets = 0
 ShowMasterResets = 0
 ShowExperience = 1
 ShowItemDrop = 1
@@ -349,5 +348,5 @@ ShowItemDrop = 1
 BuffAlwaysOverwrite = 0 //Overwrite Buffs without check if current value is higher
 
 [WebBrowser]
-URL = http://127.0.0.1
-ForceOpenWhenChangeURL = 0 //1: open the browser by itself the first time a player logs in after the URL changes
+URL = https://www.muserverpro.com/news-guides/
+ForceOpenWhenChangeURL = 1

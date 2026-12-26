@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -192,12 +193,12 @@ end
     13         22         0           0           0        1        1         2            // Ring of Earth
     13         23         0           0           0        1        1         2            // Ring of Wind
     13         24         0           0           0        1        1         2            // Ring of Magic
-    3          13         0           0           1        1        1         2            //Lapid Lance (GL)
-    3          17         0           0           1        1        1         2            //Prickle Lance (GL)
-    6          29         0           0           0        1        1         2            //Lapid Shield (GL)
-    7          91         0           0           0        1        1         2            //Robust Helmet (GL)
-    8          91         0           0           0        1        1         2            //Robust Armor (GL)
-    9          91         0           0           0        1        1         2            //Robust Pants (GL)
-    10         91         0           0           0        1        1         2            //Robust Gloves (GL)
-    11         91         0           0           0        1        1         2            //Robust Boots (GL)
+    3          512        0           0           1        1        1         2            //Lapid Lance (GL)
+    3          516        0           0           1        1        1         2            //Prickle Lance (GL)
+    6          512        0           0           0        1        1         2            //Lapid Shield (GL)
+    7          512        0           0           0        1        1         2            //Robust Helmet (GL)
+    8          512        0           0           0        1        1         2            //Robust Armor (GL)
+    9          512        0           0           0        1        1         2            //Robust Pants (GL)
+    10         512        0           0           0        1        1         2            //Robust Gloves (GL)
+    11         512        0           0           0        1        1         2            //Robust Boots (GL)
 end

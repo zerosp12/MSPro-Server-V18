@@ -62,7 +62,7 @@ CastleSiegeDecayAccumulatedTimeValue 	= 0
 ;==================================================
 ChaosCastleEvent 						= 1
 ChaosCastleMinUser 						= 1
-ChaosCastleBlowUserRate 				= 0
+ChaosCastleBlowUserRate 				= 50
 ChaosCastleRemoveSkillWhenEnter			= 1
 
 ;==================================================

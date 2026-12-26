@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -49,18 +50,18 @@ end
 //  [0~9]    [Number]    [0~15]       [0~100]      [Number]
 //  Event    Item        ItemLevel    DropCount    DropDelay
 //----------------------------------------------------------
-    0        6159        0            3            00           //Jewel of Chaos
-    0        6159        0            3            10           //Jewel of Chaos
-    0        7181        0            3            20           //Jewel of Chaos
-    0        7181        0            3            30           //Jewel of Bless
-    0        7181        0            3            40           //Jewel of Bless
-    0        7181        0            3            50           //Jewel of Bless
-    0        7182        0            3            60           //Jewel of Soul
-    0        7182        0            3            70           //Jewel of Soul
-    0        7182        0            3            80           //Jewel of Soul
-    0        7184        0            3            90           //Jewel of Life
-    0        7184        0            3            100          //Jewel of Life
-    0        7184        0            3            110          //Jewel of Life
+  0  12  15  0  3  00   //Jewel of Chaos
+  0  12  15  0  3  10   //Jewel of Chaos
+  0  14  13  0  3  20   //Jewel of Chaos
+  0  14  13  0  3  30   //Jewel of Bless
+  0  14  13  0  3  40   //Jewel of Bless
+  0  14  13  0  3  50   //Jewel of Bless
+  0  14  14  0  3  60   //Jewel of Soul
+  0  14  14  0  3  70   //Jewel of Soul
+  0  14  14  0  3  80   //Jewel of Soul
+  0  14  16  0  3  90   //Jewel of Life
+  0  14  16  0  3  100  //Jewel of Life
+  0  14  16  0  3  110  //Jewel of Life
 //----------------------------------------------------------
 // Dropped Items
 // The items that fall. Each row drops once, DropDelay seconds after the event starts.
@@ -73,18 +74,18 @@ end
 //  [0~9]    [Number]    [0~15]       [0~100]      [Number]
 //  Event    Item        ItemLevel    DropCount    DropDelay
 //----------------------------------------------------------
-    1        6159        0            3            00           //Jewel of Chaos
-    1        6159        0            3            10           //Jewel of Chaos
-    1        7181        0            3            20           //Jewel of Chaos
-    1        7181        0            3            30           //Jewel of Bless
-    1        7181        0            3            40           //Jewel of Bless
-    1        7181        0            3            50           //Jewel of Bless
-    1        7182        0            3            60           //Jewel of Soul
-    1        7182        0            3            70           //Jewel of Soul
-    1        7182        0            3            80           //Jewel of Soul
-    1        7184        0            3            90           //Jewel of Life
-    1        7184        0            3            100          //Jewel of Life
-    1        7184        0            3            110          //Jewel of Life
+  1  12  15  0  3  00   //Jewel of Chaos
+  1  12  15  0  3  10   //Jewel of Chaos
+  1  14  13  0  3  20   //Jewel of Chaos
+  1  14  13  0  3  30   //Jewel of Bless
+  1  14  13  0  3  40   //Jewel of Bless
+  1  14  13  0  3  50   //Jewel of Bless
+  1  14  14  0  3  60   //Jewel of Soul
+  1  14  14  0  3  70   //Jewel of Soul
+  1  14  14  0  3  80   //Jewel of Soul
+  1  14  16  0  3  90   //Jewel of Life
+  1  14  16  0  3  100  //Jewel of Life
+  1  14  16  0  3  110  //Jewel of Life
 //----------------------------------------------------------
 // Dropped Items
 // The items that fall. Each row drops once, DropDelay seconds after the event starts.
@@ -97,16 +98,16 @@ end
 //  [0~9]    [Number]    [0~15]       [0~100]      [Number]
 //  Event    Item        ItemLevel    DropCount    DropDelay
 //----------------------------------------------------------
-    2        6159        0            3            00           //Jewel of Chaos
-    2        6159        0            3            10           //Jewel of Chaos
-    2        7181        0            3            20           //Jewel of Chaos
-    2        7181        0            3            30           //Jewel of Bless
-    2        7181        0            3            40           //Jewel of Bless
-    2        7181        0            3            50           //Jewel of Bless
-    2        7182        0            3            60           //Jewel of Soul
-    2        7182        0            3            70           //Jewel of Soul
-    2        7182        0            3            80           //Jewel of Soul
-    2        7184        0            3            90           //Jewel of Life
-    2        7184        0            3            100          //Jewel of Life
-    2        7184        0            3            110          //Jewel of Life
+  2  12  15  0  3  00   //Jewel of Chaos
+  2  12  15  0  3  10   //Jewel of Chaos
+  2  14  13  0  3  20   //Jewel of Chaos
+  2  14  13  0  3  30   //Jewel of Bless
+  2  14  13  0  3  40   //Jewel of Bless
+  2  14  13  0  3  50   //Jewel of Bless
+  2  14  14  0  3  60   //Jewel of Soul
+  2  14  14  0  3  70   //Jewel of Soul
+  2  14  14  0  3  80   //Jewel of Soul
+  2  14  16  0  3  90   //Jewel of Life
+  2  14  16  0  3  100  //Jewel of Life
+  2  14  16  0  3  110  //Jewel of Life
 end

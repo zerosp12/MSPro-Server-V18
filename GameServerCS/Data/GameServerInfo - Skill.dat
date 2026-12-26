@@ -19,6 +19,7 @@ ManaShieldRateMG = 100
 ManaShieldRateDL = 100
 ManaShieldRateSU = 100
 ManaShieldRateRF = 100
+ManaShieldRateGL = 100
 ManaShieldTimeConstA = 60
 ManaShieldTimeConstB = 40
 ManaShieldMaxRate = 50
@@ -48,6 +49,7 @@ GreaterDefenseRateMG = 100
 GreaterDefenseRateDL = 100
 GreaterDefenseRateSU = 100
 GreaterDefenseRateRF = 100
+GreaterDefenseRateGL = 100
 GreaterDefenseTimeConstA = 60
 
 ;==================================================
@@ -62,6 +64,7 @@ GreaterDamageRateMG = 100
 GreaterDamageRateDL = 100
 GreaterDamageRateSU = 100
 GreaterDamageRateRF = 100
+GreaterDamageRateGL = 100
 GreaterDamageTimeConstA = 60
 
 ;==================================================
@@ -88,6 +91,7 @@ GreaterLifeRateMG = 100
 GreaterLifeRateDL = 100
 GreaterLifeRateSU = 100
 GreaterLifeRateRF = 100
+GreaterLifeRateGL = 100
 GreaterLifeTimeConstA = 60
 GreaterLifeTimeConstB = 10
 GreaterLifeMaxRate = 100
@@ -162,6 +166,7 @@ ReflectDamageRateMG = 100
 ReflectDamageRateDL = 100
 ReflectDamageRateSU = 100
 ReflectDamageRateRF = 100
+ReflectDamageRateGL = 100
 ReflectDamageTimeConstA = 30
 ReflectDamageTimeConstB = 25
 ReflectDamageMaxRate = 50

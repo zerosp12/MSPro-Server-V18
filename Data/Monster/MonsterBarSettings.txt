@@ -549,3 +549,14 @@
     578        1         0        1            // Weapons Merchant Bolo
     579        1         0        1            // David
 end
+
+//----------------------------------------------------------
+//	SendType:
+//  0:           Send        to           All
+//  1:           Hit         List         Only
+//  [Monster.txt] 	[0~1]		[0~15]
+//  MonsterID    SendType    ViewRange    EncoderIndex
+//----------------------------------------------------------
+1
+    275          0           8            0
+end

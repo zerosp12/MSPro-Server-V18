@@ -49,8 +49,8 @@ Delay = 100,100,100,100
 Syntax = "/post"
 Enable = 1,1,1,1
 Delay = 0,0,0,0
-BG_RGBA = 255,200,50,150
-Font_RGBA = 0,0,0,255
+BG_RGBA = 0,0,0,0
+Font_RGBA = 237,230,7,255
 SendAllServers = 1
 ShowServerName = 1
 
@@ -90,7 +90,7 @@ Delay = 0,0,0,0
 //Info - /money			<Value>						- Add Zen
 //-----
 Syntax = "/zen"
-OnlyGameMaster = 1
+OnlyGameMaster = 0
 Enable = 1,1,1,1
 Delay = 0,0,0,0
 

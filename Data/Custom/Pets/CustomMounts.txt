@@ -32,7 +32,9 @@
 //  [1~25]    [0~15]      [0~511]      [Number]     [0~100]          [Number]             [Number]            [Number]           [Number]    [Number]    [Number]    [Number]
 //  Index     ItemType    ItemIndex    MountType    RepairSuccess    AllowRepairManual    AllowRepairBless    AllowRepairLife    DieFree     DieVip1     DieVip2     DieVip3
 //---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    1         13          400          1            100              0                    1                   0                  0           0           0           0
+    1         17          0            1            100              0                    1                   0                  0           0           0           0
+    15         17          1            2            100              0                    1                   0                  0           0           0           0
+    16         17          2            2            100              0                    1                   0                  0           0           0           0
 end                                                                                                	  	
 
 

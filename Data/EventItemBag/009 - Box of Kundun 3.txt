@@ -1,3 +1,4 @@
+//MSPRO_ITEM_COLUMNS=SECTION_INDEX
 //-----------------------------------------------------------------------------------------------------------------
 //->>  MSPro - MuServerPro Team - Desarrollos de MUOnline
 //->>  Web: www.muserverpro.com
@@ -162,12 +163,12 @@ end
     6          7          0           0           1        1        1         2            // Spiked Shield
     6          5          0           0           1        1        1         2            // Dragon Slayer Shield
     6          8          0           0           1        1        1         2            // Tower Shield
-    3          14         0           0           1        1        1         2            //Conmocion Lance (GL)
-    3          18         0           0           1        1        1         2            //Alacran Lance (GL)
-    6          30         0           0           0        1        1         2            //Pluma Shield (GL)
-    7          93         0           0           0        1        1         2            //Princie Helmet (GL)
-    8          93         0           0           0        1        1         2            //Princie Armor (GL)
-    9          93         0           0           0        1        1         2            //Princie Pants (GL)
-    10         93         0           0           0        1        1         2            //Princie Gloves (GL)
-    11         93         0           0           0        1        1         2            //Princie Boots (GL)
+    3          513        0           0           1        1        1         2            //Conmocion Lance (GL)
+    3          517        0           0           1        1        1         2            //Alacran Lance (GL)
+    6          513        0           0           0        1        1         2            //Pluma Shield (GL)
+    7          514        0           0           0        1        1         2            //Princie Helmet (GL)
+    8          514        0           0           0        1        1         2            //Princie Armor (GL)
+    9          514        0           0           0        1        1         2            //Princie Pants (GL)
+    10         514        0           0           0        1        1         2            //Princie Gloves (GL)
+    11         514        0           0           0        1        1         2            //Princie Boots (GL)
 end
