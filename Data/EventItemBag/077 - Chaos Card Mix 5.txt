@@ -150,6 +150,8 @@ end
     8          514        5           7           0           1           1         2            //Princie Armor (GL)
     9          513        5           7           0           1           1         2            //Gru Hill Pants (GL)
     9          514        5           7           0           1           1         2            //Princie Pants (GL)
+    10         513        5           7           0           1           1         2            //Gru Hill Gloves (GL)
     10         514        5           7           0           1           1         2            //Princie Gloves (GL)
+    11         513        5           7           0           1           1         2            //Gru Hill Boots (GL)
     11         514        5           7           0           1           1         2            //Princie Boots (GL)
 end

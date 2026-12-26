@@ -124,6 +124,10 @@ end
     8          514        0           0           0           0           1         2            //Princie Armor (GL)
     9          514        0           0           0           0           1         1            //Princie Pants (GL)
     9          514        0           0           0           0           1         2            //Princie Pants (GL)
+    10         514        0           0           0           0           1         1            //Princie Gloves (GL)
+    10         514        0           0           0           0           1         2            //Princie Gloves (GL)
+    11         514        0           0           0           0           1         1            //Princie Boots (GL)
+    11         514        0           0           0           0           1         2            //Princie Boots (GL)
 end
 2
 //------------------------------------------------------------------------------------------------------------------------

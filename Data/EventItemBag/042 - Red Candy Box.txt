@@ -171,6 +171,7 @@ end
     9          513        6           9           0           1           1         0            //Gru Hill Pants (GL)
     9          513        0           0           0           1           1         1            //Gru Hill Pants (GL)
     9          514        6           9           0           1           1         0            //Princie Pants (GL)
+    10         513        0           0           0           1           1         1            //Gru Hill Gloves (GL)
     10         514        6           9           0           1           1         0            //Princie Gloves (GL)
     11         513        0           0           0           1           1         1            //Gru Hill Boots (GL)
     11         514        6           9           0           1           1         0            //Princie Boots (GL)
