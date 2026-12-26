@@ -175,4 +175,9 @@ end
 //  Section    Type       MinLevel    MaxLevel    Skill    Luck     Option    Excellent
 //-------------------------------------------------------------------------------------
     12         15         5           7           1        1        1         0            //Jewel Of Chaos
+    3          516        5           7           1        1        1         0            //Prickle Lance (GL)
+    6          512        5           7           0        1        1         0            //Lapid Shield (GL)
+    7          512        5           7           1        1        1         0            //Robust Helmet (GL)
+    9          512        5           7           1        1        1         0            //Robust Pants (GL)
+    11         512        5           7           1        1        1         0            //Robust Boots (GL)
 end

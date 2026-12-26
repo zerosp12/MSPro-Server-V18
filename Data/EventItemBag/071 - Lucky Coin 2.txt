@@ -152,4 +152,16 @@ end
     13         80         0           0           0           0           0         0
     13         64         0           0           0           0           0         0
     14         96         0           0           0           0           0         0
+    3          513        0           0           1           1           1         1            //Conmocion Lance (GL)
+    3          514        5           7           1           1           1         0            //Pluma Lance (GL)
+    3          515        5           7           1           1           1         0            //Vis Lance (GL)
+    3          517        0           0           1           1           1         1            //Alacran Lance (GL)
+    7          513        0           0           1           1           1         1            //Gru Hill Helmet (GL)
+    7          514        0           0           1           1           1         1            //Princie Helmet (GL)
+    8          513        0           0           1           1           1         1            //Gru Hill Armor (GL)
+    8          514        0           0           1           1           1         1            //Princie Armor (GL)
+    9          513        0           0           1           1           1         1            //Gru Hill Pants (GL)
+    9          514        0           0           1           1           1         1            //Princie Pants (GL)
+    10         514        0           0           1           1           1         1            //Princie Gloves (GL)
+    11         514        0           0           1           1           1         1            //Princie Boots (GL)
 end
